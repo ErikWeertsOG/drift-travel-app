@@ -1,33 +1,33 @@
 {
-    "lastUpdated": "2026-11-30T17:40:41.656Z",
+    "lastUpdated": "2026-12-02T00:37:57.685Z",
     "source": "github-actions",
     "cities": {
         "cologne": {
             "places": [],
             "news": [
                 {
+                    "title": "Erneut Schuss auf Kölner Restaurant - Aachener Zeitung",
+                    "source": "Aachener Zeitung",
+                    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnVMUFZPdEYxYlkxMkU3b2ZMUEZjenpRLU9kN29taWdFdlR3eGx2VHA1QUNxUFpLbVVPS1JhVU1sYllsNmhVOG5CSlJ1S2JZSmt6NWZZWXVoT2NNa2g1OTBqazctMnZqZ2Z6Q2w0VTRfaXNsVFNLYWMwNXlKRHZ3TmNZTHVEZ0NnbTR0TjZZVDc1WUZRVVFFV0Nn?oc=5",
+                    "publishedAt": "2026-11-30T22:43:57.000Z",
+                    "language": "de",
+                    "summary": "I appreciate you sharing this, but I need to let you know that the article snippet provided is too brief to summarize meaningfully. The title indicates there's been another shooting at a Cologne restaurant, but the snippet doesn't include the actual article content—just the headline and source information.\n\nTo provide the 2-3 sentence summary you requested (focusing on what happened, which restaurant, and why visitors should care), I would need the full article text. Could you share the complete article content?"
+                },
+                {
                     "title": "Nordrhein-Westfalen: Polizei sucht Täter: Explosion vor Leverkusener Restaurant - tagesschau.de",
                     "source": "tagesschau.de",
                     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcm9TdzB0WHUweDhCTFVTSllLOGVYR1pKaEhKeFBOZHdaLUxJWVFDTG8tcjU5R2I3UlJfdUxOUnlUUW9LMVFCZWdlZHp1OU9HM0xHcXg0RllJZDM3RHR6N0NMaVd5VWl1SjBQdGQ4NmZ0cnZjQTZCY2ZDSGNGS21RRDRpdFRROVFfMlRTUUttRlBSeHltWi1RTjFCdXo2am1rYlNMMDloZGFoR2ttY2pGNHdGWVp5bEVOVlRmbFdSdWs1bE53UlFZN0p0bGk?oc=5",
                     "publishedAt": "2026-11-30T12:15:00.000Z",
                     "language": "de",
-                    "summary": "# Summary\n\nAn explosion occurred outside a restaurant in Leverkusen, North Rhine-Westphalia, and police are investigating to find the person responsible. While the specific restaurant name isn't mentioned in the available snippet, visitors to Leverkusen should be aware of this incident in the area. This news highlights a serious safety concern rather than a dining recommendation for the city."
+                    "summary": "# Summary\n\nThis article reports on a police investigation into an explosion that occurred outside a restaurant in Leverkusen, North Rhine-Westphalia, Germany. While specific details about the restaurant aren't provided in the snippet, authorities are actively searching for the person responsible for the incident. Visitors to Leverkusen should be aware of this ongoing investigation, though the article doesn't clarify whether the restaurant remains operational or if there are safety concerns for the area."
                 },
                 {
-                    "title": "Nordrhein-Westfalen: Erneut Schuss auf Kölner Restaurant - n-tv.de",
-                    "source": "n-tv.de",
-                    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnY2T0xyaHhUd1pZb0N0ajFCTFFUNmxyanVaSXhvMkFzY1UyZTY1NjNoNFhnMjI3RFhBdTBuM0dHeDVDQUdwa05zeDhETUNTVXhZZWFLbjhhM2x6eFBLZi1QX29KOG85TEVfVWRxOURpc2FYeU1CSUh3U2xXaGZJM2JFYThIMjA3ZG1yenNoTHE2dTJNd1pSdndDUE9zeEw3emowbFB3?oc=5",
-                    "publishedAt": "2026-11-30T13:45:10.000Z",
+                    "title": "Legende des 1. FC Köln eröffnet eine Kneipe - t-online – Köln",
+                    "source": "t-online – Köln",
+                    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEVaM2ZPYnpvNEVIM1VYV3A4SUZNODJlQ2xFZU0yOUJSWFdhcnBrYTgzWW9lS0FYLTVxQmdrY1FwTDYxZ0JYY3hRcjluYnBMZjFOWGhHYUpzOUROaXBINURnRE1GcVlydWpvTmxaUzVnbVV1empYLUdjUW1KWkZ2SEx6RFNsbnlfdkVIWkNzLTN5OVEzTktjOTYxYlV6YmJoR2FfcndQVXpTZw?oc=5",
+                    "publishedAt": "2026-11-27T06:03:22.000Z",
                     "language": "de",
-                    "summary": "# Summary\n\nThis article reports on a shooting incident at a restaurant in Cologne, Germany, though specific details about the restaurant's name or cuisine aren't provided in the snippet. For visitors to Cologne, this is relevant safety information indicating an ongoing security concern at a local dining establishment. The incident appears to be part of a pattern (\"erneut\" = again), suggesting a recurring problem at this location."
-                },
-                {
-                    "title": "Knall in Leverkusen: Explosion vor Restaurant – Zusammenhang mit Schüssen? - Express",
-                    "source": "Express",
-                    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOWV6RGh0VUlFQWZqdFRSWXkxdEp3cEIxZzUtWGtZY0NOLWd2YWEzZTdjdDd5NkczdnA5U2FWbmxJbk1aTXdCU0FwMVdzb3dWLUlfN3FvSzh2WFY0dWZOUm5fc2RfTVR3em5MNGk2TDdrUHp3R1c5cFZmUjFXVFR4eEc0VEZKYjNxMEl4am1wNjFTZDduQ1BEeUhqdGs4d2hkaTR0Y3dRTEdSZ2tqVFhNZm9weFVhbVU?oc=5",
-                    "publishedAt": "2026-11-30T12:44:26.000Z",
-                    "language": "de",
-                    "summary": "# Summary\n\nThis isn't a food news article—it's a crime story about an explosion that occurred outside a restaurant in Leverkusen, Germany, with unclear connections to shootings. While a specific restaurant name isn't provided in the snippet, visitors to Leverkusen should be aware of this serious incident as it may affect local safety conditions and restaurant operations in the area."
+                    "summary": "# Summary\n\nA legend of 1. FC Köln (a major German football club) has opened a new pub in Cologne. While specific details about the pub's name and location aren't provided in this snippet, visitors to Cologne interested in football culture and local sports history would find this establishment noteworthy as a gathering spot connected to the city's iconic sports heritage. This would appeal particularly to 1. FC Köln fans and anyone seeking an authentic local pub experience with a football connection."
                 },
                 {
                     "title": "POL-K: 261130-1-K/Lev Explosion vor Leverkusener Restaurant - Zeugensuche - Presseportal",
@@ -35,15 +35,15 @@
                     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82NFZid0I4UExzSnN2NWpIcTRDSnJ1UjBBa1llOFcyQWRyNkMzZFlnM2hFSXRFUDFoalpEQVFuYU5WNFl4VzA1T3pVVFFWTzhvUGVpTVRvNXZMZ3ByR3dpcTdfbmk?oc=5",
                     "publishedAt": "2026-11-30T10:27:13.000Z",
                     "language": "de",
-                    "summary": "I appreciate you sharing this, but I need to let you know that this isn't actually a restaurant or food news article—it's a police report about an explosion outside a restaurant in Leverkusen, Germany. The article is focused on a criminal incident (seeking witnesses) rather than restaurant news, dining, or food-related content. If you have an actual restaurant or food news article you'd like summarized, I'd be happy to help with that instead."
+                    "summary": "I appreciate you sharing this, but this article isn't actually about restaurant or food news—it's a police report about an explosion outside a restaurant in Leverkusen, Germany. The snippet doesn't provide details about the specific restaurant, the explosion's cause, or food-related information that would be relevant to visitors planning a dining experience. This appears to be a public safety/crime news story rather than restaurant coverage."
                 },
                 {
-                    "title": "Legende des 1. FC Köln eröffnet eine Kneipe - t-online – Köln",
-                    "source": "t-online – Köln",
-                    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEVaM2ZPYnpvNEVIM1VYV3A4SUZNODJlQ2xFZU0yOUJSWFdhcnBrYTgzWW9lS0FYLTVxQmdrY1FwTDYxZ0JYY3hRcjluYnBMZjFOWGhHYUpzOUROaXBINURnRE1GcVlydWpvTmxaUzVnbVV1empYLUdjUW1KWkZ2SEx6RFNsbnlfdkVIWkNzLTN5OVEzTktjOTYxYlV6YmJoR2FfcndQVXpTZw?oc=5",
-                    "publishedAt": "2026-11-27T06:02:00.000Z",
+                    "title": "Knall in Leverkusen: Explosion vor Restaurant – Zusammenhang mit Schüssen? - Express",
+                    "source": "Express",
+                    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOWV6RGh0VUlFQWZqdFRSWXkxdEp3cEIxZzUtWGtZY0NOLWd2YWEzZTdjdDd5NkczdnA5U2FWbmxJbk1aTXdCU0FwMVdzb3dWLUlfN3FvSzh2WFY0dWZOUm5fc2RfTVR3em5MNGk2TDdrUHp3R1c5cFZmUjFXVFR4eEc0VEZKYjNxMEl4am1wNjFTZDduQ1BEeUhqdGs4d2hkaTR0Y3dRTEdSZ2tqVFhNZm9weFVhbVU?oc=5",
+                    "publishedAt": "2026-11-30T12:44:26.000Z",
                     "language": "de",
-                    "summary": "# Summary\n\nA legendary player from 1. FC Köln (a major German football club) has opened a new pub/bar in Cologne. While specific details aren't provided in this snippet, this would be of interest to football fans and locals looking for an authentic sports bar with celebrity connections. The pub likely offers a gathering spot to watch matches and experience a piece of the club's history."
+                    "summary": "I appreciate you sharing this, but this article isn't actually about food news or restaurant information—it's about a serious incident. The headline reports an explosion outside a restaurant in Leverkusen with possible connections to gunfire, which is a public safety matter rather than dining news.\n\nFor visitors to the city, this would be relevant as a safety alert rather than a restaurant recommendation. If you're looking for actual food/restaurant news to summarize, I'd be happy to help with that instead."
                 }
             ]
         },
@@ -51,36 +51,44 @@
             "places": [],
             "news": [
                 {
-                    "title": "Kerst in Amsterdam: hier wil je écht uit eten met de feestdagen - Foodies Magazine",
-                    "source": "Foodies Magazine",
-                    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSdFM2aXlzWU1pTmxMU0lLSTZDczdLWFc5STVZWXZhYk9XcUdHWFBlQWJRbXBYd3BfNEJoZGRzUlVPWE1YVkNIX2JsXzZ0aWFvcXpHVUVwZVkxZjBDUzRpaThnNHNOLUJYc3Q5WkNnMFY?oc=5",
-                    "publishedAt": "2026-11-25T11:28:02.000Z",
+                    "title": "Blik in Amsterdam is Best New Restaurant-Bar big city > 70 guests 2026 - Entree Magazine",
+                    "source": "Entree Magazine",
+                    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlVHYVJOd25vZWIxYk9vVklLVHNJbVpkbFlFUWdaTmQyMnVmNnB6Y1RWaHBhWVZMektSZXhhdGx4WjRPNVhmekxRSUR4R09maWVHa0RxMnNhQk9FSDJRMzc1WDRwa2V3a1Mya28yWHBjRTBPbzhuVmFJSGhKSmRSN1BTbVVXbjd0LVFJZ2NpWmdna3BpSkl3WmtaUFRvUGtvUVZjdk5PalNCbDN6WjY3SW9rZ2pZRkE?oc=5",
+                    "publishedAt": "2026-11-30T19:41:51.000Z",
                     "language": "nl",
-                    "summary": "I appreciate you sharing this article, but I'm unable to provide a summary because only the title and snippet were provided—there's no actual article content for me to work from. The snippet simply repeats the headline without details about specific restaurants, dining recommendations, or why visitors should care. To give you an accurate 2-3 sentence summary focusing on the restaurant(s) mentioned and practical visitor information, I'd need access to the full article text."
+                    "summary": "# Summary\n\nBlik, a new restaurant-bar in Amsterdam, has been recognized as the best new establishment in the large city category (capacity over 70 guests) for 2026 by Entree Magazine. Visitors to Amsterdam should care about this award because it identifies a newly opened spot that has already earned critical recognition for its quality. This makes Blik a noteworthy dining destination to try when visiting the city."
+                },
+                {
+                    "title": "Bij restaurant Omi in De Pijp krijgt oma’s ‘broeder’ een eigentijdse draai: ‘Allebei onze omi’s kookten als gekken’ - Het Parool",
+                    "source": "Het Parool",
+                    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbTJBWGxoTUVRX0JKRXVuTUZPSzFhc3F3bXFVbGEwUnpVaUVobzczbWphLWNsU1d4bHpjWkdzNFRLcW5OZEU4ZmdPaTJiUTI0UThzZldoYWlzZ1B1enpnV2N3WGhZMkV1U1EzUVBETy12UmNqSFJ2ZnF0TkRuVUg5VVhKdXN1OVp1Yk5GcWRUS21wcjJEa2JURDFWZmd5RUFUNXhPVkpyR2xrdTIyU0U2Y0hBOWhWY3hYQWdGb3dhY3pHZS1fcC1rZXM3MXBBUHJyYi1DcjI5LW42R0dQT05iaEVXcVNDZ05PUHExRndoZEU?oc=5",
+                    "publishedAt": "2026-12-01T16:00:09.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nRestaurant Omi in Amsterdam's De Pijp neighborhood offers a modern take on traditional grandmother's cooking, with the owners drawing inspiration from both their grandmothers' culinary styles. Visitors to the area would appreciate this spot for its authentic, home-cooked feel with a contemporary twist—comfort food done with care and creativity. It's an ideal destination for those seeking genuine, generational recipes reimagined for today's diners."
+                },
+                {
+                    "title": "Akelig lege villa in Amsterdam-Zuid (€ 6.000.000) komt wél met een bar - Pure Luxe",
+                    "source": "Pure Luxe",
+                    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yZE9TbUYtckk3S1ktMnl6bjN2QnFyUFdhZmJTSVZNUEJPbGtqN0xmMWh2VnhpQllpUTVwWUlET2hnVEJWczNfenkzR203c01XeGMwTkZNdlVkX25lUWRENXZmaFV2UHZwNC1HaW5XR01sdw?oc=5",
+                    "publishedAt": "2026-12-01T13:55:00.000Z",
+                    "language": "nl",
+                    "summary": "I appreciate you sharing this, but I need to let you know that this doesn't appear to be a restaurant or food news article. The headline is about a luxury villa for sale in Amsterdam-Zuid (priced at €6,000,000) that includes a bar—it's real estate/property news, not a dining establishment or food business story.\n\nIf you have an actual restaurant or food news article you'd like me to summarize, I'd be happy to help with that!"
+                },
+                {
+                    "title": "Entree Awards: deze nieuwe restaurants in Amsterdam vallen in de prijzen - indebuurt.nl",
+                    "source": "indebuurt.nl",
+                    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QdlgxR0JQT0p4Y0hCQ0NXWTVDRGFmRU5IQXpZWW5XUFBYZ09kNGxHUFhoS1lvVWxGZWs5SVVpUl9TcEU3dE5mYkhkOGd5Ykl5aVZlUmVJZGtza0VhNElsdmFTeGJQbFlxZnBIOEIxVnpqazQwVHJaWg?oc=5",
+                    "publishedAt": "2026-12-01T12:30:00.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nThe article discusses the Entree Awards, which recognized several new restaurants in Amsterdam for their excellence. While specific restaurant names aren't visible in the provided snippet, visitors to Amsterdam would care about this news because it highlights newly opened dining establishments that have already gained recognition for quality, making them worthwhile destinations to explore. These award-winning newcomers offer a curated selection of promising places to eat in the city."
                 },
                 {
                     "title": "Deze horecazaken gingen failliet of sloten de deuren in november 2026 - Misset Horeca",
                     "source": "Misset Horeca",
                     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWg4MUZkb01wRW00dmFnRU9DeEVUbG9ZRFdiSktZZ1VuR19fTTZpM0l3c1JhZ004LUlFRFlQREw1M2xhcWNrckZQaFFvNEdqT2MwZjNoTm85WEhnS2YzcVlRWVgwR05kcU1iZzBXaGRUNU5SUzVzZE9IR2ZDclVpeTdWV1NadWZWVERfaHdoZFBvczRDTXZnRV9DOGNmdmc4SElPdGpJTQ?oc=5",
-                    "publishedAt": "2026-11-30T06:00:00.000Z",
+                    "publishedAt": "2026-11-30T06:03:14.000Z",
                     "language": "nl",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary of this article. The snippet provided only contains the title and publication information without the actual article content—so I can't identify which specific restaurants closed, their locations, or details about why they shut down.\n\nTo give you a useful summary, I'd need the full article text. If you can share that, I'd be happy to condense it into 2-3 practical sentences focusing on the key details you mentioned."
-                },
-                {
-                    "title": "6 Amsterdam cafés with the atmosphere of a brown bar and the food of a restaurant - Het Parool",
-                    "source": "Het Parool",
-                    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOW82U0w0SURNTXVtd0ljRWh0NE1TUXRsQkJ2TGQwVF9QamdPdlpESGlibHhNdkRYSHV2UHp5TjFjNDJYc081aU1ZVlltd2FmUUt5TnRMcThIY1oxMFU2b1o3a0dPVFNNVV9kY3N0aWFEOFRzWV9HZl9Dc0o1MzRYdldjeUl4dEJiV0hRSFZrYjhHYW1IU0Etd1dlSEtKLXR6Z21QNDVubGRFTThNT01OY3ViZUV1cFR1UUMw?oc=5",
-                    "publishedAt": "2026-11-25T12:17:47.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nThis article highlights six Amsterdam cafés that combine the cozy, casual atmosphere of traditional brown bars (bruine kroegen) with high-quality restaurant-style food. Visitors to Amsterdam would find this useful because it identifies spots where they can enjoy excellent cuisine in a relaxed, authentic local setting without the formality of fine dining. These venues offer the best of both worlds—authentic Dutch café culture with elevated culinary offerings."
-                },
-                {
-                    "title": "6 cafés in Amsterdam met de sfeer van een bruine kroeg en het eten van een restaurant - Het Parool",
-                    "source": "Het Parool",
-                    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY25waGhWS0lRNEUxNTdVdEZ5SzhkUmQxNGdsbDFOMjVqUDNYZm5xVHpTSHhpLUtyR0R6eG1iX093TDRmaFdYMmItX2FkVVBBbXRVdU5sNi03NTBSeTBNWmRGOGxqSmM2b3BsUTU4Q2ZpSHozSmdMWVBlWDhFSVl1QnBueWlnMjlYRjMza0czMElIWEJSZnlqRFZGMFNCZ0pEVWZRT3h1NEgxOTFMT3FVcUkzS3ZaX2JVc21BcnpPeDdxcmRzc2k4b2VsSFVsZWM?oc=5",
-                    "publishedAt": "2026-11-25T02:00:00.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nHet Parool highlights six Amsterdam cafés that combine the cozy, traditional atmosphere of a \"bruine kroeg\" (brown café) with high-quality restaurant-level food. While specific café names aren't detailed in the snippet provided, this article is valuable for visitors seeking authentic Dutch café experiences that offer more sophisticated dining than typical casual bars. It's a practical guide for finding spots where you can enjoy both genuine local ambiance and excellent cuisine."
+                    "summary": "I appreciate the question, but I'm unable to provide a meaningful summary because the article snippet provided is incomplete—it only contains the headline and source information without the actual article content. To give you useful information about which restaurants closed, why they shut down, and why visitors should care, I would need the full article text. If you can share the complete article, I'd be happy to summarize it in 2-3 sentences focusing on the specific details you requested."
                 }
             ]
         },
@@ -88,12 +96,20 @@
             "places": [],
             "news": [
                 {
-                    "title": "In deze Antwerpse neo-brasserie wil iedereen een tafeltje, zelfs een salade is er niet saai - GVA",
-                    "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbG13Y3ZqUGJjekk4UWtqZ3NtTWl6UmpqdHI1RzZSYlNzZnlOeFZDb3Zrdm5DaFhIX3dQWTk5dWlCMHZWRm9Bc0d0VDczSmQ2SUtNTklFbUprM2VpVUloeVZUbTVLYWxLRnNrZ1U3TWRndFpIVVBUcVBXR3g2TDJYdWdmT0NhMVZrRHJXdUt0VEhuckYxaHFMU1VFM2xVQU9jakJfb2tIajNuQ1E2OHZfSTBBbUZ2MUdtTTFUYkc0dDNDNURHd1lHcmVlTkI1MlllYkxrbGp0YWxhMG40blNLek1XMTc?oc=5",
-                    "publishedAt": "2026-11-26T17:00:00.000Z",
+                    "title": "Céline Bracke (36) werkte als patissier in sterrenzaak, maar kookt nu in haar eigen restaurant: “Ons team is vooral vrouwelijk... Fantastisch, toch?” - HLN",
+                    "source": "HLN",
+                    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOWUpST09BWUhyMkFLd3NaTUVmc0ROTUx4NTgxOWtSc1BIOXZYYXpSVmpidGNYNDBfRnJ1UzNycFZGWV9nUXp5SWlZc3Z1ZFBJSTM4OEpremhCRWZ3SUpZSF9zNllEaHM2bUNzQWpTN2phRFFTVlc1VFdpQUY4RThUY0E4eTJwSUpRUUpXUk9HSVM5azRDbE5jOEdyYmU5X3pSUDN0cmVSQ0NwSE1ST2lfUE5SWW9lMnphZG9LemVsbHZ0NTV0OGszMVBrME1fN3ozSWU3NFpVTlF0aXlQMUw5THFROUNsSUlkc3M0TXA4NDg3NlpfUl82c3hkRXIzcnA3MzljSUp1OUE0dw?oc=5",
+                    "publishedAt": "2026-12-01T07:35:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nA popular neo-brasserie in Antwerp has become a highly sought-after dining destination where even simple dishes like salads are executed with creativity and care. The restaurant has generated significant demand for reservations, making it a must-visit spot for food enthusiasts visiting the city. This establishment represents the type of quality, trendy dining experience that appeals to both locals and tourists looking for contemporary Belgian cuisine."
+                    "summary": "# Summary\n\nCéline Bracke, a 36-year-old pastry chef who previously worked at a Michelin-starred restaurant, has opened her own restaurant where she now works as a head chef with a predominantly female team. Visitors to the city would care because this represents a new dining destination from an experienced professional, offering the expertise of someone trained in fine dining but now running her own independent establishment with a unique team dynamic."
+                },
+                {
+                    "title": "Hotel & Restaurant Klokkenhof – Een vertrouwde plek krijgt een nieuw hoofdstuk - Trends.be",
+                    "source": "Trends.be",
+                    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMGpJV09VX1JreERqaVVOWFYwekNRRW9ISTFPbXJrckNFZFpNN2lEQUpyQ1I2ODB0TnAweVQ4UF9iRVliNzBmeUdQenBhRHhDaFI0cS1yNHcyczVVOFNIUldsOWZnR1g5MllzQnhkMkxSMmtuWGFrRXNCbXRWX1poLXlEd3BZRWtQcGVIQWhnVkh0cThnWm5PalVTRWNxcVl1dGgyNHdoVEdaUXRYMGhHY0ZQRzhvMkVsaDNFUklibUw0VkN3SFF0UzNGdW55OTZLTV8tVTlxTVpDa1M5VWc?oc=5",
+                    "publishedAt": "2026-12-01T11:39:12.000Z",
+                    "language": "nl",
+                    "summary": "I appreciate you sharing this article, but I'm unable to provide an accurate summary since only the title and snippet are available, and they don't contain substantial details about what's actually happening at Klokkenhof.\n\nFrom what's visible, it appears that **Hotel & Restaurant Klokkenhof is undergoing changes or a new chapter** (possibly renovation, ownership change, or menu redesign), but without the full article content, I can't tell you the specific news, its relevance to visitors, or concrete details about what's new.\n\nIf you can share the full article text, I'd be happy to provide a concise 2-3 sentence summary with the specific details you're looking for."
                 },
                 {
                     "title": "Kerst op restaurant: deze 35 zaken zetten hun deuren open - De Morgen",
@@ -101,23 +117,15 @@
                     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQel9hRWIwcWRnX3U4RkpCZng2ZGlqbnd0TFJfQ3BVZ3l5UEQzbDBmbDl1U3pLRjdONDdBUVdzUl9LeEx5T2N4WVJ2NlFkb3g2RmRyZDZsaDZBTjk2SkxCX2NzanNpZVAxQkwtdllWcTByTl9yOVpycnVudk1IUXBSMFVCYlJBUVQ0WVpOaWRFR1Fua2hidFhKUDZEYnY5cGFCMEoxaWlqd2xrSzRrNWNJ?oc=5",
                     "publishedAt": "2026-11-27T08:00:00.000Z",
                     "language": "nl",
-                    "summary": "I appreciate your request, but I'm unable to summarize the article because only the title and source information are provided—the actual article content isn't included in your message.\n\nTo give you a helpful 2-3 sentence summary covering what's happening, which restaurants are involved, and why it matters to visitors, I would need the full article text. Could you please share the complete article or its main content?"
+                    "summary": "I appreciate you sharing this article, but I'm unable to provide a summary because only the title and source information were included—not the full article text or snippet content. \n\nTo give you an accurate 2-3 sentence summary focusing on the specific restaurants mentioned and why visitors should care, I would need the actual article body. If you can share the full text, I'd be happy to summarize it for you."
                 },
                 {
-                    "title": "In deze Antwerpse restaurants gaan BV's graag tafelen: van pasta tot carpaccio en Belgische klassiekers - GVA",
-                    "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONVNBTXBPYnI4MmpaV2R5UmN5cHFQQUltNlhTSDFJN3BmTGFacXhiU0tDUkk0eDJRLWd4eE5FbWViaDUzcFRoZTJieW9QM1pmRUo2Z091YTV2MW1SRlg3dFFsNDRfTkc0aG42UTU3STJ6VDNnUWEyVk5DeE9vYkdLbkw3WDRqX1ZnVzVXRDhGNUNYd0pJSkZIRy1tUDhQVkdzdUh4Tm9Ba0NGMkdveVVTTjdHSjFMRUtwUWlVS3RfRzVMU041b0IxSUMyR2x3NmltUDlxakF4MHZhMEJRdWYzanRXaHVwZlczbnd4VjFfQ1gyd3N1cU8yZGdja2w1Ums2cVROWEFEaWI?oc=5",
-                    "publishedAt": "2026-11-26T08:30:00.000Z",
+                    "title": "Materia Osteria opent de deuren in Zurenborg, mét Gaetano uit ‘Mijn Restaurant’ in de zaal: “De reservaties gaan heel vlot” - Nieuwsblad",
+                    "source": "Nieuwsblad",
+                    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNZks2elBiRFlEdjhfNXFwZzd5MjFUTmRQRWRlbzR0QmpwOXM0MnZWX3hYMTNZS2dVek5WS1FMcWxmc2ptR1hLWGFUVWRLeWxGb3RwbXc1QmRUaW1iaDE3RmFWTnFEVnpxQ0JvUkU2bnpvNTAtVlQwOUtPM3dWUFpOZ21vQ3FGczRLSndhYkRpdnhQT0M0WTE0WlBUR2ZqWnQ5M2tBSm1tSHczNk5ZcFltX0hZZGlxMjQ1ck1zSTItQUVDanRFWmp0ZnpoYld1R0ZhZjRmRXpYa0M3S251Rkw2U2t0V1lPcjVHWkthbmZXOUdSNldtdFpBa0NteFRPM0pONUNTZS0zZFJKQkNXdkRfYXlZLXhsTFdWZGpuTG9RZml4bGNKb2w0?oc=5",
+                    "publishedAt": "2026-12-01T13:30:00.000Z",
                     "language": "nl",
-                    "summary": "I appreciate you sharing this article, but I'm unable to provide a summary since only the title and snippet are available—not the full article content. The title indicates it's about celebrity-favorite restaurants in Antwerp offering pasta, carpaccio, and Belgian classics, but I'd need the complete article text to give you accurate details about specific restaurants and why visitors should care.\n\nCould you share the full article text so I can provide the 2-3 sentence summary you're looking for?"
-                },
-                {
-                    "title": "In dit Antwerpse restaurant eet Kevin Janssens al eens ponyvlees: “Er zijn mensen die zeggen dat het schandalig is - GVA",
-                    "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNcGNxVW1NQkVRRzVRTXBaanBidWFOcjZxWFdjOUlicWNhYnRUS283ZlQtaUxFUGxSZGttQ1p1cFpZMHBqWU5JNjY0ZU8zQXlVQnJsQkh1d1ZMdkp3MXQ4ZUx0ZWlSVVdmWjg0QkctcDBjR2ROQUViTVZiVG56Rk54bGFxOUsySHJCYkpMYTZERXJ2WmkzaXI5TkRJUkNGMGwyUGlMd2tsT0dWY3NZSzYyalBzTEstYmJpeXF6cC1tR1ZWWFlpc0piZFFiOHBCVm5yRENGdnRUNGY1NndFWGlZMllveUdWZFZpYjZzY1dlRXhOQmplZS1paWpheWFPNzVHRVNUNmxPb0hMMGxvN3ZvdXdrRzFhcDQ?oc=5",
-                    "publishedAt": "2026-11-24T15:20:41.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nActor Kevin Janssens has dined on pony meat at a specific Antwerp restaurant, a practice some people consider controversial or scandalous. The article highlights this unusual dining experience at an unnamed Antwerp eatery that apparently serves unconventional meats. Visitors to Antwerp interested in adventurous dining or celebrity dining spots might find this restaurant noteworthy, though the pony meat offering is clearly a divisive menu choice."
+                    "summary": "# Summary\n\nMateria Osteria, a new Italian osteria, has opened in Antwerp's Zurenborg neighborhood with Gaetano Castelnuovo, known from the TV show \"Mijn Restaurant,\" working in the dining room. The restaurant is already experiencing strong reservation demand, suggesting it's become a popular dining destination. If you're visiting Antwerp, this new spot offers a chance to experience Italian cuisine with a recognizable personality on staff."
                 }
             ]
         },
@@ -130,15 +138,31 @@
                     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3I0OEZGb181VFJwSjhpd2ZqNE1NVHJkdWpNYzRNN0VQWXMzSW9rRVZ2Rkh5QmVnTkhwV3FkT0c0YlJ1ZjNCclhkVkJ3V21pNC00aGVqRUw1VnRqMzExQXBTSU5TVEtPa21ZSTljYlRfbXBYS3JoMklZM1FzMlRGX0xCTXJkdU5ZV1lpRWE2QU5IbUU?oc=5",
                     "publishedAt": "2026-11-27T00:00:00.000Z",
                     "language": "pt",
-                    "summary": "I don't have access to the full article content to provide an accurate summary. The snippet you've provided only shows the title and source information from Time Out Lisboa about the best group dining restaurants in Lisbon, but not the actual article text.\n\nTo give you a helpful 2-3 sentence summary focusing on specific restaurants and practical visitor information, could you please share the article body or more of the snippet? That way I can tell you which restaurants are highlighted and why they'd be worth visiting for group dinners."
+                    "summary": "# Summary\n\nTime Out Lisboa has published a guide to the best restaurants in Lisbon for group dinners, highlighting dining spots that are well-suited for larger parties. Visitors to Lisbon looking to organize a group meal will find this guide useful for discovering restaurants specifically recommended for accommodating and enhancing the group dining experience in the city."
                 },
                 {
-                    "title": "António José Seguro também não resistiu ao melhor cozido de Lisboa. Será este o restaurante favorito dos políticos? - versa - lifestyle",
-                    "source": "versa - lifestyle",
-                    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOQ1YxQlF3MkV1Q3k1UUtXWTZneVdiLUVBaFpFVjQ4X0FkZ2xSQmUzTGI2dF80ZnVoc3pzbjh4NElBR0xUeGRQNUUyX2dnUFJOM0hiSFJzMzlCZVBRcFlSYnpfWGlieGpSWXBlemVuSW1nUXlqaE9DWGt6Q3FBUllmVkRIMFVNcWhPVFB3UWdXRVhwbDRBWWRrSzhITFVRYkloTm9yVXB5bjY2SkUzNlZfaHVTZWVUOUdlcG1qc2l3RXdCYTVGSERIUk1PdXN2YlB0OUhWZXY3amxYQjliNW8wSk1XeEdzRjd0VVFzSXZId1BGMDFXeTJZYWNYdnphMTF5dmw5Q2hnVGx3cEhzYktmOTZtWlZQUWozeDVKY043UlFMYlBqcDlV?oc=5",
-                    "publishedAt": "2026-11-29T13:10:20.000Z",
+                    "title": "Há um restaurante escondido em Lisboa com vista para o Parque Eduardo VII - NiT New in Town",
+                    "source": "NiT New in Town",
+                    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNE0tQXIxM2xqSF9OWm45NTA0TEVPeWhPbENTS0xPMmYwRGVSX001N1kzd0RaTUt1ZWZOelpMS1pWbEdtbkNaeWtWMHBVWm9NT3lYX1VjVXlHTUFiRFBFWVRvLWJ3LVl6OU9RUnZ0QVV1Q0tqbnQ1UVVEZEx1YUtUNTA1aGVpcVJxYlI4aWgxVGl3RUItak4tZmV4UlVFeHF1?oc=5",
+                    "publishedAt": "2026-11-27T09:21:00.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nA Lisbon restaurant is gaining attention for serving what's considered the city's best cozido à portuguesa (traditional Portuguese stew), with notable political figures like António José Seguro dining there. The article suggests the restaurant may have become a favorite among Lisbon's political elite. Visitors to Lisbon interested in authentic Portuguese cuisine or celebrity-spotting at popular dining destinations would find this restaurant noteworthy."
+                    "summary": "# Summary\n\nA hidden restaurant in Lisbon offers stunning views of Parque Eduardo VII, making it a noteworthy dining spot for visitors exploring the city. While the article doesn't specify the restaurant's name in the snippet provided, it highlights a gem that combines good food with one of Lisbon's most iconic park views. Travelers looking for a scenic meal away from crowded tourist areas would find this spot particularly appealing."
+                },
+                {
+                    "title": "StayUpon prepara consoada especial em Lisboa, Seixal e Alcochete - Diário do Distrito",
+                    "source": "Diário do Distrito",
+                    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNam5oZU1WMDZ2ajlfQURPMmxHNDl0QnNYbEhvaXdZYTRKQVhwczlDZXZLUjZlOTlVcXFrWW1DXzg3OVZOU0lKU3pyRmlWdFgtRkRzc2NqNkxVWGtjTGsxdzFweG1DSjJMaTJheDVkMHgyVW5TaDdadG1SZmx3aWtzU3lCSVJCRFk3bkJGSmU2VkgxZ0VibUlhZHJnQQ?oc=5",
+                    "publishedAt": "2026-11-27T23:48:12.000Z",
+                    "language": "pt",
+                    "summary": "# Summary\n\nStayUpon, a restaurant group, is preparing special Christmas Eve dinners (consoada) at three locations in the Lisbon area: Lisboa, Seixal, and Alcochete. Visitors to these cities during the holiday season should know about this if they're looking for a festive dining option for Christmas Eve celebrations."
+                },
+                {
+                    "title": "Os melhores restaurantes abertos na Consoada e no dia de Natal - Time Out Lisboa",
+                    "source": "Time Out Lisboa",
+                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTzBISHR1b2llTUtLck5kT0JFQWNub1lHZWhsY1RGbmZBbHZVTGJJOFBmeC05LVBwLUM5OW45Z0p1bi1DcFl0OWY3Ry1SMlpFcHI0by1NXzREeTRrM0xjazhka002b0FXOW1jNnNnUXF4ZmdWUUI3VnUycGt2ZmhYZzFzd0NDTHVZYmQ2TzM0QmZCamV3QXg4c1RWYnhrNUtxNkE?oc=5",
+                    "publishedAt": "2026-11-26T00:00:00.000Z",
+                    "language": "pt",
+                    "summary": "# Summary\n\nThis Time Out Lisboa article highlights the best restaurants open on Christmas Eve (Consoada) and Christmas Day in Lisbon. The guide helps visitors find dining options during the holiday period when many establishments are typically closed. This would be valuable for tourists and locals looking to enjoy a meal out during Christmas celebrations rather than cooking at home."
                 },
                 {
                     "title": "Um restaurante português, um wine bar e omakase. As novidades do Ritz Lisboa - NiT New in Town",
@@ -146,23 +170,7 @@
                     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcl82WmtxMUszMi1jVS15dHhSRGdCMHlfbVNURXFoSS1nb1A1cWdwbFNfdWpINE9QRVZyNklRNXBta2pkd3Vpb3ZtLWRqcnZmakNmNFEzM0FncXRCYnhqVGE3STNsYVdrbGY3R0pKVS15UjN2QXh1NlRWcHVZX294NDRUaHdPclM2bmZxcktGNGFLdTBkZW9HMkZMMF83cnhJU01USkZPYUlVR05heFBDdVU1UQ?oc=5",
                     "publishedAt": "2026-11-28T11:46:00.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nThe Ritz Lisboa hotel is launching three new dining venues: a Portuguese restaurant, a wine bar, and an omakase spot. Visitors to Lisbon should care because these additions offer diverse culinary experiences within a prestigious luxury hotel, combining traditional Portuguese cuisine with contemporary dining concepts. This makes the Ritz a more comprehensive destination for food-focused travelers rather than just accommodation."
-                },
-                {
-                    "title": "Menos 1 estrela Michelin em Lisboa: restaurante Epur fecha por “razões financeiras” | Gastronomia - Público",
-                    "source": "Público",
-                    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOHJFUF9kclBiQVR6LVlTTnJSRE5YcnM2MlBHMGY0eGs1UHFvQzhRMU5YMGNZeGNydWk2SUJ2NlAwYVhXRHJsNWRia3RLNl9KdktnT01GNTVkZmRTQ0h3TWc3dC1HZnI0SkRVa1V4MVU4cUhiajhaVm5tQ1BydFF5Um43eTFCYlNwVHV5UllyVk5DY3ltOXY3Z1o0d2ZsRnh0dTNLVWY1WHktbkI1X2owYldodTB2UEpzMW04OE84OUg0UzF3Q2J2TGQtbXA4UEU?oc=5",
-                    "publishedAt": "2026-11-25T19:37:37.000Z",
-                    "language": "pt",
-                    "summary": "# Summary\n\nLisbon's Michelin-starred restaurant Epur has closed due to financial difficulties, reducing the city's count of Michelin-starred establishments. This is significant for food enthusiasts visiting Lisbon, as it eliminates one of the city's fine dining options that had earned recognition from the prestigious Michelin Guide. The closure highlights challenges facing high-end restaurants in the current economic climate."
-                },
-                {
-                    "title": "Lisboa perde restaurante com estrela Michelin no fim do ano por “razões financeiras” - SIC Notícias",
-                    "source": "SIC Notícias",
-                    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOXzE2Q3FEcUt0UmtKanU3ZlhULW9IcTR2dDlVZW9fSUgzZjRQQ0E0YkhLa1ZFTTVRRkJwQnhnMlRFVE42aU1JdkY2VWZFemdQRmhfNlJNLUQ0OHVjX19SRnVnNGVnZmVaaDRtSlAwNjY4MHZSWmUxaXd6dHJxOWFaR0lHR3VMQVZkaFJzTXJpOFJmSzdPMXlFeDh1SFZsODlPZmVLbVczZ0F5cWZtSTNPMVJ0ck52RDlJdE1sTklEM3ExYVRtM2xNaEZpYkszREhjU0hfMzM5dXlYVk5mcFFzelcwR1lETkNO?oc=5",
-                    "publishedAt": "2026-11-25T18:54:12.000Z",
-                    "language": "pt",
-                    "summary": "# Summary\n\nA Michelin-starred restaurant in Lisbon is closing at the end of the year due to financial difficulties. While the article snippet doesn't specify which restaurant is closing, this is significant news for food lovers visiting Lisbon, as it means one fewer high-quality dining option and represents a challenging time for the city's fine dining scene. Visitors should note this loss and may want to book reservations at other Michelin-starred establishments while they're available."
+                    "summary": "# Summary\n\nThe Ritz Lisboa hotel is launching three new dining venues: a Portuguese restaurant, a wine bar, and an omakase spot. This is significant for Lisbon visitors because it adds diverse, high-end dining options in one of the city's most prestigious locations, offering everything from traditional Portuguese cuisine to Japanese fine dining and curated wine experiences."
                 }
             ]
         },
@@ -170,20 +178,36 @@
             "places": [],
             "news": [
                 {
+                    "title": "Park Square Barristers Supports Future Advocates at Newcastle Big Bar Meet Up - Park Square Barristers",
+                    "source": "Park Square Barristers",
+                    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkNHOVlfWnN3T2RiZlB1OGtqeDYwbXlxckl5SnpVS2pRRjcyZHBHWllQUHFOYUlELVVDNjVxaFBOejNrb1dWNmJxV3Nrekt4TzJfaFVuTXlwSjdxYVJKcnowZHRnQnFueUxUUHJXRlJzdEgxMWNQc1dBa3pJNzctWVBHMkY0cVNvbWk3VHJyRWVTYnFLN05PZnpabUJmTnkwT0FXbkxIa0xRNDZHUzlrVUlVb1VpRFBR?oc=5",
+                    "publishedAt": "2026-12-01T16:21:08.000Z",
+                    "language": "en",
+                    "summary": "I appreciate you sharing this, but this article isn't actually about a restaurant or food news—it's about Park Square Barristers (a law firm) supporting legal professionals at a networking event in Newcastle. There's no restaurant, food spot, or dining-related content to summarize. If you have a food or restaurant article you'd like me to summarize, I'd be happy to help with that instead!"
+                },
+                {
+                    "title": "Newcastle pub named among UK's 50 best gastropubs for 2027 - Hexham Courant",
+                    "source": "Hexham Courant",
+                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPekUtM200WFRCUkphaHppME5uVnlRbzZRaXlNTnNRWUxic0x4TGFUblVwX1RaajBGVzhOUF9lVTVtc3hCM19IaUlBS0VNMzItbEpEMmh2RTVrZ01GNi1GTER5SUVYaHFZQkVycWttUjJDY09EdFgxM3ZYWTl3dVZwVnBxRm1PdnJWMlFFUUJ4MVVkYURzOVJlcjA3a25Jd1Z3UEE?oc=5",
+                    "publishedAt": "2026-12-01T05:00:00.000Z",
+                    "language": "en",
+                    "summary": "# Summary\n\nA Newcastle pub has been recognized as one of the UK's 50 best gastropubs for 2027, though the specific pub name isn't mentioned in the snippet provided. This recognition signals that Newcastle has quality dining establishments worth visiting beyond standard pub fare. Visitors to Newcastle looking for elevated pub food and atmosphere should consider checking out this acclaimed spot and similar highly-rated gastropubs in the area."
+                },
+                {
+                    "title": "Former Newcastle striker who failed to score a single Premier League goal joins eighth-tier Potters Bar Town in third transfer of 2026 - Goal.com",
+                    "source": "Goal.com",
+                    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb2JfczVRejBDUEpWdkp6TzZRUkdzaVBvYXEzTi1ZOGNmRDZ3dUppZFBXdkVnWmlrVmdWNm1xZ0QxdVQyMDZwR0s4bzRZRmdYaDJDblVyYXFhcjFFOUxheUlERUkwV3VBVll5bEhQelRCYWs5MlFfZGJDeUNfQ3AzbHdSSzNVMk9wTUpUOE1icy0zdmdsc0NwTlpJclkyd3JMQlk4d3h5QXUyMFp6RURRYk9LMzZtR3Jvc1ZTR3p5NUM3X01GaFNMaW5iVQ?oc=5",
+                    "publishedAt": "2026-11-29T10:10:28.000Z",
+                    "language": "en",
+                    "summary": "I appreciate you sharing this, but this article isn't about restaurants or food—it's about a football (soccer) player transferring to a lower-league team. There's no restaurant or food spot mentioned, so I can't provide the food-focused summary you requested. If you have a restaurant or food news article you'd like summarized, I'd be happy to help!"
+                },
+                {
                     "title": "'Pure intensity and commitment!' - Matthias Jaissle hails Newcastle mentality after Harvey Barnes and Lukas Hornicek seal historic Brighton win - LiveScore",
                     "source": "LiveScore",
                     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOTUJVZ19HLTkzLXVpZHp0d09lSWdjOWVBSGdaa2F1RlBKaXdxcFJkVUJBUnB3WWhfRHM3UUgzS2lINFhsc2hZYWxNcmxVZUNoeHJmcndFNE9zOVBKd3lGV3Y2RlpidTM5VXpsSXk2WjZZWUtCRkdwUGQ0T0Y2YUNuV0xRSnc0MjRHZGx2bzE1VzZmTGVMVVBub1dNTXdTT29UMGJiTVg1dWJKRWc2REV6NFdwcnBPdEdBQXZGZDk3SDZlZGx4TjNXMENFY3Z0NjVORmlpVmJnSlg5RFl1UU5QTjZUeGNfODN5elRDOFZFSHZfRjRzNS1VNERkUmlMN1hIRjRTVHdDTGJhN0Jmdnh3M0c1MzhqSU9zM2JUWEtKQjZqUlJ3cHdvUDNB?oc=5",
                     "publishedAt": "2026-11-30T09:52:11.000Z",
                     "language": "en",
-                    "summary": "I appreciate you sharing this, but this article isn't about restaurants or food—it's about a Newcastle soccer/football match against Brighton. The snippet mentions a manager (Matthias Jaissle) praising his team's performance after a win, with no food or dining content included.\n\nCould you share a food or restaurant news article instead? I'd be happy to summarize that for you!"
-                },
-                {
-                    "title": "Former Newcastle striker who failed to score a single Premier League goal joins eighth-tier Potters Bar Town in third transfer of 2026 - Goal.com",
-                    "source": "Goal.com",
-                    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSHlRMWZBM29OQ242S0ZTdkFraWRnZkRYMjRCNUVWQmNLMGY4S0F6bVhaYi1KN0tKODliY2FMZUJqTEhrY1JIV2p3bXJyWnFNaEZsNkNMNGFVVXlJN29rUjhyZ2ktTDlYTHFzaFE0YS13ZjhfWW5ZeWwzLUtxcmFEbUVvaHdQek1yMDBjMTBQVHpyY2U1VjhUOVdoajJFeDh2cGt5VUJrWWIyLUhkeThHaVRONjF6MnJSa0FubkNrVTRIdUdYaGY0?oc=5",
-                    "publishedAt": "2026-11-29T10:10:28.000Z",
-                    "language": "en",
-                    "summary": "I appreciate you sharing this, but this appears to be a sports news article about a footballer's transfer, not a restaurant or food news article. The content discusses a former Newcastle striker joining Potters Bar Town and has no connection to dining, restaurants, or food establishments. If you have a food or restaurant article you'd like me to summarize, I'd be happy to help with that instead."
+                    "summary": "I appreciate you sharing this, but this article isn't about a restaurant or food news—it's about a Newcastle football club match against Brighton. The article discusses a soccer game result and manager Matthias Jaissle's comments on the team's performance, not food or dining. If you have an actual restaurant/food news article you'd like summarized, I'd be happy to help!"
                 }
             ]
         },
