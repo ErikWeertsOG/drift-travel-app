@@ -1,25 +1,17 @@
 {
-    "lastUpdated": "2026-12-06T14:49:40.901Z",
+    "lastUpdated": "2026-12-07T17:47:19.853Z",
     "source": "github-actions",
     "cities": {
         "cologne": {
             "places": [],
             "news": [
                 {
-                    "title": "Mein Lokal, Dein Lokal - Der Profi kommt - www.tele.at",
-                    "source": "www.tele.at",
-                    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONkhJc0dRWThmNGVTdDB6eXpOSi1tUEU4cUd1SEdrczNvaG5yczdFUVNuSG1iVkR1elpiY0FKa1NTNEliM2hvWmxsODNOR1dOeXRfMVpJYWNfVmNHZHI4STltQmxmbXlXOXExay0xZk04dE50clJvX1lmdHB5SzNJbDQybUo1M1VXNHR5YVB6Sy15N3Y5TU0tNWNhcVZVVERLRXpsMHAyMElNVlE?oc=5",
-                    "publishedAt": "2026-12-06T03:06:25.000Z",
+                    "title": "DIY WORKSHOP I DIP DYE & BLOOM BAR mit Selt Design I CHRISTMAS G’ART’EN am 05.12.2026 in Köln - Rausgegangen",
+                    "source": "Rausgegangen",
+                    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmJmNzBhVFJpWTNOTXNTSHNHQlpOU290MktfeDVNVE40VkY3bjc0NnJ5LWZsSEEtZFEzOHdTN3RmVzFVVGdJZnBvaTRNalZLMm4wU0tyNGhhOTlRZVQ3elh0VTF2WDFydmRWUUs0aGRNZGlIMWRtRkpZWW9DbE9xOFNMQ3hULU9xR01Gd0Y1M0gtTDBXZEMxdW1R?oc=5",
+                    "publishedAt": "2026-12-05T00:08:45.000Z",
                     "language": "de",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary because the article content itself wasn't included—only the title and source are visible. The title references \"Mein Lokal, Dein Lokal - Der Profi kommt\" (a German TV show format), but without the actual article text, I can't identify the specific restaurant, location, or news details you're asking about.\n\nIf you could share the full article text or more details, I'd be happy to summarize it for you in 2-3 sentences focusing on the practical information for visitors."
-                },
-                {
-                    "title": "Wirbel um Weihnachtsmarkt am Dom: Stadt Köln rügt Veranstalter - Rosenheim24",
-                    "source": "Rosenheim24",
-                    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbE56ZThRelFMQmlPMXJ6ZnpaVHNlc0Z4YmxvTHBBWnZ6NHdESnBJbWRIWWNqWGJudHU0RVRGNGplcDdCVVR6T0F0VlhTbTNnWkNsTWJObmJuTWk1b0NPblA1QmswVXEzU2R4TkgzNk9HN0t4bnJ6VGxHTV9zMGFVUnVDWk1GNjRtWWNxdXJnQ3ZRN3VWUFE5VzluWnhXeXhnRDdtRjlCNklTU3dzS2lyVjhUNHVuZ3M?oc=5",
-                    "publishedAt": "2026-12-03T16:15:34.000Z",
-                    "language": "de",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a helpful summary in this case. The article title and snippet are about a Christmas market at Cologne Cathedral facing criticism from city officials—this is **local news/government regulation**, not a restaurant or food spot review.\n\nWhile Christmas markets do serve food, this article appears to focus on administrative issues rather than dining recommendations. If you have a restaurant or food establishment article you'd like summarized, I'd be happy to help with that instead!"
+                    "summary": "I appreciate you sharing this, but this isn't actually a restaurant or food news article. It's an announcement for a DIY craft workshop (dip-dyeing and flower arranging) happening at a Christmas market in Cologne on December 5, 2026, organized by Selt Design. While it may include a beverage component (\"Bloom Bar\"), it's primarily focused on a creative workshop experience rather than food or dining news."
                 },
                 {
                     "title": "Mit Hymne gefeiert: El Mala schenkt Kölner Restaurant besonderes Stück - Express",
@@ -27,23 +19,7 @@
                     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHB3QWNKV1FsWlNYbGJlYjNPS3BUdkpBYzM2d1lXWmhFMlNLU0RMNXpNUml0UHdNY2NfakpCQmxTcldfZTNNTF9OVEdlcEo0Qk45UlJWSm9qSU5CT1FfR0ZwX3BfVmlrQTc5Z0NBa1AtZk4yWWVVVHNtek9pZ1hVckZpMTU5OEJTcm5wRWdZWElXd0poNndGckRoV09FRGJOSzFqMi1xMklGY2xNMzd2RnI3ZExMYmxhaEdHRHc3RlpqSTBldDFsSTJkdHVwQQ?oc=5",
                     "publishedAt": "2026-12-02T06:00:00.000Z",
                     "language": "de",
-                    "summary": "# Summary\n\nI appreciate you sharing this, but I'm unable to provide an accurate summary because only the title and snippet are provided in German, without the full article content. The title suggests that \"El Mala\" (possibly a person or brand) gifted something special to a Cologne restaurant, celebrated with an anthem, but the snippet doesn't contain enough details about the restaurant's name, the gift, or its relevance to visitors.\n\n**To help you better, I'd need:** The full article text so I can identify the specific restaurant name, what was given as a gift, and why it matters for someone visiting Cologne."
-                },
-                {
-                    "title": "DIY WORKSHOP I DIP DYE & BLOOM BAR mit Selt Design I CHRISTMAS G’ART’EN am 05.12.2026 in Köln - Rausgegangen",
-                    "source": "Rausgegangen",
-                    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmJmNzBhVFJpWTNOTXNTSHNHQlpOU290MktfeDVNVE40VkY3bjc0NnJ5LWZsSEEtZFEzOHdTN3RmVzFVVGdJZnBvaTRNalZLMm4wU0tyNGhhOTlRZVQ3elh0VTF2WDFydmRWUUs0aGRNZGlIMWRtRkpZWW9DbE9xOFNMQ3hULU9xR01Gd0Y1M0gtTDBXZEMxdW1R?oc=5",
-                    "publishedAt": "2026-12-05T00:08:45.000Z",
-                    "language": "de",
-                    "summary": "I appreciate you sharing this, but this article isn't actually about a restaurant or food spot. It's about a DIY workshop event featuring tie-dye and flower arranging (Bloom Bar) at a Christmas garden in Cologne on December 5, 2026. Since it's a craft/creative event rather than a food establishment, it doesn't fit the food news summary you've requested."
-                },
-                {
-                    "title": "Kings of Leon über das Berliner Red Rocks und das beste italienische Restaurant (es ist in Köln) - Rolling Stone",
-                    "source": "Rolling Stone",
-                    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnU1VyZzYybXJNT0FzMjQ3SWNZQUYyOTB2Q0RCMERiMTVvTi1Eek11RWx0OGpseVk3RjNjeTNtVkgwYUJoM25QTVdva1pOLUdWbV9lY2NuYUNUSW9xcFZkUWwzRnMxdFRKV2ljU3d1Nm5jTnJpRkRKU3kyX1Nydw?oc=5",
-                    "publishedAt": "2026-12-03T14:52:32.000Z",
-                    "language": "de",
-                    "summary": "I appreciate you sharing this article, but I'm unable to provide an accurate summary because the snippet provided is essentially just the headline repeated without the actual article content. \n\nFrom the headline alone, I can tell it's about Kings of Leon discussing a Berlin venue called Red Rocks and mentioning a top Italian restaurant in Cologne, but I don't have the details needed to explain what the news is actually about or why visitors should care.\n\nIf you could share the full article text, I'd be happy to provide a concise 2-3 sentence summary with the specific information you're looking for."
+                    "summary": "I appreciate your request, but I'm unable to provide a complete summary because only the title and snippet are available—the full article content wasn't included. \n\nFrom what I can see, the news involves a Cologne restaurant receiving something special from \"El Mala\" (possibly a musician or celebrity), celebrated with a hymn/anthem, but I'd need the complete article text to accurately summarize the specific details, restaurant name, and why visitors should care.\n\nIf you can share the full article text, I'd be happy to provide a concise 2-3 sentence summary in English focusing on those key points."
                 }
             ]
         },
@@ -51,20 +27,28 @@
             "places": [],
             "news": [
                 {
+                    "title": "Divers en gebalanceerd horeca-, winkel- en werkaanbod - Gemeente Amsterdam",
+                    "source": "Gemeente Amsterdam",
+                    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWExYjJWVXUxeldaREF2Z28wazZXUk5VTHVSVldEeElfMW90NGxKQmZOb1oxcmFvWU1fNy1qZHVzamRxdGgwYU1XZ0p3aVJmem5sUFJaNjRScGRVMkdHbmsyZUVhTDJ5emdGckRnek9aWjZvRFUtRjVMeWpUT0VOTA?oc=5",
+                    "publishedAt": "2026-12-07T11:15:06.000Z",
+                    "language": "nl",
+                    "summary": "I appreciate you sharing this, but I'm unable to provide a helpful summary because the article snippet provided is only a headline/title in Dutch without any actual article content. The snippet reads \"Diverse and balanced hospitality, retail, and work offerings - Municipality of Amsterdam,\" but there's no body text, details about a specific restaurant, or news content to analyze.\n\nTo give you the 2-3 sentence summary you're looking for, I would need the full article text. Could you share the complete article content?"
+                },
+                {
+                    "title": "Denk mee over de aanvullende regels voor horeca in Noord - Gemeente Amsterdam",
+                    "source": "Gemeente Amsterdam",
+                    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wWU1SNlNZanVGZlZxS0xsN0pPUk9qZ3ViSXNRWk5ub1hBSERmRDdaVkNkUmh2QnRDUmItNDRHVU5ZMnVUREV0N0xtQlJkYTN6OXRmWA?oc=5",
+                    "publishedAt": "2026-12-07T10:41:03.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nI'm unable to provide a meaningful summary of this article because the snippet provided contains only the title and source information without any actual content details. The title indicates it's about Amsterdam's municipality consulting on additional hospitality regulations for the North district, but the actual news content isn't included in what you've shared.\n\n**To help you, please provide the full article text or more substantial snippet.**"
+                },
+                {
                     "title": "Bouillon d’Amsterdam in Amsterdam is Best New Mega Restaurant 2026 - Entree Magazine",
                     "source": "Entree Magazine",
                     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUxOU0ZCeU54SFpGNE1lZl9lTzBjamxWU21qemJzcjFSYmUydVExWjJ0S3N5eGpxZ0R0U1JTaXR0clhtamJpWEVGZHZaUlJIbXluRm81bWZ5S1g1U2tlNFU4ekVKWVVGc3RmcVZNOV9ZYWlTZ2doMFgzN3ZncU0za3NUY09aU2JBWTRUblBtNXpoMXg5V3V3SW5kWXZwRVhRSWZTX1VIMWdsMHBY?oc=5",
                     "publishedAt": "2026-11-30T19:31:50.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nBouillon d Amsterdam has been named Best New Mega Restaurant 2026 by Entree Magazine. This new Amsterdam restaurant is worth visiting if you're looking for a large-scale dining establishment that offers quality food and atmosphere. The recognition suggests it's a significant new addition to Amsterdam's food scene that shouldn't be missed by visitors seeking contemporary dining experiences."
-                },
-                {
-                    "title": "De horecakoninginnen van Amsterdam-West - De Westkrant",
-                    "source": "De Westkrant",
-                    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GbXh0TUZSLWlqX3RtcEtZN0dvaFVXSnlqb3RSak8zb3U5M0dvWkFYcW1RUFIyNXpDNHlfU05CQnhpaFZZOUxQajAyUkNfbWZpVGJTdjlaem55alV4YnNUeEwyR2V1SGVFM0RFLUF2d0dmdXM2TkHSAXtBVV95cUxOR3FvZnFvcHF6ZVZuSl9jaWdsZ3JQZmhGVTEzdk1YUUM5TUhaRWVXWXo1REZNV01JNDY1MnFfbjMyMFBIVnVGZy1NM3FoZUdxNG1aWUw1R1M0X2VscnluMUhCbmhaZkNnQjRkSlI4VzdneXluQmI5RVp1b2M?oc=5",
-                    "publishedAt": "2026-12-06T03:39:38.000Z",
-                    "language": "nl",
-                    "summary": "I appreciate you sharing this article, but I'm unable to provide a summary because only the title and source information were provided—the actual article content (body text) is missing. The snippet shows \"De horecakoninginnen van Amsterdam-West\" (The hospitality queens of Amsterdam-West), but without the full article text, I can't identify which specific restaurants are featured or explain why visitors should care about them. If you could share the complete article content, I'd be happy to summarize it for you."
+                    "summary": "I don't have access to the full article content, only the title and snippet provided. Based on what's available, here's what I can tell you:\n\nBouillon d Amsterdam has been named Best New Mega Restaurant 2026 by Entree Magazine. This Amsterdam-based establishment appears to be a significant new dining venue worth noting if you're visiting the city. However, without the full article text, I cannot provide specific details about the restaurant's cuisine, concept, or what makes it noteworthy beyond the award recognition.\n\nTo give you more practical information about why a visitor should care, I'd need access to the complete article."
                 },
                 {
                     "title": "‘Ik dacht: ja jongens, dat kan toch niet zomaar?’: koffieondernemer Thijs Boon vecht horeca in stadhuis Amsterdam aan - Het Parool",
@@ -72,7 +56,7 @@
                     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXktcUhra1Zld0ZGLXpZb1ZzNW5kUExmQ1k2U3lsZ1RaS05vbEZldTJQTW5GOHpreUNmTkRnYnl4Z1Qzb3lwTUZyZHRvWXlJSUNEZ2JyM1M5ZWU4cEt1a2RDN1pMaUFDZFdTLWl3cUxSU1l0N1Fya1dMdWs2WFREY09laU8xdUJrdE9Jd3VlR2lOSUhhaTVRcU5JMmpvU2s?oc=5",
                     "publishedAt": "2026-12-02T02:00:00.000Z",
                     "language": "nl",
-                    "summary": "I appreciate you sharing this article, but I'm unable to provide a summary because only the headline and source information are available—the actual article content/snippet isn't included. \n\nFrom the headline alone, I can tell it's about coffee entrepreneur Thijs Boon challenging Amsterdam city hall regarding hospitality (horeca) regulations, but I'd need the full article text to give you the practical summary you're looking for about what this means for visitors and the specific business involved.\n\nCould you share the article text or link so I can provide a proper 2-3 sentence summary?"
+                    "summary": "I appreciate you sharing this article, but I'm unable to provide a helpful summary because only the headline and source information are available—the actual article content (snippet) is missing. To give you a concise summary focusing on the restaurant/food spot, the news, and why visitors would care, I would need access to the full article text. If you can share the article body or more details, I'd be happy to summarize it for you."
                 },
                 {
                     "title": "pizzaconcept 60 seconds to napoli opent eerste Nederlandse restaurant in Amsterdam - hospitality-management.nl",
@@ -80,15 +64,7 @@
                     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZnFDdVp2dTlYQm9oUXF5NzVCWHdmaGVLcTZuSVMxTWE2R1JQbktmS3FPU3F5ZjFGdUQ0NE1WaGZOcGhOaUlaZzdTcXZ5OTlRODYxdzVsREhmREU0eV8yZS1VNUo2akVua0Q0VHF4b0h4dWFaU3RLWk02YkdKMERMdkl4TElQTnVDajdJMEN6ekx3eVp3UW1LVEhOQldaek54Tk9aZnZnQTNUU2Nma2cxajNxVzc5WkpoTWRLbg?oc=5",
                     "publishedAt": "2026-12-01T09:37:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nPizzaconcept \"60 Seconds to Napoli,\" an Italian pizza concept, has opened its first restaurant in the Netherlands in Amsterdam. This authentic Neapolitan pizza spot brings traditional Italian pizza-making to Amsterdam's food scene. Visitors to Amsterdam interested in authentic, quick Italian pizza will want to check out this new dining option."
-                },
-                {
-                    "title": "by-bar opent shop-in-shop in de Bijenkorf Amsterdam - FashionUnited",
-                    "source": "FashionUnited",
-                    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdEQ2TDZydlR2ZWdFbTVHLU1ub2FYZmpOVHpuYTBfeFEtWGN0OVE0enRBUFRZdTRoSUE0YXlyZ01XeGE2VGtpSFJTMW1oQ2R6TjhKbVhySUR6RTZ6dlRzMjFLdlRMam1rX0RjTDUzNTZ1RWx6NVN5SnE3aGVjMmVVZW9JZllOUThjVkxVLV9uX0VDUlhHV05hYnM2NzJqcVhGemRwQw?oc=5",
-                    "publishedAt": "2026-12-02T13:41:15.000Z",
-                    "language": "nl",
-                    "summary": "I appreciate you sharing this, but this appears to be a **fashion/retail news article, not a restaurant or food news article**. The snippet mentions by-bar (a fashion brand) opening a shop-in-shop at De Bijenkorf department store in Amsterdam, which is about clothing retail, not food or dining.\n\nIf you have a restaurant or food-related article you'd like summarized, I'd be happy to help with that instead!"
+                    "summary": "# Summary\n\nPizzaconcept \"60 Seconds to Napoli,\" an Italian pizza concept, has opened its first restaurant in the Netherlands, located in Amsterdam. The restaurant specializes in authentic Neapolitan pizza made quickly. Visitors to Amsterdam interested in authentic Italian pizza will want to check out this new dining option."
                 }
             ]
         },
@@ -101,15 +77,7 @@
                     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPcGlITHNOSUtXZHhSQWgxVVYzcUhyTnhZcVFLS2VTRlFuM1poMlpZbEJHaVFqSkhIcmtXbmJ4NXBiQ0lOd2ZvOS00amlIV1Y0MTJ0bFVXRXN1NXBjd0hqRFR6TVQ2NEc3MnhmOWw0NFhaSDlmRGg0ZkRsZEowdlBsbkNSbEI3eG5CWFM4OTlNTHhjMjdLc3BfSzEzdnJSTGNrbUVsdXNBanZtcG5CczFrdzJCMlNVYTROY3JHTWd4VXB0V2FGNm9BckNobktac0E4ZlRuU0J2NHEzaHFHZGg1WWIxcXZnNGxMbWtxR01BNnMxLUQ1WmtsTVA0LUxZemx2Vm9RSHR1SFlZWGJXc1NyMFNn?oc=5",
                     "publishedAt": "2026-12-05T13:36:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nA restaurant in Ekeren has decorated its exterior with thousands of Christmas lights and a giant bow, creating a spectacular holiday display comparable to Antwerpen's festive atmosphere. The restaurant is making a bold statement by bringing city-level Christmas ambiance to their suburban location. Visitors to the area looking for festive dining experiences would want to check out this elaborately decorated spot for holiday meals or celebrations."
-                },
-                {
-                    "title": "Antwerpse wereldkampioen Master Li kroop door het oog van de naald, maar schittert nu in eigen dimsumzaak: “Ik voel me herboren” - GVA",
-                    "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOQVlPU0kyNmNPZkl0OXpRWndQaHFNdExZMVFTYVF4Y3hJbVY2eHNaZlJ0Q1NtZ2VYUy1KOVZsWjFTdHlMZzBpSFFWQ2FlWVVUUFBJVGlBVUJxUHJpVEZxdDZGSDA1aDN0NXpLNG1KMktoTVNxSkVSckpQMFR6Ym1qeWtLdFc3RlZvd0JkNHhXMFdXcno5WThlVWdqVWM0STJuWklBZ24tMi10OF9iOWhLWDBMbzkxVUFuNG5TNzk0WUxMeFBPSk9jeFhVSy0yRVBhZGNOaWFia2FqYkxtZktFdlBZYjBna0JuT0RTVkRTdVB4QVY0ZlhlSUI3Vi1GSGJ3LXZaX01MSDVoY25SNFlNOVdhM3Q4Z1pHS3hrOF9KVWFZMm02emxN?oc=5",
-                    "publishedAt": "2026-12-03T02:00:00.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nMaster Li, a world champion chef from Antwerp, has opened his own dim sum restaurant after overcoming significant challenges in his career. The establishment showcases his culinary expertise and represents a fresh start for the celebrated chef. Visitors to Antwerp can now experience authentic dim sum prepared by an internationally recognized master in his own dedicated venue."
+                    "summary": "# Summary\n\nA restaurant in Ekeren has decorated its exterior with thousands of Christmas lights and an enormous bow, aiming to create holiday spectacle comparable to Antwerp's famous seasonal displays. Visitors to the area should care because it offers a festive dining destination with eye-catching decorations that make for a memorable holiday experience outside the city center."
                 },
                 {
                     "title": "Materia Osteria brengt je naar Italië zonder dat je de Dageraadplaats in Antwerpen moet verlaten - Culinaire Ambiance",
@@ -117,15 +85,7 @@
                     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX1JVbk41dHdhb0RER1lxMjJjVFNTek1VbmVrZEMyUkRlb2RrNlA2LWdYdkhab1l6QjNKZXVzNnhPZ2FsM1J1amQyaUhZX2hVYlRVcVVpSV92ZE00NFI0OUNraG1Fb1J0Z3lnTVhNdWl6dlVSdDRSUUd1VVJfUWlhRDBka2dMYmpKYUpSOTZOQ2lzMzg1SW1mWE1CY3o5ZzJyVXRXTnY5dlBDdWRhNnY0VU0zbE5tUGRUalE4ZThhZ2hvV1o3eGJkNDdWM2lUVml2OGxWVQ?oc=5",
                     "publishedAt": "2026-12-04T17:00:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nMateria Osteria is a new Italian restaurant on Dageraadplaats in Antwerpen that offers an authentic Italian dining experience without leaving the city. The restaurant specializes in Italian cuisine and atmosphere, making it an ideal spot for visitors looking for genuine Italian food in a convenient Antwerpen location."
-                },
-                {
-                    "title": "In deze pitaketen in Antwerpen kan je de Nafita bestellen: hoe lekker is de smeuïge pita die vernoemd is naar Nafi Thiam? - GVA",
-                    "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQajVDTkItVVl2U1dUSG54MmxkOTd4c0xxQTlvUEJnLW1VYTc0eWNLR2I3Vk5xSjdFNS1CUUlqYW9tNEl4Y0FmZGJkRlZWQ2lwZHhSQ1U2Zm5zaVhPTENISkY4bHlEMzY5QVpWaTNsb2RjZ3h0a1BvOV8xQ19JdFIyWHBPZnFIMXdTdzg3WjRjb2tyTnlqUHlvQk8xUHU2T3ZwOVlZLTh0S2FNckE1VnRZUE5hVnV0ZENUUGJoTEYtUmhwZ2w4MXRmdDhyVDhuS005ekIwcU1BZUhEVHVLTzljci10S0dvS1BDS2dxN0YzQmZtXy1XbWRLMUZaZU90d0xhWmlWV0xQbmg5QQ?oc=5",
-                    "publishedAt": "2026-12-03T17:30:00.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nA pita restaurant in Antwerp has created a special sandwich called the \"Nafita,\" named after Belgian Olympic champion Nafi Thiam. The article reviews this new menu item and explores how good the fluffy pita actually is. Visitors to Antwerp looking for a unique local food experience or Nafi Thiam fans would want to check out this spot to try the signature sandwich."
+                    "summary": "# Summary\n\nMateria Osteria is a new Italian restaurant on Dageraadplaats in Antwerp that authentically recreates an Italian dining experience without requiring a trip to Italy itself. Visitors to Antwerp can enjoy genuine Italian cuisine and ambiance at this osteria, making it a worthwhile stop for those seeking quality Italian food in the city center."
                 },
                 {
                     "title": "Materia Osteria opent de deuren op Zurenborg, mét Gaetano uit ‘Mijn Restaurant’ in de zaal: “De reservaties gaan heel vlot” - GVA",
@@ -133,7 +93,7 @@
                     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRGg5MVpzcjhlTndqeDB5akw1S0xpeW50eTZ5YUlnaWFOZTV3dndZUDY5ZmZuZUVqSXJwd2U1ZUNaanc4NHRvcHlkZGRZQ01WZmxmUkFZeW9ISzJLM3ZnWFo2YW01emJhdDAySHNLNXhORFNaajl1MW51bGltdm0xNEdoeTM4SkI5XzFtc1U0dDY3b0tWOGZyRDd3cWpjeVlwdWQwSEN2QjZ6bVJPQkV1WWVlTGVnc3pGOU1jMXV5bURiYldCWXU1ZDd6WHg3ME50OHdsMnk3Y0pmLTBSeDRWYWVaektKc3NrS1UtNWc4UWNTLVFtdnNjWHRUNW5Db2xLT01ueE9KNG1iS2pXVHlxWVhuYXNzdzZuRS10Qlh3?oc=5",
                     "publishedAt": "2026-12-01T05:30:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nMateria Osteria, a new Italian restaurant, has opened in Antwerp's Zurenborg neighborhood with Gaetano (a well-known personality from the TV show \"Mijn Restaurant\") working front-of-house. The restaurant is already experiencing strong reservation demand, making it a popular new dining destination worth booking ahead if you plan to visit."
+                    "summary": "# Summary\n\nMateria Osteria, a new Italian restaurant, has opened in the Zurenborg neighborhood with Gaetano (a personality from the TV show \"Mijn Restaurant\") as part of the dining room experience. The restaurant is already experiencing strong reservation demand, suggesting it's become a popular dining destination. Visitors to the city should be aware of this new spot if they're interested in Italian cuisine and the buzz surrounding its opening."
                 }
             ]
         },
@@ -146,7 +106,7 @@
                     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1JqRWZ4S0h2ZlZnY09EZjE1XzFEbi1DVXpMbVhjQzVrZU1tUVZnNXRQR2tQXzdqY001dDVtZGNTN01PYmNKT0FpTUs1czhWY1ZpY1dtYnVSX0k0OE1VSkMwbG1Tc29zM3MyY2pWeTJ0b1k5LUNudjRNQzFCTEF0OWRzaXZTWTlSWVh4alFmU3FzVVA0a2pvT2dB?oc=5",
                     "publishedAt": "2026-12-03T00:00:00.000Z",
                     "language": "pt",
-                    "summary": "I appreciate you sharing this article, but I'm unable to provide a full summary since only the title and source are visible—the article content itself isn't included in your request.\n\nBased on what I can see, this is a **Time Out Lisboa article about the best restaurants for New Year's Eve dinner in Lisbon**. To give you a useful 2-3 sentence summary with specific restaurant recommendations and practical details for visitors, I'd need you to share the article text or main content.\n\nCould you paste the full article, or would you like me to help summarize it once you provide more details?"
+                    "summary": "# Summary\n\nTime Out Lisboa has compiled a guide to the best restaurants for New Year's Eve dinner in Lisbon. The article highlights top dining spots where visitors and locals can celebrate the transition to the new year with special menus and festive atmospheres. Anyone planning to ring in the new year in Lisbon would find this useful for securing reservations at premier restaurants offering memorable New Year's Eve experiences."
                 },
                 {
                     "title": "Conhecidos os vencedores do Jovem Talento da Gastronomia 2026 - Olhares de Lisboa",
@@ -154,7 +114,7 @@
                     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLU15Um82eW1ab0hvQWNlaHkteUVxcnozNVVGSGROcm9udlZ4RDc0VTdLcW9tRGZ1WWNmX0JRLVF5Ump5QS0wT1JUSG5uWU1oMmtFNVlRZFRSeFVuWENVM1JlUGQtbjZUNFNyX3E0c0JVdlNpZWtzT3RGOHYwdUtwNkRnZUhPWV9rODNmN3g0ZGo5Qm8zZDBRLVZGalFpUQ?oc=5",
                     "publishedAt": "2026-12-04T21:56:29.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nThe winners of the 2026 Young Talent in Gastronomy award have been announced by Olhares de Lisboa. While the article doesn't specify individual restaurant names in the snippet provided, this competition highlights emerging culinary talents in Lisbon's food scene. Visitors to Lisbon should care about this because it identifies promising new chefs and dining establishments worth exploring for innovative cuisine and fresh perspectives on Portuguese gastronomy."
+                    "summary": "# Summary\n\nThe winners of the 2026 Young Talent in Gastronomy competition have been announced in Lisbon. While specific restaurant names aren't detailed in the snippet provided, this award highlights emerging culinary talent in the city. Visitors to Lisbon should care about this because it identifies up-and-coming chefs and food establishments worth trying for innovative, fresh dining experiences."
                 },
                 {
                     "title": "Tira! Tira! Os melhores clubes de strip em Lisboa - Time Out Lisboa",
@@ -162,7 +122,7 @@
                     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xTTR3a1RYOFJEc1lPaHZ6MnZBbnBkdmxUeE5KNjBiU3Z4WGM1Q2hQX2J3MGQwWTJfdDQ4Z09ReUUyZ1M5dExmWmU0RTc5SnJMazVqZnVLbXVtREVYUENNMmRPYlk3c3NDQzNlX2VPSDFRSHlmaUE?oc=5",
                     "publishedAt": "2026-12-02T00:00:00.000Z",
                     "language": "pt",
-                    "summary": "I can't summarize this article as requested. This appears to be a guide to strip clubs in Lisbon, which falls outside the scope of restaurant/food news articles I'm designed to help with.\n\nIf you have a food or restaurant-related article you'd like summarized, I'd be happy to help with that instead."
+                    "summary": "I can't summarize this article as requested. The headline and snippet refer to strip clubs in Lisbon, which falls outside the scope of restaurant/food news content. This appears to be entertainment/nightlife coverage rather than dining or food-related journalism.\n\nIf you have a restaurant or food-focused article you'd like summarized, I'd be happy to help with that instead."
                 }
             ]
         },
@@ -175,7 +135,23 @@
                     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkNHOVlfWnN3T2RiZlB1OGtqeDYwbXlxckl5SnpVS2pRRjcyZHBHWllQUHFOYUlELVVDNjVxaFBOejNrb1dWNmJxV3Nrekt4TzJfaFVuTXlwSjdxYVJKcnowZHRnQnFueUxUUHJXRlJzdEgxMWNQc1dBa3pJNzctWVBHMkY0cVNvbWk3VHJyRWVTYnFLN05PZnpabUJmTnkwT0FXbkxIa0xRNDZHUzlrVUlVb1VpRFBR?oc=5",
                     "publishedAt": "2026-12-01T16:21:08.000Z",
                     "language": "en",
-                    "summary": "I appreciate you sharing this, but this article isn't actually about a restaurant or food news—it's about Park Square Barristers (a law firm) supporting future lawyers at a networking event in Newcastle. There's no food establishment, dining news, or culinary information to summarize. \n\nIf you have a restaurant or food-related article you'd like me to summarize, I'd be happy to help with that instead!"
+                    "summary": "I appreciate you sharing this, but this article isn't actually about a restaurant or food spot—it's about Park Square Barristers (a law firm) supporting a networking event for future legal professionals at Newcastle. Since it doesn't contain restaurant/food news, I can't provide the food-focused summary you requested. If you have a different article about a Newcastle restaurant or food venue, I'd be happy to summarize that instead!"
+                },
+                {
+                    "title": "New Newcastle city centre bar can open longer for Christmas despite police crime fears - Yahoo News UK",
+                    "source": "Yahoo News UK",
+                    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BWllmNTlST3FmVTJEMHJEcV9LX3czZFQ4aFhhYUpWcG5VOUF4ZkxJc2pPRXo1cktNcWhKUFV5a2t2aVY3bS1NRGRDeDBIdjV6ZlNKeEI4a2R5cnJ0SnE2QTZWQUNYWE9CdUVUeWFoTUN5RURSQ0JhLVZ2QQ?oc=5",
+                    "publishedAt": "2026-12-03T00:11:00.000Z",
+                    "language": "en",
+                    "summary": "# Summary\n\nA new bar in Newcastle city centre has been granted permission to extend its opening hours during Christmas, despite concerns raised by local police about potential crime issues. The decision allows the establishment to operate later than originally licensed, giving visitors more late-night entertainment options during the holiday season. If you're planning festive nights out in Newcastle, this means additional venue choices for extended Christmas celebrations."
+                },
+                {
+                    "title": "Newcastle Foodbank - Celtic FC Foundation",
+                    "source": "Celtic FC Foundation",
+                    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oTTZ1eFV5Vk03OHlnTU91UUhQWW51WEtBeUp5VVd1RHc2YXludmhHeG9zMzRDZTZ0ZFZUMXBUWlFDd2xyMlMzZFhQWFNDVDljTmpzdF92ZFVNWkl4WUk2TUJGaHFXWnEtc3lrS1U4VHh5Vkhjc0E?oc=5",
+                    "publishedAt": "2026-12-04T16:44:08.000Z",
+                    "language": "en",
+                    "summary": "I don't have enough information to summarize this article. The title and snippet you've provided only mention \"Newcastle Foodbank\" and \"Celtic FC Foundation\" without any actual article content, details about what's happening, or news being reported.\n\nTo write an accurate summary following your guidelines, I would need:\n- The actual article text or more detailed snippet\n- Information about what the news announcement or story is about\n- Specific details about any restaurant or food service involved\n- Context about why this would matter to visitors\n\nCould you share the full article text or more details?"
                 },
                 {
                     "title": "Newcastle pub named among UK's 50 best gastropubs for 2027 - Hexham Courant",
@@ -183,31 +159,15 @@
                     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPekUtM200WFRCUkphaHppME5uVnlRbzZRaXlNTnNRWUxic0x4TGFUblVwX1RaajBGVzhOUF9lVTVtc3hCM19IaUlBS0VNMzItbEpEMmh2RTVrZ01GNi1GTER5SUVYaHFZQkVycWttUjJDY09EdFgxM3ZYWTl3dVZwVnBxRm1PdnJWMlFFUUJ4MVVkYURzOVJlcjA3a25Jd1Z3UEE?oc=5",
                     "publishedAt": "2026-12-01T05:00:00.000Z",
                     "language": "en",
-                    "summary": "# Newcastle Gastropub Recognition\n\nA Newcastle pub has been recognized as one of the UK's 50 best gastropubs for 2027, according to the Hexham Courant. While the specific pub name isn't provided in this snippet, visitors to Newcastle should care about this recognition because it highlights quality dining options that combine good food with a welcoming pub atmosphere. This award suggests the establishment offers above-average cuisine and service worth seeking out during a visit to the city."
+                    "summary": "# Summary\n\nA Newcastle pub has been recognized as one of the UK's 50 best gastropubs for 2027, though the specific pub name isn't provided in the snippet. This recognition is relevant for visitors looking for quality dining experiences that combine traditional pub atmosphere with high-quality food. The accolade suggests the establishment offers above-average cuisine and ambiance worth seeking out while in the city."
                 },
                 {
-                    "title": "Dan Burn told to take Newcastle stars to go to the PUB by legend ahead of derby - The Sun",
-                    "source": "The Sun",
-                    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV0RPZ3JsbW8xSmNNbXNfUXBobURhcE5sQUtaRGZLZUNYOXFZbldWSUNVcmNLcENsYno3dTNzejZLOHNLcTBUTjU1ckdUVXg4Zld4am9SZ25nZWE5SFp1eEtrTUFXbExlNHM3Q2dEY0FhVWtCT0laYURuY1ZuNVh1MVhLQXZQLVE?oc=5",
-                    "publishedAt": "2026-12-04T20:16:00.000Z",
+                    "title": "Stephane Delourme announced as third guest chef in Premier Suite this season - Newcastle Red Bulls",
+                    "source": "Newcastle Red Bulls",
+                    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnRNc1dNMGRud0gzS2JsV21ZUGxldG15ZDFYc0FyTHBHdFA5UkZ3cUpHam43UmF3dFVUN2pDRzh6Y2ZnWFpURW5lbXJnLTAwZEstOEFsQVI2NlVJMWV5UlloalV2Y1dDdzBfenAwbm9tZVJseGNGSFRueEMtZVR2MEdJenJnRzdzSVdYSmpNWQ?oc=5",
+                    "publishedAt": "2026-12-03T16:59:26.000Z",
                     "language": "en",
-                    "summary": "I appreciate you sharing this, but this article appears to be about sports/football rather than restaurant or food news. It's about Newcastle United player Dan Burn and advice from a legend regarding an upcoming derby match, not about a restaurant, food establishment, or dining news. \n\nCould you please share an actual restaurant or food news article you'd like me to summarize?"
-                },
-                {
-                    "title": "Maine Food & Dining News: Bangor, Thomaston, Rockport, Harpswell, Mexico, Newcastle, Rockland, Norway, Owl's Head - Portland Food Map",
-                    "source": "Portland Food Map",
-                    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVRkRDBQV1E1NlloM182QzdmdzRVMWxnZlc2Vnpha0hsNU1hSFdUWVBXOEdDM2JqZEZGUjlBRE95QzVzVi1UT2Y2T1BMNTlkalBWVlYzbWFwS0pEV2pFQTV2b2REaUVFeEtVaHRTRkZVSnBTT0tkcC02a01GdW9HeGxEUC1JbFg4ekhrRnJtMGp2SWVNUllNQnNucGdzTUNJWWh0cnA1X09ZOE1mYTk5cERrcWpsWTNDNXJlV1lLTHdqRktlZHJNNFFJa0o3NVU?oc=5",
-                    "publishedAt": "2026-12-05T19:04:01.000Z",
-                    "language": "en",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary because the article snippet provided doesn't contain actual content—it's only the title and source information. To give you a helpful 2-3 sentence summary with specific details about restaurants, news, and visitor relevance, I'd need the full article text. If you can share the actual article content, I'd be happy to summarize it for you."
-                },
-                {
-                    "title": "Man United fans face up to £275 bill for Newcastle trip at St James’ Park - Football Ground Guide",
-                    "source": "Football Ground Guide",
-                    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOVFDM3N4UHpoQm1xblliZ3FaQXRTR3JXcXRwVkJnSEZ2WVZKQ0RwV012N3Vqc1NIT1lETzNqX0lVbGtqNmYxZzhRSlpVb1VrMDRuSHZsYjk0ekp5cmRqZTRZQkNRZkI0dkstYUowOE45SGJYMV9Vekd1YkF2elFESndjVHFpcXZ0dzhUYg?oc=5",
-                    "publishedAt": "2026-12-02T00:39:34.000Z",
-                    "language": "en",
-                    "summary": "I appreciate you sharing this, but this article is about football (soccer) ticket prices and travel costs for fans attending a match at St James' Park, not about a restaurant or food news story. It doesn't mention any specific dining establishments or food venues. \n\nCould you share a restaurant or food-related article instead? I'd be happy to summarize that for you!"
+                    "summary": "# Summary\n\nStéphane Delourme has been announced as the third guest chef taking over Newcastle Red Bulls' Premier Suite this season. This is part of the venue's rotating chef program that brings different culinary talent to their dining experience. Visitors to Newcastle attending Red Bulls events can expect elevated dining from a notable guest chef, making it worth checking out if you're interested in quality food alongside the match."
                 }
             ]
         },
@@ -220,7 +180,7 @@
                     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQelVzbkdZQko3ZUlfYmtPbU5SazBkZi1xNkdOa2VjUzNvNGlpelBNNFdpNjlEMkYyQnVZc3NvLXpPdWpkQ2VNWTUzQ3E2TmdwRGdTdmRpU0RYZTZjMm5xYldQR0RwMTVNaERRLWdaVFRpVXo5MEVmTzdBZFdPdXV5dU5FYmdLVGF3MWJNZnpORHNwZW5FYlMxSk1aSEdkRmVmM0I2TFlzcmV0MWRNY3F5eUdPdFg?oc=5",
                     "publishedAt": "2026-12-04T12:55:00.000Z",
                     "language": "en",
-                    "summary": "I don't see a specific restaurant or food spot mentioned in the snippet you provided. The article appears to be about an underrated European Christmas destination, but the excerpt doesn't include details about a particular restaurant, food establishment, or food-related content that would be relevant to summarize.\n\nCould you share the full article text or more details? That way I can provide the concise 2-3 sentence summary focusing on the restaurant/food angle you're looking for."
+                    "summary": "I don't have access to the full article content - only the title and a snippet are provided. The title suggests this is about an underrated European Christmas destination recommended by a travel journalist, but it doesn't specify which restaurant or food spot is featured, nor does it name the actual destination.\n\nTo give you the summary you're looking for, I would need the complete article text. Could you share the full article or provide more details about which city and restaurant are discussed?"
                 },
                 {
                     "title": "10 Best Things to do in Tallinn in the Winter - Destinationless Travel",
@@ -228,7 +188,7 @@
                     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTG9BLXJsUU0wcVhPemcteFp3cS1WYjJLYW9JMVdlRy1UaXFGMGhRcnNYNmVPLVZGcW5MM20zWENyclFWdERoR25FUjlRSUVDOE1HaS0xUXhjOW55NW5JcjJ4Z0p5X2NjTmZyc0hWbjdJc2pEMmFjMGlQNndEckhQWVJB?oc=5",
                     "publishedAt": "2026-12-03T04:38:03.000Z",
                     "language": "en",
-                    "summary": "I'd be happy to help summarize this article, but the snippet provided only contains the title and source information—the actual article content isn't included. To give you an accurate 2-3 sentence summary with specific details about restaurants/food spots and why visitors should care, I would need the full article text. Could you share the complete article content?"
+                    "summary": "I appreciate you sharing this, but the information provided is too limited for me to write an accurate summary. The snippet only contains the title and source without the actual article content about Tallinn's winter activities or any specific restaurant mentions.\n\nTo give you a helpful 2-3 sentence summary focusing on the restaurant/food spot, specific venue, and visitor relevance, I would need the full article text. Could you share the article content itself?"
                 }
             ]
         }
