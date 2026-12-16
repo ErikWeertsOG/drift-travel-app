@@ -1,17 +1,25 @@
 {
-    "lastUpdated": "2026-12-14T23:46:38.363Z",
+    "lastUpdated": "2026-12-16T01:41:42.505Z",
     "source": "github-actions",
     "cities": {
         "cologne": {
             "places": [],
             "news": [
                 {
+                    "title": "LUBUNYA | 24.12. OFF BAR am 24.12.2026 in Köln - Rausgegangen",
+                    "source": "Rausgegangen",
+                    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HbmxFcXFpeTl5c3JWLXVBM1ZtUWtXRFpVSHZ5QXRPdWxlZjFvQ3JTQlNuS09WVm5ObmN4UDBnOXBoQ0xzbUw3Y1R3enhIMlRMT3lYZE1DMHRCbUJrSHp3S2JEWlg?oc=5",
+                    "publishedAt": "2026-12-15T10:42:53.000Z",
+                    "language": "de",
+                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary. The article appears to be a German event listing for \"LUBUNYA | 24.12. OFF BAR\" (possibly a holiday event or bar closure notice) scheduled for December 24, 2026 in Cologne, but the snippet provided doesn't contain enough substantive details about what the news actually covers or why visitors should care about it.\n\nTo give you a proper 2-3 sentence summary, I would need the full article text or more detailed information about the event or news content."
+                },
+                {
                     "title": "21 Restaurants für besondere Anlässe - Mit Vergnügen Köln",
                     "source": "Mit Vergnügen Köln",
                     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LRE9FZnAzNTNHOWE2bWcwaXk3TTNuUmZ3T3d5bWRGOWdLSU0xekdybnFyaEFVamxGNk9oUjVnVUZKa0h2YURaTE92Nnd5N1dsTi0tTmxsZGFDczdkcGJaOUdFV0Q5TDZuZU9SUUU5Wm5WTVo5Wnc?oc=5",
                     "publishedAt": "2026-12-11T08:12:58.000Z",
                     "language": "de",
-                    "summary": "I'd be happy to help, but the snippet provided is quite minimal—it only contains the title and doesn't include the actual article content. \n\nBased on the title alone, this appears to be a **Mit Vergnügen Köln guide listing 21 restaurants in Cologne suitable for special occasions**. Visitors to Cologne would care because it offers curated recommendations for celebrating birthdays, anniversaries, or other important events at quality dining establishments.\n\nTo provide a more accurate and detailed 2-3 sentence summary, I would need access to the full article text."
+                    "summary": "I appreciate you sharing this, but I don't have access to the full article content—only the title and snippet you've provided. The title translates to \"21 Restaurants for Special Occasions - Mit Vergnügen Cologne,\" but the snippet doesn't include details about specific restaurants, their cuisine, or why they're recommended.\n\nTo give you the accurate 2-3 sentence summary you're looking for, I'd need the actual article text. Could you share more of the content, or would you like me to help you summarize it once you have the full piece?"
                 },
                 {
                     "title": "Sharin Polte wechselt nach Köln - Restaurant Ranglisten",
@@ -19,23 +27,7 @@
                     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTnV6QWJnZk9XQ2dvcnZ1RUhtWXVkQzJqNlRYTDdHOGFtR1B2NTdrVjhKM3c2MGdMVDF2QWxrYUZRbGRQZkZEUUhVZ1VRUzRNVXRNUnhvWTdvQXhkLWxGU3FBWHNMUHBBUmNhWkRqbFVUbjNNa3BOSjBqNi1lOVFxQjR1bkEyYjZGR1R4TGtVWnp0cDVCRVF2Q1E1ODR0UQ?oc=5",
                     "publishedAt": "2026-12-10T15:04:48.000Z",
                     "language": "de",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary because the article snippet provided is incomplete—it only contains the title and source information without the actual article content. To give you a useful 2-3 sentence summary covering what the news is about, which restaurant is involved, and why visitors should care, I would need access to the full article text. If you can share the complete article content, I'd be happy to summarize it for you."
-                },
-                {
-                    "title": "Oma Monika kocht Königsberger Klopse: Restaurant-Erfolg in Köln - ZDFheute",
-                    "source": "ZDFheute",
-                    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjRzTHRkcUFoaS1CVmFxZlF0QWswY0NDc05SMEpySWxqdEVzSGhWV2p4ZjNQQmt5TDUxbTFBWXpyV1J2OHQyeWJQUUhGOUNvVjA2enIwYWpieU1tWjJCZEw1RHVwaVFvUjJLTWowVkhzdjU3WTZ2YTNoXzI5UHl0R19TbDdkQzRtMXpCdDln?oc=5",
-                    "publishedAt": "2026-12-08T08:25:00.000Z",
-                    "language": "de",
-                    "summary": "# Summary\n\nA restaurant in Cologne called \"Oma Monika\" has found success by serving traditional German cuisine, specifically Königsberger Klopse (meatballs in a creamy caper sauce), based on grandmother Monika's recipes. Visitors to Cologne would care because it offers an authentic taste of classic German comfort food in a homestyle setting, making it a worthwhile stop for those seeking traditional regional dishes rather than modern cuisine."
-                },
-                {
-                    "title": "Foto-Walk Special: Weihnachtslichter am 12.12.2026 in Köln - Rausgegangen",
-                    "source": "Rausgegangen",
-                    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YOTFDVEU2Q3JWYnVNRmw1eF9PTkVtOC1zaURTazZST2IwZFZNR0tYNm1RU09Vdi1ZMUcwUnB2VHVlU0VYS3NwcTBqZEpZcm5JeTlFVjljNlREMzJQSTZ6RGl6Xy1aaHRITTlEZ2NmLTFvNTN1di1kVA?oc=5",
-                    "publishedAt": "2026-12-09T13:24:59.000Z",
-                    "language": "de",
-                    "summary": "I appreciate you sharing this, but this article isn't actually about a restaurant or food spot—it's about a photo walk event featuring Christmas lights in Cologne on December 12, 2026. Since it doesn't contain restaurant/food news or mention a specific dining establishment, I can't summarize it according to your criteria. \n\nIf you have a food or restaurant article you'd like me to summarize, I'd be happy to help!"
+                    "summary": "I don't have access to the full article content to provide an accurate summary. The title indicates that \"Sharin Polte\" (likely a chef or restaurant professional) is moving to Cologne, but without the article details, I can't tell you:\n\n- What specific restaurant is involved\n- Why this move matters for the food scene\n- Practical information for visitors\n\nCould you share the full article text or more details so I can give you a proper 2-3 sentence summary?"
                 },
                 {
                     "title": "Wo gibt es das beste Wiener Schnitzel in Köln? Diese 5 Restaurants empfehlen unsere Leser - Verliebt in Köln",
@@ -43,7 +35,15 @@
                     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YZmRQMm8yeUdtRVN3RXc2MWJNMl9INUdDLVBzTlFQNmo5a09FYlJtSWxjalBLb2ZESGFLR0dGOUxsTUlVV1JCZTR4UjNKakpqOUFoeWVleFdRMEFKYTJYdUFPRW5OS0p3NXc?oc=5",
                     "publishedAt": "2026-12-09T21:00:54.000Z",
                     "language": "de",
-                    "summary": "# Summary\n\nThis article highlights the top 5 restaurants in Cologne recommended by readers for serving the best Wiener Schnitzel (breaded veal cutlet). Visitors to Cologne looking for authentic Austrian cuisine or a classic German dining experience will find this guide useful for identifying the best local spots to try this popular dish."
+                    "summary": "# Summary\n\nA food guide highlights the top 5 restaurants in Cologne recommended by readers for serving the best Wiener Schnitzel (breaded veal cutlet). Visitors to Cologne looking for authentic Austrian cuisine or quality schnitzel will find this list useful for identifying the most popular local spots known for this classic dish. The recommendations come directly from local diners, making it a reliable guide for anyone craving this traditional European meal in the city."
+                },
+                {
+                    "title": "Foto-Walk Special: Weihnachtslichter am 12.12.2026 in Köln - Rausgegangen",
+                    "source": "Rausgegangen",
+                    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YOTFDVEU2Q3JWYnVNRmw1eF9PTkVtOC1zaURTazZST2IwZFZNR0tYNm1RU09Vdi1ZMUcwUnB2VHVlU0VYS3NwcTBqZEpZcm5JeTlFVjljNlREMzJQSTZ6RGl6Xy1aaHRITTlEZ2NmLTFvNTN1di1kVA?oc=5",
+                    "publishedAt": "2026-12-09T13:24:59.000Z",
+                    "language": "de",
+                    "summary": "I appreciate you sharing this, but this article isn't actually about a restaurant or food spot—it's about a photography walk featuring Christmas lights in Cologne on December 12, 2026. Since it doesn't cover food or dining news, I can't provide the food-focused summary you requested. If you have a restaurant or food article you'd like summarized, I'd be happy to help with that instead!"
                 }
             ]
         },
@@ -51,44 +51,44 @@
             "places": [],
             "news": [
                 {
+                    "title": "Van restaurantservies tot hotelmerch: cadeaus van onze favoriete hotels en restaurants in Nederland - Barts Boekje",
+                    "source": "Barts Boekje",
+                    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHQwdmwybWJ6UlNSLURCc0VFektGcFp0VUJIVFE3dWEyWjlzNHhoMDZVTHVadlg3YjQ0U3dKSUJNR3d5d0JxOHZCeG5LaWNlcm5JNjhSMm12Y2F2eXVWdXlGanJWRTA2Y1VWd0pXeWM5WWFydllWRlpUSlhSZGlpdU0yNlZ5ZjItNGJlbDh0ZzBqZUwyRXpGeVRGbzEtcG81MVQ0aGFVbktpQXFkWUxRWThTQzhWV1lhMk5SZV9jX3ExWUlEWVE?oc=5",
+                    "publishedAt": "2026-12-15T21:03:57.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nI appreciate you sharing this, but I'm unable to provide a meaningful summary because the article snippet provided is only the title and source information—there's no actual article content included. \n\nTo give you the concise 2-3 sentence summary you're looking for (focusing on what's newsworthy, which specific restaurants/hotels are featured, and why visitors should care), I would need the full article text or at least the main body content.\n\nIf you can share the article content, I'd be happy to summarize it for you!"
+                },
+                {
+                    "title": "Wingstop opent eerste grootschalige sit-down restaurant in Bijlmer Amsterdam, AWOL ontwikkelt lokale lanceringscampagne - Emerce",
+                    "source": "Emerce",
+                    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcDg5bTZXRnd5czlCNGJtbG54dTRsQkRfY3k4NndicjJiV2szVU4xTUc1a243cW5QSU9nM1VZWFdjYTVtOVBEeUZzc3BZT3kxc0ZBMFk0c3JTeVRoSk91U3JKU2dwelo5YjViUWo0SmdhTWh3UExWc1JHa3ZabGJ1VzduWmczVEU3dEVmeFNic2htd2FtcmM2NUVjdmhxTXEtLXVkSE1ad1M1eTJfZTJMaGxMQ0g4b2JWQ0tZWGZWNnJZc0pSaDdRQXJydlNXX2ZvRGVFUFE4ZTE?oc=5",
+                    "publishedAt": "2026-12-15T10:01:00.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nWingstop has opened its first large-scale sit-down restaurant in Amsterdam's Bijlmer neighborhood, marking a significant expansion from their typical quick-service format. The launch is being supported by a local campaign developed by AWOL. Visitors to Amsterdam will want to know about this new dining option if they're craving wings in a full restaurant setting with table service."
+                },
+                {
+                    "title": "Bar Nico pioniert in Zuidoost met espresso en vers desembrood: ‘Deze buurt wordt ingrijpend anders’ - Het Parool",
+                    "source": "Het Parool",
+                    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSVE4RGR2c0haZW9zaUtHUEdZa2tkQWVtV193NGxWcWtjdDZDLURBR1JpQlhuV2tzcGI0MlRSSkVidGI4YXRDZmVva3YxWkNBQzZOeFdRUjlvM28yZHRNaXQtYVplblcybTZKdFlRTTZXQkg2Y3AxRFhFc1ZVcE1yM2R2d0NLNGstNWxLWG5ja2JTaktkT19reFdLLVY1bU9nOXhQOVpJN05FZnRIUEQ5VEdrQ0REaDJaWEt0SWFONHBwNlhXbUNrWVhBeFp4VzlsR3JpemoxR21LazJLR0E?oc=5",
+                    "publishedAt": "2026-12-15T16:00:19.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nBar Nico, a new café in Amsterdam's Zuidoost neighborhood, is making waves by offering quality espresso and fresh sourdough bread as part of a broader transformation of the area. The establishment represents a shift in the district's dining scene, bringing more upscale coffee and artisanal food options to a neighborhood undergoing significant change. Visitors to Zuidoost should take note of this spot as a sign of the area's evolving food culture and improving café offerings."
+                },
+                {
                     "title": "Denk mee over de aanvullende regels voor horeca in Noord - Gemeente Amsterdam",
                     "source": "Gemeente Amsterdam",
                     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wWU1SNlNZanVGZlZxS0xsN0pPUk9qZ3ViSXNRWk5ub1hBSERmRDdaVkNkUmh2QnRDUmItNDRHVU5ZMnVUREV0N0xtQlJkYTN6OXRmWA?oc=5",
                     "publishedAt": "2026-12-10T08:00:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nI appreciate you sharing this, but I'm unable to provide a meaningful summary based on the information provided. The title and snippet only indicate this is about supplementary regulations for restaurants/hospitality venues in Amsterdam Noord, but there are no specific restaurant names, concrete details, or news developments mentioned.\n\nTo give you a useful 2-3 sentence summary, I would need the full article text. If you can share that, I'd be happy to summarize it focusing on the specific details you're looking for."
+                    "summary": "# Summary\n\nI'm unable to provide a meaningful summary of this article because only the title and snippet are provided, with no actual article content. The title indicates it's about Amsterdam Municipality inviting public input on supplementary regulations for restaurants/hospitality venues in Amsterdam Noord, but without the full article text, I cannot determine which specific restaurant is mentioned or provide practical details for visitors.\n\nTo create an accurate summary, I would need the complete article content."
                 },
                 {
-                    "title": "Dit bekende Amsterdamse restaurant komt naar Den Haag: Bouillon d’Haag opent in Corona Hotel - indebuurt.nl",
-                    "source": "indebuurt.nl",
-                    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORkdhSV9sbjlsWEoyYlp4Szhla1NldWw3bS1MRTFsVjZzRWhzTXlBTnQ1YUx0S1IxYmo1ZlVqQlVxX1pGSTFOdEpBdEJmcjNUelk2Wk5Hd0ZlMWhidjVLaEZPR1hvWkRvWExMcGpYemtRQVJmSTZGUWVsdWZxVUdmbzVkOXBwNW5WMXdLSHA1VDF6LVl6bzF2a0Y4dVVKMWNkQTROc0M0VFMtRUFMYkVkMW5ndU5HY2g3R19CWEVEaTd4U01kVVJrVzN1VkVEZ0FrMDZMaGFzOFNRYlZIODZfS2FXdnptYjQ?oc=5",
-                    "publishedAt": "2026-12-14T12:43:40.000Z",
+                    "title": "Ferry (85) en Loes (86) uit Purmerend zijn 65 jaar getrouwd en werkten 42 jaar lang ’dag en nacht’ samen in ’t Tolhuis in Amsterdam - Noordhollands Dagblad",
+                    "source": "Noordhollands Dagblad",
+                    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPMUdKUWkzSUtIQUpLMm4zT0lGMWYtbEdFWEtIQ2VqUFg2RENpa0JRVmNqMGNWeTlOX2MzT0JRa1hIQmpvOExEbEY4SzM3NWtnMHh2VzViRlFYLUVtaHVCWEVlT29Sd1BjUXQxb0VWVmNwWjV0SlVMWUxfWjZ6dFo5a3hpaHZHZ1FMTFdhc1dLTVdrY3V5T05GUGdtcGoyUVFIVEZDVGxULVVSdDRCaldjVlE2YVRrcjlKb3pldXpXblBrTEdmSzE1bkE3REpGUDluZ0l1S2p3YzV0WTlObVlfcmx1M3NicDV0SUhRelVuRW1kRktpVWwxMjV1TWlRUW5wZm51T1E1RnNtQkVpVXZ0SFYyMHpZRzBweG5jNXlTMFpSdFlLMUc1N2YtZkhVU0toZ1U5SllzQQ?oc=5",
+                    "publishedAt": "2026-12-15T09:00:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nBouillon, a popular Amsterdam restaurant, is opening a new location called Bouillon d Haag in Den Haag's Corona Hotel. This expansion brings the well-regarded dining concept to the Netherlands' capital city for the first time. Visitors to Den Haag can now enjoy the established Amsterdam restaurant's cuisine without having to travel to Amsterdam."
-                },
-                {
-                    "title": "Deze 5 Amsterdamse restaurants pakken groots uit tijdens de feestdagen - Manly.nl",
-                    "source": "Manly.nl",
-                    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XVzJpTzRkd2JiZ2RrazhIcTJXV2o3N3hLTkk0TGkxeHNYVVI4Qmtxd2Y4WTIzeE9JQWlMSHZnQXhTOEY1dmk3d0NSQkUxdjZXcHBpdy0yY1VIQnJaaXVWTUpMVVM?oc=5",
-                    "publishedAt": "2026-12-14T18:38:48.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nFive Amsterdam restaurants are launching special holiday programming and menu offerings this festive season. While the article doesn't specify which restaurants in the snippet provided, visitors to Amsterdam should care because these establishments are going all-out with festive experiences during the holidays, making them ideal dining destinations for special celebrations or seasonal dining during year-end travel to the city."
-                },
-                {
-                    "title": "Bouillon d’Haag opent in Hotel Corona aan het Buitenhof - Foodclicks",
-                    "source": "Foodclicks",
-                    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORXdJNGxlMm10dWRGTkRodTRIRnR0STFzVjhqY1JTZGJ0VG9mUDlVc0t5ZUVkeDZpTERoQ2wxLUhkRXNxc3E0cS1QR2U3dDlmWGtNbjlKc3BZLUlWSkhUX1c4WU9hQVI1S2xYTkdfbnk4M1VIV2NuNUpSUks2WnItY3JIRGNFME1fTjQ1YVpZN1lFdw?oc=5",
-                    "publishedAt": "2026-12-14T20:36:30.000Z",
-                    "language": "nl",
-                    "summary": "I'd be happy to help summarize this article, but the snippet provided is quite limited. Based on what's available, here's what I can tell you:\n\n**Bouillon d Haag, a new restaurant, is opening at Hotel Corona located at Buitenhof** (in The Hague, Netherlands). Visitors to The Hague would care about this news because it represents a new dining option in a central hotel location, likely offering accessible quality dining for both tourists and locals in the city center.\n\nTo provide a more complete and accurate summary with details about the restaurant's cuisine style, opening date, or what makes it noteworthy, I would need the full article text rather than just the title and snippet."
-                },
-                {
-                    "title": "Pianeta Terra in Top50 beste Italiaanse restaurants buiten Italië - Il Giornale Italië Krant",
-                    "source": "Il Giornale Italië Krant",
-                    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdnFmZ3NLZ3pFMHFLTGFGZV93R2pYcU11dndxQzRJUTVaQ2E2ZUp1clJoVV81cG9QSlJJTjhZUlJIWGVlRnVWTE1GbEEtb3ZEaXJwcjhSTHN6Tnc3ZkpKOXh0WllLX2cwc2V2dGE0NURVS3I1YTNTdzFqTjBlQ0tuT1Q2dzVNM24zMXl0R2pWZFdQeUtpZmFr?oc=5",
-                    "publishedAt": "2026-12-14T14:29:50.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nPianeta Terra has been recognized as one of the top 50 Italian restaurants outside of Italy. This is significant for visitors to the city because it confirms the restaurant offers authentic, high-quality Italian cuisine that meets international standards. If you're seeking genuine Italian dining while traveling, Pianeta Terra would be a worthwhile destination."
+                    "summary": "# Summary\n\nFerry and Loes, an elderly couple from Purmerend, recently celebrated 65 years of marriage after spending 42 years working together at 't Tolhuis restaurant in Amsterdam. The article highlights their long-standing partnership both in life and business at this established Amsterdam eatery. Visitors to Amsterdam interested in historic, family-run restaurants with deep local roots would appreciate 't Tolhuis for its legacy and the personal history behind it."
                 }
             ]
         },
@@ -96,44 +96,44 @@
             "places": [],
             "news": [
                 {
+                    "title": "Restaurant Finch in Antwerpen - HLN",
+                    "source": "HLN",
+                    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzWUwwUzRxUGlqeERRWnRURVl3bEtIY09mUm03MlQ0enRnUy1mellmSkgzbGlxbC1QNDJ6NUl1Vjc4UDc4ajFZZlRTakszWXV6ZFEzTFp5LU1lVXlmanpmTlc2N2hRQld1ZDRGaUhHZ1QybGlXOXNKQ1dwWU92azg?oc=5",
+                    "publishedAt": "2026-12-15T09:04:01.000Z",
+                    "language": "nl",
+                    "summary": "I don't have enough information to summarize this article. The title and snippet you provided only mention \"Restaurant Finch in Antwerpen\" and the source (HLN), but there's no actual article content or details about what the news is regarding.\n\nTo provide a useful 2-3 sentence summary focusing on what's happening, the restaurant details, and why visitors should care, I would need the full article text. Could you share the complete article content?"
+                },
+                {
+                    "title": "Vintage tafelzilver kent revival, en daar zitten hippe Antwerpse restaurants voor iets tussen - GVA",
+                    "source": "GVA",
+                    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVHNsYm8yc1dlQkxMZTZ0SjR4TkxWeGZWU2lNcDVlX05hTG9yenVVY0p1eW9pSGwxbWN3bE5vaWlaNW54WDdQUWFQTHVqTk00cEo1ZlVRaUcwUzdnbU91YWFJeXUwWnh5OGs2UHlUdHZtUmRHaHE5WW1tRUp3Z3g1d2RLQTZXMEFtaEdqUnFrbXg5T3M0anJGQmw1RjNhV29vYm9zOUxVLWtVNHBWZE9GVDZlS2xra0RabkFWWGJQamtvVGQwMzNraEZ1M1pJWlU5S1ZaUmJSeHpEMnlKYmtWcHB4WnBjM3gtaThuVnRlMzk4STZmMndlN3BYNEg?oc=5",
+                    "publishedAt": "2026-12-15T13:00:00.000Z",
+                    "language": "nl",
+                    "summary": "I don't have access to the full article content, only the title and snippet provided. Based on what's visible, here's what I can tell you:\n\n**Summary:** Vintage tableware is experiencing a revival, and trendy Antwerp restaurants are capitalizing on this trend by incorporating vintage silverware into their dining experiences. The article likely discusses how specific Antwerp restaurants are using this aesthetic to enhance their ambiance and appeal to diners seeking nostalgic or upscale dining experiences.\n\n**Why visitors should care:** If you're dining out in Antwerp, this trend suggests you'll encounter restaurants with distinctive, vintage-inspired table settings that contribute to a unique and thoughtful dining atmosphere.\n\n*Note: To provide a more complete summary with specific restaurant names and details, I would need access to the full article text.*"
+                },
+                {
+                    "title": "Doek valt over populair restaurant Walvis na maanden onzekerheid: “Al tal van kandidaat-overnemers” - Nieuwsblad",
+                    "source": "Nieuwsblad",
+                    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaXNnOUx1dXVFMk1RN003QWZUTWtYOTRDNXBRSjV6Yno2XzdNUzVqOFVPbk9LQVpacTd6X1dBUEpxX1lPaUhGRndfTm56cjdLdDNFd1JSUFZEbmp5MWlFYjU1WUpyY1ZFcTh2a21adFhBNU9WcVhFLVIyOU4xTWt3aU1PQU1acUY5TUlUSUdEU2szVXdnWC1Nc2hDQnVWeDRmTjQ0NjM2R3AxRTFFUlpKaFA2LVhfcllZam84VkJFMDM4ZnJjaEFvT1l1OEZHUFNUcFJGeG1UTXl6MnZPVkpidm5wMnlaQ2p4d3lqX1dfMzhJeVVBcG8zS1JGWDRYTUd2REIxOFFtUmZFRUk?oc=5",
+                    "publishedAt": "2026-12-15T16:20:02.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nThe popular restaurant Walvis is closing after months of uncertainty, but multiple potential buyers are already interested in taking over the establishment. While the current chapter is ending, the restaurant's future remains open as several candidates have expressed interest in reopening it. Visitors to the city should stay tuned, as Walvis may reopen under new management soon."
+                },
+                {
+                    "title": "Populair pureeconcept Pureto opent restaurant in Antwerpen - Made in",
+                    "source": "Made in",
+                    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX3doSGJvcUpXc0Zacnhad181cjNRS256YXBUdnBVeWVxaFBBOEFzUGRvcTdaVGctZ3hUOTVVWEt2bXI0UVdyUWl5R0IxbDVEbi1sM0RWVmNncU43ZTBjRlhIYWJVODZRNHl2VThzY1VhRjdKZGdyaV9tRjNTYzFCTTN6ekJHeHp5QzIzYkNFa3hyanUyYjRJ?oc=5",
+                    "publishedAt": "2026-12-10T15:24:10.000Z",
+                    "language": "nl",
+                    "summary": "I don't have access to the full article content, only the title and snippet provided. Based on what's available, here's what I can tell you:\n\nPureto, a popular purée-focused restaurant concept, is opening a new location in Antwerp. Visitors to Antwerp would care about this because it brings a trendy dining concept known for purée dishes to the city, offering a unique culinary experience that wasn't previously available there.\n\nTo provide more specific details about the menu, opening date, or location within Antwerp, I would need access to the complete article text."
+                },
+                {
                     "title": "Dit zijn onze beste restauranttips in Antwerpen - De Tijd",
                     "source": "De Tijd",
                     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbUJVeHZYNFNoc0N1YW9MaXNPelM5TUtRbjFqaTM3NTFSVjRNbTZwbk05YnhMNXdUdnlNRi1EZG81RjV6NGgwdVlTQy02LXItRGZ2OE12YXZaZ0paTEpsR0NFTXBHbVJUbUR4SGJ5ZVlpMG94czM5dXRCNjVvX1V1RjRjeHdXU3owbVBzVG01My1IcUxRek05bnBMTFQyQQ?oc=5",
                     "publishedAt": "2026-12-09T14:27:00.000Z",
                     "language": "nl",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary because only the title and source information were provided—not the actual article content. The snippet doesn't contain the details needed to summarize what restaurants are recommended, why they're notable, or why visitors should care.\n\nIf you could share the full article text, I'd be happy to provide a concise 2-3 sentence summary focusing on the specific restaurants mentioned and their appeal to visitors in Antwerp."
-                },
-                {
-                    "title": "Horeca Totaal sluit cash & carry-vestiging in Antwerpen door files, 15 mensen verliezen hun job - Made in",
-                    "source": "Made in",
-                    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDczWHlnby0ySTRKZG5sLXdQdzBRalF2UjI5Y0ttcXRiNVNmbk5ibDdHTE54bGxybEUybEItZ1ZJdTdmellXQUNZOFdSNUNnb2JjYVRUWUpTbFJDb3JsWS13Q19OSWR6aXFESnBnSUFUZkpGcXptMzVkLURoV0JJRXJ2d0JucFJQUGJ2OXRtWE1MNUx3NDlxdWd1REg0SmZZOTliM2hrTU9xZzZqZ2dBVDlZZWxYRHNxdG13d29Gai1EYWt6?oc=5",
-                    "publishedAt": "2026-12-11T11:39:49.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nHoreca Totaal, a wholesale food supplier, is closing its cash & carry location in Antwerp due to financial difficulties, resulting in 15 job losses. This closure would impact restaurants and food businesses in the region that relied on this supplier for bulk purchases. Visitors to Antwerp may notice changes in local restaurant operations or availability as establishments seek alternative suppliers."
-                },
-                {
-                    "title": "Horeca Totaal sluit de deuren in Antwerpen na mobiliteitsproblemen: stormloop op koopjesweek - GVA",
-                    "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOY3doVkpUcl9NdHZNRjRlOGZ1OGxmaWZuTEZfd1U4VUpWUmF2Z29lNThQRWpNV3EyVXMtQVNyb0JRRVljOTlwaG81UGQ5bVVseVpJVEhEbXdzdXNZUk10clhyaFdMMzM3V1V0a050eW02cU1DTW1BVi1xeUt0RFNZSGJXclNwZ2lIbUhsZ0l2QThDcUVHeF9fc3BEekh0ZlJXenk4N1RzTl9FYklEeTFRYm42NnV6c285SmJ1UXgySFZMZHdCYXMwOF9icXJCOUZBS1dhYnE1YUxPTGdlZnVSYjBYQ3RmdDlpSVJMUkt3aXNnN3pqSGhRV2JLaw?oc=5",
-                    "publishedAt": "2026-12-11T16:45:50.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nHoreca Totaal, a restaurant/food establishment in Antwerp, is closing due to mobility problems and overcrowding during a sales week promotion. Visitors to Antwerp should be aware that this dining spot will no longer be available, as the combination of traffic issues and excessive foot traffic from bargain hunters made operations unsustainable."
-                },
-                {
-                    "title": "Antwerpse vestiging van Horeca Totaal doet deuren dicht, 15 werknemers verliezen job: “Te moeilijk bereikbaar door files” - HLN",
-                    "source": "HLN",
-                    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOa1oxcExOTFhVV25EODE1MExTN0xhWS1Qcl9Qc1JMcjZISjA4eUljR1ppTUsyc0F3MjVCVlZSdjdvc1hZU0dNSmZwQnhZRFN3aHQxS20xX0h4Q1NLUWFJbzlNRk5IUUNTZkJHM0ZnRnFadXNmR3cxMHNuU09HUzdtTFowMnR3Snk4LUQwX3FBd2tKamxoWkhBMjhqV3lxSVdvUHBfTHBOS0hTRkUwQldaamF6QXpwZU52YmRpNVdLN3FDb01yVXJZRm1la0k4N2phOGVqQVgwNjVoUE1IODlud1ZWeFd5UmRMYnlXRA?oc=5",
-                    "publishedAt": "2026-12-09T15:50:00.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nThe Antwerp location of **Horeca Totaal**, a restaurant/food service establishment, is permanently closing, resulting in 15 job losses. The closure is attributed to accessibility issues caused by traffic congestion in the area. Visitors to Antwerp looking for dining or food service options at this venue will need to find alternatives elsewhere."
-                },
-                {
-                    "title": "Hawaiian opent grootste restaurant bij Kinepolis Antwerpen - RetailDetail BE",
-                    "source": "RetailDetail BE",
-                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX0JiMzdNSWJraklvSHgtZy1oazZmcVdOSlNZQkZTOTlmUkx2X3I0SFgtSVdramFkaFkzeGtCVnRZMnlzMmE1S284ZE9zWXE2WjVvV2hXTjh4Y3l0ZzBlOVVtUXRxTzdoU0dKWnhDdHUxUG1YQ0NuX2lqazFLTmhhNjRjNlotd3hNbnlmS2JoRmUwOWFWTXJEUXY3WEdXTlpEbHc?oc=5",
-                    "publishedAt": "2026-12-10T14:31:40.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nI'd be happy to help summarize this article, but the snippet provided is incomplete—it only contains the headline and source information without the actual article content. \n\nFrom what's available, I can tell you that **Hawaiian, a restaurant chain, is opening its largest location at Kinepolis Antwerpen** (a cinema complex in Antwerp, Belgium). Visitors to Antwerp would care because this represents a major expansion of the Hawaiian brand and offers a new dining destination at a popular entertainment venue.\n\nTo provide more specific details about the restaurant's concept, opening date, or menu offerings, I would need access to the full article text."
+                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary because only the title and source information are visible—the actual article content isn't included. To give you a useful 2-3 sentence summary with specific restaurant recommendations and details about why visitors should care, I'd need access to the full article text. Could you share the complete article or its main content?"
                 }
             ]
         },
@@ -141,20 +141,12 @@
             "places": [],
             "news": [
                 {
-                    "title": "Natal todos os dias: neste restaurante de Lisboa comem-se 40 toneladas de bacalhau - NiTtv",
-                    "source": "NiTtv",
-                    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbjlkc0R0NUlHbFp6M2ticmxydE1JRi04emV5d0ZMOHJQelMtZzFwaFBYTmtzbmdLbHRtdC16RzBFRWEyT29NN3FmZzc5OXh3NkZieXpkT1Y5Vm9FTlVTRkV0V2tHeG02RndNaHZweVMxeDFLRDd5MWg4UkRnQjh5bUhjY1NzdVpaYW9ySktYck50UUJSRmJIOU5zb3VaQkh0RHhfMmlseDc0TkhTRC1j?oc=5",
-                    "publishedAt": "2026-12-14T09:18:00.000Z",
+                    "title": "A Oyster Night está de volta a um dos restaurante mais bonitos de Lisboa e a MAGG já experimentou. Será que vale a pena? - SAPO",
+                    "source": "SAPO",
+                    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQlZrYktFNTVNVVlPNDZET3BxSWxmODIyY0VraWpDSmVOMVZqcERHNEVuQmtFT0UwVnRhVjRQOUF2dWc2TU90YnJ3TjNnVTN1NUt3dWltWXJFOTJ1TFUtSDlRNHdVclcxVWpwSVQzdmw4Wk5yNjJtZy15Z2RfWEtoeG5wMWw2VlNGTlNsOVRGdkRpaEM4NXR6enhKU2J6dmNIS18wNkZEbm5XVXNjOHRwcDFPZ092QWdZbW9pYWh5WXNSaFpNSHFKQm0zT3k4eDR3TEZxMTVkbXMtbVRNTFM1bm1HZTlTZjJHTVluVThlZDVwV2xRaEFxMjgzM0M?oc=5",
+                    "publishedAt": "2026-12-15T20:00:00.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nA Lisbon restaurant celebrates Christmas year-round and serves an impressive 40 tons of cod annually. While the specific restaurant name isn't provided in the snippet, this establishment specializes in traditional Portuguese bacalhau (salt cod) dishes as its main offering. Visitors to Lisbon interested in authentic Portuguese cuisine and generous portions of classic cod preparations would find this festive, cod-focused restaurant worth seeking out."
-                },
-                {
-                    "title": "Este restaurante de Lisboa tem 50 hambúrgueres de Wagyu português para oferecer - VOU SAIR",
-                    "source": "VOU SAIR",
-                    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ3Z2N3dNVzhHWDNHSVc0c0stenVBTWcwRktFYkN1bFlpeTFTOWUtZVJhZHhaNjZGY0NzZS1aLXFZVURQOF9jY2tydlVPTEVxUFY2bk1rNEJkNDB4RUU3QXA5ak9jT2ZONFRUS1ctNC1udmVwekZrdHlyNXNjVGQ3NTVwWXU3V2ZxUzFrMl9ZaFpaUy1zdThfTUtLMWFQT3VH?oc=5",
-                    "publishedAt": "2026-12-09T11:43:51.000Z",
-                    "language": "pt",
-                    "summary": "# Summary\n\nA Lisbon restaurant is offering 50 complimentary Wagyu beef burgers made from Portuguese Wagyu as a promotional giveaway. This is noteworthy for visitors to Lisbon because it's a rare opportunity to try high-end Portuguese Wagyu at no cost, combining quality local ingredients with an accessible food experience. The limited quantity (50 burgers) makes this a time-sensitive offer worth taking advantage of when visiting the city."
+                    "summary": "# Summary\n\nOyster Night, a popular seafood dining event, has returned to one of Lisbon's most beautiful restaurants, and the food critic from MAGG has already tested it out. The article reviews whether the experience is worth attending, making it relevant for visitors looking for special dining experiences in Lisbon. If you're interested in oysters and upscale restaurant settings, this event at a highly-regarded venue could be worth checking out."
                 },
                 {
                     "title": "Natal todos os dias: neste restaurante de Lisboa comem-se 40 toneladas de bacalhau - NiT New in Town",
@@ -162,23 +154,31 @@
                     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa2xRNDlNUU1kT2xRSUtMTnRvSlE0VExIbnp3VjFwNjFCczNYajMzYlhCSTFpQ1V1N0FfOWlWUExSM1hiN2d1Rlc0LVl0cTNPM1N5dC0ta3RscjRyVVN6Mk42TlNIZzdkRzFDb29FWFRNaDB2VjdkWU94NVhWd3VtWXR6QjZGSFBSTjJJSjQ5S3hpcWJVeW9PTHFNLUtUZE9rWEhha2FmRzFWSUt1Vmg0WG9NOVRrOWxYUHI1bg?oc=5",
                     "publishedAt": "2026-12-12T16:57:00.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nThis article highlights a Lisbon restaurant that serves Christmas-themed dishes year-round, consuming an impressive 40 tons of bacalhau (salt cod) annually. The restaurant offers visitors a chance to experience traditional Portuguese holiday cuisine and festive atmosphere any time of year. For food lovers visiting Lisbon, it's a unique spot to enjoy authentic Portuguese specialties in a celebratory setting."
+                    "summary": "# Summary\n\nA Lisbon restaurant celebrates Christmas year-round by serving an impressive 40 tons of cod annually, making it a must-visit destination for bacalhau (salt cod) lovers. This unique concept transforms the festive holiday spirit into an everyday dining experience, offering visitors an authentic Portuguese culinary tradition. If you're visiting Lisbon and want to experience a distinctive restaurant concept centered on Portugal's iconic dish, this daily \"Christmas\" celebration would be worth checking out."
                 },
                 {
-                    "title": "Adeus, pratos. Neste restaurante o marisco chega em sacos e come-se à mão - NiT New in Town",
-                    "source": "NiT New in Town",
-                    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXJGcFBJZjcwOEMxOURCSFMtdmI0TDZ1aTdVUWpaM0k2b3psekoteXlqRjV4eHJ4d0g0WTlaRk5PSEdTT21tYlZoTWNyTWFidDVBbi1Ua016Szh2OXJrQ3NnU0JHV2h1djdLbzViRFhoWU5saU1SXzVSN0VPeFktSEExdnZYU2dWY0JmSlZVeWxXTTl1NWVlU2F0WUJ2X2ZZYkFtSGdZYUdVaGdyc2J3?oc=5",
-                    "publishedAt": "2026-12-14T01:19:00.000Z",
+                    "title": "Este restaurante de Lisboa tem 50 hambúrgueres de Wagyu português para oferecer - VOU SAIR",
+                    "source": "VOU SAIR",
+                    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ3Z2N3dNVzhHWDNHSVc0c0stenVBTWcwRktFYkN1bFlpeTFTOWUtZVJhZHhaNjZGY0NzZS1aLXFZVURQOF9jY2tydlVPTEVxUFY2bk1rNEJkNDB4RUU3QXA5ak9jT2ZONFRUS1ctNC1udmVwekZrdHlyNXNjVGQ3NTVwWXU3V2ZxUzFrMl9ZaFpaUy1zdThfTUtLMWFQT3VH?oc=5",
+                    "publishedAt": "2026-12-09T11:43:51.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nA new restaurant has eliminated traditional plates, instead serving seafood in bags that diners eat by hand directly. This innovative dining concept offers a casual, interactive eating experience focused on fresh seafood. Visitors to the city would find this restaurant appealing for its unique, hands-on approach to casual seafood dining that breaks from conventional restaurant service."
+                    "summary": "# Summary\n\nA Lisbon restaurant is offering 50 complimentary Portuguese Wagyu burgers as a special promotion. This is notable because Portuguese Wagyu is a premium beef product, making this an exceptional value for visitors or locals looking to try high-quality burgers without paying full price. If you're visiting Lisbon and enjoy gourmet burgers, this limited-time offer would be worth checking out before the 50 burgers run out."
                 },
                 {
-                    "title": "O novo restaurante do centro de Lisboa tem peixe fresco do Algarve e ostras a 2,50€ - NiT New in Town",
-                    "source": "NiT New in Town",
-                    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0lZMk9tcDR6UnRPWmE5QnpnNzZmcmFQd19TeDR4QnZTVGVlMWJQVXpmVnA2NzhyQXN2dFkxdTBib2d2WlptME1yQzFHTXJ2US1TQmVyZkg5dFgteTAzWGQ2OUFxLUpWOFRFRmY4OUVBWVFCMjRJODI5SHlwSVFZZUFzZmR3MVZDMndKVl9iVkJhUnd6ZXN3SFlodkFvbkdKZHhnOE5GZWVlY0JtcC1lcXZuM3JmVDVrcFpKeXZn?oc=5",
-                    "publishedAt": "2026-12-11T12:14:00.000Z",
+                    "title": "Natal todos os dias: neste restaurante de Lisboa comem-se 40 toneladas de bacalhau - NiTtv",
+                    "source": "NiTtv",
+                    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbjlkc0R0NUlHbFp6M2ticmxydE1JRi04emV5d0ZMOHJQelMtZzFwaFBYTmtzbmdLbHRtdC16RzBFRWEyT29NN3FmZzc5OXh3NkZieXpkT1Y5Vm9FTlVTRkV0V2tHeG02RndNaHZweVMxeDFLRDd5MWg4UkRnQjh5bUhjY1NzdVpaYW9ySktYck50UUJSRmJIOU5zb3VaQkh0RHhfMmlseDc0TkhTRC1j?oc=5",
+                    "publishedAt": "2026-12-14T09:18:00.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nA new seafood restaurant has opened in central Lisbon, offering fresh fish from the Algarve and oysters priced at just €2.50 each. Visitors to Lisbon should care because it provides an affordable option to enjoy high-quality, fresh seafood in the city center, with daily deliveries of fish sourced directly from Portugal's southern coast."
+                    "summary": "I appreciate you sharing this article, but I'm unable to access the full content—I only have the title and snippet you've provided. \n\nBased on what's available, here's what I can tell you: **A Lisbon restaurant serves Christmas-themed meals year-round and uses approximately 40 tons of cod annually.** To give you a proper 2-3 sentence summary with specific details about why visitors should care (restaurant name, location, what makes it special), I'd need access to the full article text. If you can share the article body or a link, I'd be happy to provide a complete summary!"
+                },
+                {
+                    "title": "Henrique Sá Pessoa eterniza a tia Leninha numa obra de VHILS no seu restaurante de duas estrelas em Lisboa - SAPO",
+                    "source": "SAPO",
+                    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSU5xalJpNjZORng4MU92OVNOWUpaMUxnWnJZX2tPcjhTQzBNSFpVSDdIVG9DQ0QzZkVnbVQwbVk3andXdnJzRlJnM3BTM2R6YzZhWlZ3enVaMlhQT005VlhlbFBTR2RKN05UUVRaQ05ERjRkcGhheDEwbVVhVWFuSHAtemNydkJZWnBVQnNfUjJZT3ZUTVlDVHdBMmZyLTl4RDN3bk1TVUx4NnByYTdYSi10b29hZk5DcTBBYmktSFJNbGU4bmFaT0hmUHdzallCc1MtTThscE10U3JPc2dzZ0trcW1SMXM5Nmc?oc=5",
+                    "publishedAt": "2026-12-15T12:24:00.000Z",
+                    "language": "pt",
+                    "summary": "# Summary\n\nChef Henrique Sá Pessoa has commissioned renowned street artist VHILS to create a work honoring his aunt Leninha at his two-Michelin-star restaurant in Lisbon. This artistic collaboration adds cultural value to an already prestigious dining destination. Visitors to Lisbon would care because it combines exceptional fine dining with contemporary art, making the restaurant experience more than just food—it's an immersive cultural encounter."
                 }
             ]
         },
@@ -191,7 +191,7 @@
                     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GcldKTGV3am80b1FuRURYQWdYMlBnYVp2aUZOTE02NTNwVE5rc3NYMHpJSml5QWJLa2JET19HTmNRQ2tBZndSTU4wWUVYY01rX0pGYk02cWhPenU5aGtyU0trVDNONWRzczBxR2NTaw?oc=5",
                     "publishedAt": "2026-12-12T19:36:45.000Z",
                     "language": "en",
-                    "summary": "I appreciate you sharing this, but this article isn't about restaurants or food—it's about a Newcastle United football match against Ipswich Town. It appears to be a sports commentary piece rating player performances from an independent Newcastle fan publication, not a food/restaurant news article.\n\nIf you have a restaurant or food-related article you'd like me to summarize, I'd be happy to help with that instead!"
+                    "summary": "I appreciate you sharing this, but this article isn't about a restaurant or food spot—it's about a Newcastle United football match against Ipswich Town. It appears to be player ratings from a Newcastle United fan publication, not a food/dining news article. \n\nCould you share a restaurant or food news article instead? I'd be happy to summarize it following your guidelines once you provide the correct content."
                 },
                 {
                     "title": "Ipswich Away Pub Pint Leaderboard: Can Newcastle Beat It? - Dave.Sport",
@@ -199,15 +199,23 @@
                     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tWDZzVlVndlNLUlJxUkw1ZGo5YUtwcVRwQWY2c2VSZFliUGFfVEhQblhVaVUtV0hBOFhCODF0Rm5qdHhfUFpDV2ZTX2VsMUQ1Z24zLTRwLTUwSjk1STYwTmE5eEdCQlhybVE?oc=5",
                     "publishedAt": "2026-12-12T12:14:00.000Z",
                     "language": "en",
-                    "summary": "I appreciate you sharing this, but the snippet provided doesn't contain enough actual content for me to write a meaningful summary. The title mentions \"Ipswich Away Pub Pint Leaderboard\" and Newcastle, suggesting it's about a pub competition or ranking related to football fans, but without the full article text, I can't determine specific details about which pub is featured, what the leaderboard measures, or practical takeaways for visitors. Could you share the full article text so I can provide an accurate summary?"
+                    "summary": "I appreciate you sharing this, but the article snippet provided doesn't contain enough substantive information for me to write a meaningful summary. The title mentions an \"Ipswich Away Pub Pint Leaderboard\" and Newcastle, but the actual content details are missing—I'd need the full article text to tell you what specific pub is featured, what this leaderboard competition entails, and why a visitor should care about it. If you can share more of the article's content, I'd be happy to summarize it for you."
                 },
                 {
-                    "title": "Nicole Somerville: Why we’re putting Santa hats on and heading to the pub - Newcastle Weekly",
-                    "source": "Newcastle Weekly",
-                    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGJBQ0lCb2kxMzVrM3RYaDc5cnN0OXFzeFRzQk5jb1ZoSVMxX3pWcnpUeDY5ZUpGZmxsNUhPM2xkNldCczZabHd1THhteW4yTE5jUXR3XzdoOUxHMlVRek1LcG5sR2tQQTI3NWNTdmhRYTBHTFBDQkY1TURrVmFwX25zYWhTMklUel9KdnZZNUtYRHNhLTk4bjNrOWVNLVNyMXNGcl9n?oc=5",
-                    "publishedAt": "2026-12-14T00:30:00.000Z",
+                    "title": "Only pub in town changes hands after hitting market with eight-figure price guide - Newcastle Herald",
+                    "source": "Newcastle Herald",
+                    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbDhEQldJZkRaN0JmT3IyZXBPenhUOERiWnJLWmhtNGJDTmFzaU5CdTU1SHpZbHZiVUVtRWdpakhUSmlTVUEtQUNIN1AzRkQzTDctOEFFX3huR2VSOHV6U1dmdXF2QzJfR3E2eEtlM0toMTBEeGRFSHJnWXpPMzdsa29PVnUxWGRWTHNFS3VzTzdDUXdlRllEc0ZiM2pCR1NBcFVIR1UwX1ZWdmdBckVr?oc=5",
+                    "publishedAt": "2026-12-15T22:08:04.000Z",
                     "language": "en",
-                    "summary": "I don't have access to the full article content, only the title and snippet you've provided. The title suggests this is an opinion piece about visiting pubs during the Christmas season in Newcastle, but the snippet doesn't contain enough information to identify a specific restaurant, explain what the actual news is, or provide practical details for visitors.\n\nTo give you an accurate 2-3 sentence summary, I would need the complete article text. Could you share the full content?"
+                    "summary": "I don't have access to the full article content, only the headline and source information you've provided. To give you an accurate 2-3 sentence summary with specific details about the pub's name, location, price, and why visitors should care, I would need to read the complete article.\n\nIf you can share the article text or body content, I'd be happy to provide the concise summary you're looking for."
+                },
+                {
+                    "title": "Commonwealth Hotel owners buy another Cooks Hill pub in eight-figure off-market deal - Newcastle Herald",
+                    "source": "Newcastle Herald",
+                    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDhMSkdtQ3E3VTIxQW9TS3FKSmIyYXVXUFNObVJzbm53MXBieVV0b09fTjhlaHZhQTNjVWd0eWlMVm8wbl9hTmRpdU5BTG1Oa2FFNEZ4R3B4X0wzU3M3OGdDblBBczN2MlRnRTZLUU5Qb3VaYUZJMnozSVU1WHF0eXVMR3ZHYmgwVTdSZGh0eEp5TkJ0SktoV0hNWk9Tb0xqZGNDNl83SQ?oc=5",
+                    "publishedAt": "2026-12-15T00:14:54.000Z",
+                    "language": "en",
+                    "summary": "# Summary\n\nThe owners of Commonwealth Hotel have purchased another pub in Newcastle's Cooks Hill neighborhood through a private off-market deal valued in the millions of dollars. This expansion signals the group's growing influence in the area's hospitality scene. Visitors to Newcastle should note this consolidation may affect the local pub landscape, potentially influencing dining and drinking options in Cooks Hill."
                 }
             ]
         },
@@ -220,7 +228,7 @@
                     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNTBFNlZPMTNOejZrbzFnck04dmstVXJuaFhKM0dRakRZWDZ0a2YtSXRjQ0NHWmJJT3R0MkFBVmVIeTkwbncyZHpiUm1DMFZERk5QeHVwSEJXR19nRWQyOVVWTE1Icy0zQURxQk1iWkRaUGFEZjU3TWk3Sl9pMnd0dGVsRzRhVDh2clZXTHA4RmgwMmpGNnczTkFB?oc=5",
                     "publishedAt": "2026-12-12T12:09:00.000Z",
                     "language": "en",
-                    "summary": "# Restaurant Sector Crisis Deepens\n\nI don't have access to the full article content to provide a detailed summary with specific restaurant names and details. However, based on the headline alone, this appears to be a story about an ongoing crisis in the restaurant industry where more than 30 establishments have closed.\n\nTo give you the practical summary you're looking for—which specific restaurants closed and why visitors should care—I would need the complete article text. Could you share the full content?"
+                    "summary": "I don't have access to the full article content to provide an accurate summary. The title and snippet you've provided indicate that over 30 restaurants have closed due to a sector crisis, but without the article details, I cannot specify which restaurants closed, which city is affected, or the specific reasons for the crisis.\n\nCould you share the full article text or more details so I can give you the focused 2-3 sentence summary you're looking for?"
                 }
             ]
         }
