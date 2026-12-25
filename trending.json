@@ -1,5 +1,5 @@
 {
-    "lastUpdated": "2026-12-24T12:54:46.418Z",
+    "lastUpdated": "2026-12-25T12:46:32.644Z",
     "source": "github-actions",
     "cities": {
         "cologne": {
@@ -11,15 +11,7 @@
                     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1JsYjI5bXcwdlJLcjFrRnlyUzNNYWotd0s4X3c5QlJjampmR0NNYU5vWXoza0FWekJZVmdDNVhJX0RlbXVkaWVjckVyazRNY3A2ZFRWdkh3ckR4SE5xWlBxT3Z3NDFEUjV0a3VUX2xlYmpQVmxsb2ltTjFZTGJmU0x0SzBsMWhkNWpwVWRFbw?oc=5",
                     "publishedAt": "2026-12-19T14:30:00.000Z",
                     "language": "de",
-                    "summary": "# Summary\n\nA fire broke out at a restaurant in Moscow, injuring nine people. While the article is brief, this news would be relevant to travelers or business visitors planning to visit Moscow, as it highlights a safety incident at a dining establishment. Without more specific details about the restaurant's name or location, visitors should stay informed about local safety updates when dining out in the city."
-                },
-                {
-                    "title": "OSMAN 30 Restaurant Weinsalon Events im Kölnturm in Köln - Jobs & Arbeitgeberprofil - Rolling Pin",
-                    "source": "Rolling Pin",
-                    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRG9ndzFWd0JFUUVLRjl3QWpwekphTGx6MXpadjhBVlBIZ1ZCUEU5YzNXczJ2N3dCYXdSc0VBcXJ6QkJjQTJ3NTgwcXM1Tm1FSHlDSTB6cGFfamo5aFRiOWM2STRaY2pBU1o0U1JiSFh1SXE0SVZVd3BTWUlCTTFHZzY4dw?oc=5",
-                    "publishedAt": "2026-12-18T04:42:03.000Z",
-                    "language": "de",
-                    "summary": "# Summary\n\nI appreciate you sharing this, but I'm unable to provide a meaningful summary because the provided snippet doesn't contain actual article content—it only shows the headline and source information without the body text.\n\nTo give you a useful 2-3 sentence summary covering what, where, and why it matters, I would need the full article text. If you can share the complete article content, I'd be happy to summarize it focusing on the restaurant details and visitor relevance."
+                    "summary": "# Summary\n\nA fire broke out at a restaurant in Moscow, injuring nine people. While the article is brief and doesn't specify the restaurant's name, visitors to Moscow should be aware of this incident as a reminder of safety concerns when dining out. The lack of details makes it difficult to assess which establishments might be affected or what precautions diners should take."
                 }
             ]
         },
@@ -27,36 +19,36 @@
             "places": [],
             "news": [
                 {
+                    "title": "Dries Roelvink verrast Amsterdams restaurant met bijzonder optreden op kerstavond - De Telegraaf",
+                    "source": "De Telegraaf",
+                    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTNWYU9zMUZpRWtSQ0N0b1dFc1RVUlFMZG43MHpmUTBDbi1IX3FVZko4UGo4Z1d4MS03NWJDMnl0ZnRpcGt4cnVJSUFUYzloUDlBZ05Nako4UGZ1T0dZRXdlc0JRbmRHWTRSa3N5dmszMEtVdm5tNEluQ0h4UEpRVEVfcDBYZ1lERF8tVVl6UTZ3Z2NZVTg2QlVwcTY4M1ptajhaUi1XWnBzdDFNWWFCb19pSElUUVZfT1RGbjU2RzhqakdueWc?oc=5",
+                    "publishedAt": "2026-12-25T11:38:00.000Z",
+                    "language": "nl",
+                    "summary": "I'd be happy to help, but the snippet provided is quite limited. Based on what's available:\n\nDutch entertainer Dries Roelvink will perform a special surprise show at an Amsterdam restaurant on Christmas Eve. While the specific restaurant name isn't mentioned in the snippet, this would be of interest to visitors looking for unique holiday dining experiences in Amsterdam that combine food with live entertainment. However, more details about the restaurant's name, cuisine type, and booking information would be needed for practical planning purposes."
+                },
+                {
+                    "title": "Plantaardig restaurant Meatless District in Amsterdam sluit - Misset Horeca",
+                    "source": "Misset Horeca",
+                    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa2RjdGszU2RRRnZyUzkwN2tNTFZkUmZlcWFHdGl3dTdfSnpqV1dob2xTa284enFCemVSYnZrV0w3anQ0YWo1Zjk5YzMwWDZmdXA0c3FnUWYzS2g5R2Y1eU03NE4xd0tIVmk3Y1pHVUg1Nnk3ckJJUmtDUEpwY1dYZTA2S3A4bGwzdVZWQlJObEZTUVItNjNIT09ISG80ZDYtZW1adXprN1QyajJkamgwc2x0d2RwQk9JWFQwbg?oc=5",
+                    "publishedAt": "2026-12-23T13:16:09.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nI don't have access to the full article content to provide an accurate summary. However, based on the title, **Meatless District, a plant-based restaurant in Amsterdam, is closing down**. \n\nVisitors to Amsterdam would care about this news if they were looking for vegetarian/vegan dining options, as this restaurant is no longer available. If you can share the article text, I can provide a more detailed summary with specific reasons for the closure and any other relevant details."
+                },
+                {
+                    "title": "Quinten (30) is chef-kok bij eetcafé Schotsheuvel: ‘Ik wil een eigen zaak openen in 2027’ - Het Parool",
+                    "source": "Het Parool",
+                    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNczJZa3Rna18xQjNaQTdOQnY1NjkxUTVXRV9fY3VDSTUwb0o5WDFrTGZKNHdwbW1kZVZpN0FlZTVyUjlqM2NZU1NGZHl5WkZmcTFJMGRtLVNyajM2UHFmNHYxWkJqOHFHRHdxaER1V0xJUXQ2OGYwdGpQRVAzNkRaREp2NFhtMmxqem5TaW01MUJMeUlyUURlRGVVbXp2aExiOFc3VXVRRWZXWjJmS2lOZm41RFBWd3I4emROODFVOGJJXzBB?oc=5",
+                    "publishedAt": "2026-12-25T02:00:00.000Z",
+                    "language": "nl",
+                    "summary": "I don't have access to the full article content, only the title and snippet provided. Based on what's available:\n\n**Summary:** The article profiles Quinten, a 30-year-old chef at Amsterdam eatery Schotsheuvel, who shares his ambition to open his own restaurant by 2027. For visitors to Amsterdam, this highlights Schotsheuvel as a dining spot worth checking out while following a chef with clear culinary ambitions. The piece likely offers insight into the restaurant's food style and Quinten's cooking philosophy.\n\n*Note: A full article text would allow for more specific details about the restaurant's cuisine, location, and why it matters to diners.*"
+                },
+                {
                     "title": "Horecafamilie Poppes opent Regina en Signor Dante in Amsterdam - Misset Horeca",
                     "source": "Misset Horeca",
                     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmRaLUFDcng4OUhsTlh5Nmt2MHhzTDRNakYtMWlWRzVGXy0tc2pnbW1VQkNBQmhPS0RGTTAtWlQzaGY0eVB6d3pJN05zNjhhVVhuUUt0OFZjZDdybW9QbE4tbXl0ZVJYcTdOS1BWdDREM2hTS3pIaUN5anprNmhmZnJTaFJQeVd4U1RDeDZEUWJHbnVHNG42OXdVLXFNZmE3cGRFc19tN2hMLUxmR3hTdm1QZEQ1c0l6MnNwVEJSTUU?oc=5",
                     "publishedAt": "2026-12-21T13:07:11.000Z",
                     "language": "nl",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary because the article content itself wasn't included—only the title and source information were provided. \n\nTo give you a helpful 2-3 sentence summary with details about what these restaurants (Regina and Signor Dante) offer and why visitors should care, I would need the full article text. Could you share the article body or a longer snippet?"
-                },
-                {
-                    "title": "Kerst in Amsterdam: hier wil je écht uit eten met de feestdagen - Foodies Magazine",
-                    "source": "Foodies Magazine",
-                    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSdFM2aXlzWU1pTmxMU0lLSTZDczdLWFc5STVZWXZhYk9XcUdHWFBlQWJRbXBYd3BfNEJoZGRzUlVPWE1YVkNIX2JsXzZ0aWFvcXpHVUVwZVkxZjBDUzRpaThnNHNOLUJYc3Q5WkNnMFY?oc=5",
-                    "publishedAt": "2026-12-18T08:00:00.000Z",
-                    "language": "nl",
-                    "summary": "I appreciate you sharing this article, but I'm unable to provide a summary because only the title and source information were provided—the actual article content/snippet is missing. \n\nTo give you a useful 2-3 sentence summary focusing on the specific restaurant recommendations and why visitors should care, I would need the full article text. Could you share the complete article content?"
-                },
-                {
-                    "title": "Wijnmerk Chateau Amsterdam houdt definitief op te bestaan: ‘Heel jammer’ - Het Parool",
-                    "source": "Het Parool",
-                    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRXFINmt6VGVGSFVlcFBEYWV4b0FZdnRjYWhIY1NFZDZEaktKRkZHTF9PaWdHWW5sM3RXcWVjRGk2d3dmYVc3U2R6NTVBLUpvUjRxcXZGVGNwT0dablVUTUlqTGlQMl84aTlIaERLaDB1V0FCbGx4eHgzV1NmQ1pFZ0RSazN3V0pkTmgycm5DSnNZRTlXNlNlVGhiSkJzVWt0dFpPdTNyUkxQbjVneHZvTg?oc=5",
-                    "publishedAt": "2026-12-23T11:53:30.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nWijnmerk Chateau Amsterdam, a wine brand/establishment in Amsterdam, has permanently closed. This closure is notable for locals and visitors who appreciated this venue for wine offerings. Those looking for wine experiences in Amsterdam will need to find alternative options, as this particular spot is no longer available."
-                },
-                {
-                    "title": "Parea in Amsterdam: Nieuwe Griekse sticks bar met rauw interieur - Misset Horeca",
-                    "source": "Misset Horeca",
-                    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHhCMlFXanlpZXFNU1lkdnNRTE9helFiUnlJUVRTSFB1eWRuTFlBSzN5eklCZUJRWDFJa3FjMmlVdS10b09neTNNVURXUExxaHZZV1duSnZTODdSOFVqZjFhTjFYX1NhOFRUUE0wUmpxSHlXYVRFbjJSb3V1dFoxOWNMYVpQTmU3LW84MVkzN3h0b1VQaVlRbUpveWxyRWc?oc=5",
-                    "publishedAt": "2026-12-23T06:16:00.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nParea is a new Greek souvlaki (skewers) bar that has opened in Amsterdam, featuring a raw, minimalist interior design. The restaurant specializes in Greek grilled meat skewers in a casual dining concept. Visitors to Amsterdam looking for authentic Greek street food in a trendy, stripped-back setting would find this a worthwhile new dining option."
+                    "summary": "I appreciate you sharing this, but I'm unable to provide a summary since only the title and source information were provided—the actual article content (body text) is missing. \n\nTo give you a useful 2-3 sentence summary with details about what the news covers, which restaurants are involved, and why visitors should care, I would need the full article text. Could you share the complete article content?"
                 },
                 {
                     "title": "Feestdagen niet rendabel: ruim helft horeca dicht met kerst - Noordhollands Dagblad",
@@ -64,7 +56,7 @@
                     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEZnNVJwTV8zYmFpc3pMcEJmUzRJQlM0VU1lT0RYLTQ3RHRzOTMtVGdQT2Q3VnJLa01DYTFaTWJDT1pQdnpmOVhuU3VBdDR2aVFJMWxZaXl0MFBFdUlveUNjOFpaTGFfV0RWVjdhWS11NXpGNFZyTm5lX2xnb18tb1A0Qnd3MGZnSy1ZMlJSeWNzM2JXd2NFbnhvVXRJS0hkdjdUUzBpbEJfbUFid2kxTVVONGpaZTVIek9oTg?oc=5",
                     "publishedAt": "2026-12-23T10:37:11.000Z",
                     "language": "nl",
-                    "summary": "I don't have access to the full article content to provide an accurate summary. While I can see the Dutch headline translates to \"Holidays not profitable: over half of restaurants closed at Christmas,\" I would need the article body to identify specific restaurants mentioned and give you the practical details a visitor would care about.\n\nCould you share the full article text so I can provide a proper 2-3 sentence summary with the specific details you're looking for?"
+                    "summary": "I appreciate you sharing this article, but I'm unable to provide a summary since only the headline and source are visible—the actual article content isn't included in your message. \n\nFrom the headline alone, I can tell it's about how more than half of restaurants and bars in North Holland will be closed during Christmas because the holiday period isn't profitable for them. To give you the practical summary you're looking for (specific restaurants mentioned, why visitors should care), I'd need access to the full article text.\n\nCould you share the article body or content?"
                 }
             ]
         },
@@ -72,28 +64,20 @@
             "places": [],
             "news": [
                 {
-                    "title": "Voor elke maand een tip: dit zijn de restaurants waar onze recensenten opnieuw willen tafelen in 2027 - GVA",
-                    "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZmNUTU9PazVjdHNkOEdHekw4UXNZUGZxLTZjRHBQX2ExVno1TUJoSXZ4UjVRVUxncTNOZmJETng4TWpWQ1FQMk5QTFdTQWRqdFZSRGZ4SUF0STZjaXdmM1hSM2JxSllnWEh1aHByd09CQk8yR3ZNWTZ6Ujd5ZkRCZGxnZmpPdV9lbkpHOGxCWWlhY05RWDBmWHRiRVhrcjYxeTAzbU1qMzBVVmZSV0QwUnFOYXJuNjV0TFNHTmc3QmRoQ1V3dnZROW0wOGVQamJmb2FtZ3N5WldfRy04aWVrNVNKcERCY3BqNUVQdi1LZE1zTlVfWU5yQ0g4ZUZEWnJyeE12TWF6cw?oc=5",
-                    "publishedAt": "2026-12-24T12:53:51.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nGVA's food critics have selected their favorite restaurants to revisit in 2027, offering one recommended spot for each month of the year. The article provides practical dining recommendations from professional reviewers who want to return to these establishments. Visitors to the city can use this curated monthly guide to discover highly-rated restaurants that critics personally endorse."
-                },
-                {
-                    "title": "Dit zijn onze beste restauranttips in Antwerpen - De Tijd",
-                    "source": "De Tijd",
-                    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbUJVeHZYNFNoc0N1YW9MaXNPelM5TUtRbjFqaTM3NTFSVjRNbTZwbk05YnhMNXdUdnlNRi1EZG81RjV6NGgwdVlTQy02LXItRGZ2OE12YXZaZ0paTEpsR0NFTXBHbVJUbUR4SGJ5ZVlpMG94czM5dXRCNjVvX1V1RjRjeHdXU3owbVBzVG01My1IcUxRek05bnBMTFQyQQ?oc=5",
-                    "publishedAt": "2026-12-18T15:42:00.000Z",
-                    "language": "nl",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary because only the title and source information are visible—the actual article content isn't included. \n\nTo help you effectively, I would need the full article text. If you can share the complete article content, I'd be happy to summarize it in 2-3 sentences focusing on the specific restaurants mentioned and why visitors to Antwerp should care about them."
-                },
-                {
-                    "title": "Beelden tonen vlammen aan nachtclub Monte Cristo in Antwerpen na explosie: “Hij is naar daar gelopen!” - HLN",
+                    "title": "Hawa vluchtte met haar gezin uit Afghanistan en startte restaurant in Antwerpen: “Ik moest van nul beginnen” - HLN",
                     "source": "HLN",
-                    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEdWVWtMdS1MWUk3VXRSelZIZmFVRi1KZmJWSVJXQnp1OGpMeXI4aUlPLWgzNnpZUlZYTkNOb1ZNZzFSSDVNWnlQWTk1Mmc4aWVfbVhScEJyV293QllnZTRfd0F3eFVhWUQ4eXJCa1duUGtMN0c2ejVOS2FVQ3V2dDNkSGRXSk0wS2RVcHJHWkluS3NUaVYwZnVZMHBQTXZVaE1IMFNscXNYc0tKQUthSkJYclNJdTNOazE1OXZQOHJkRzlCVzZxWlFpMFc1WTNkeEdR?oc=5",
-                    "publishedAt": "2026-12-20T09:58:00.000Z",
+                    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU2N5TjYxSnZnUEZJRjZWanpHSGItVzdzNFp1S3JLWWtEN1RkZ1NkQURjSDNBa2o1OHBrWkJPbkZhQlVBVW1lNFRFenZtdl9HZ05raEFlZkZfb2tMV2lhODZfbE53SXk2ZzczT1E1eUVmNXNPU2tYUFVsVjN2ZHc0TWVlVnVFSnFGenNCd21rZjAzMkFFZ0lZME9MUnFXQVNldjJHdnlkMXktd2tXMDdRU19rbjZaaTRDNERsbjk5Tk1IcmE0eXhTRjRQZmhTRVA1U01qOW9Cc0wyQkk?oc=5",
+                    "publishedAt": "2026-12-24T14:21:14.000Z",
                     "language": "nl",
-                    "summary": "I appreciate you sharing this, but this article isn't actually about a restaurant or food news—it's about an explosion and fire at a nightclub called Monte Cristo in Antwerp, Belgium. The article discusses emergency response to a dangerous incident rather than dining or food service information that would be relevant for restaurant visitors.\n\nIf you have a food or restaurant article you'd like summarized, I'd be happy to help with that instead!"
+                    "summary": "# Summary\n\nHawa, an Afghan refugee, has opened a restaurant in Antwerp after fleeing Afghanistan with her family and rebuilding her life from scratch. The article highlights her inspiring story of starting a new business in Belgium despite the challenges of displacement. Visitors to Antwerp interested in authentic Afghan cuisine or supporting immigrant-owned businesses would find this restaurant worth checking out."
+                },
+                {
+                    "title": "Hawa vluchtte met haar gezin uit Afghanistan en startte restaurant in Antwerpen: “Ik moest van nul beginnen” - pzc.nl",
+                    "source": "pzc.nl",
+                    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYXA1RDlDWlRWa2JTYnJBbi1oYzJtSFdVOWx0ZTZvNkx1dC16ZFhqaVVsbDJMTlJ5em1xNDExOUtFRmYwQzRRZXBnZ0VjbkdBNmhzWllMWHRwSjV0X3EwOERndUo4TzlnZUIxQkRYa1VGYzR5Y2d1LXRXODdfYjlJaHJlYmxKanR5cDNtN1JxNmxLYW5kQVlQTGlWeDhsYWwyU3pKTHZKeTJvZ3ZjY0ktc3Jiak1fbjBpc3IzWjBtakhYdllDcS0ySzl2YjFMbGt0WklmeG42b1kxOThZ?oc=5",
+                    "publishedAt": "2026-12-24T14:21:14.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nHawa, an Afghan refugee, fled to Antwerp and started her own restaurant from scratch, rebuilding her life in Belgium. The article highlights her inspiring journey of starting a food business despite losing everything during her escape from Afghanistan. Visitors to Antwerp would appreciate this restaurant as both an authentic dining experience and a story of resilience and entrepreneurship in the local food scene."
                 },
                 {
                     "title": "Interieur van restaurant Le Pristine in Antwerpen wordt geveild, inclusief monumentale Rinus Van de Velde - De Tijd",
@@ -101,15 +85,23 @@
                     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaGlGSnR5NWVmYzNLV2pIRjNDQU9OcGMxMEZuQ25Lb1g3NkdxXzB2X2w3aC1lRkd6TDF4eGlxTmwxREEwZERCVUVacjdJOEtRMEVQQzlpc24yTV9USThKV2VKa2pYOWVfNkcxTjVtak82NU1KTlhIM19QSXFxc203bmdYdENrb1hPYWQ2dkVCOWhSX1daaDA3ZEdrX3pkMTdkSDd5RU1OaE1IczB0RmFsWDhfVUZILS1aTm5RanpWMl9mdExLWDh1b29vOGJaV01Yb1M3Q3pIZXNxXy16NnUtUG5LeFFjdw?oc=5",
                     "publishedAt": "2026-12-19T08:01:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nRestaurant Le Pristine in Antwerp is closing, and its entire interior—including a notable Rinus Van de Velde artwork—is being auctioned off. This is significant for Antwerp visitors because Le Pristine was an established dining destination, and the auction represents the end of an era for this restaurant. Art and design enthusiasts may also be interested in bidding on the distinctive pieces from the restaurant's interior."
+                    "summary": "# Summary\n\nThe interior of **Le Pristine restaurant in Antwerp** is being auctioned off, including a notable Rinus Van de Velde artwork. This news would interest visitors to Antwerp who appreciated the restaurant's design aesthetic or are collectors, as iconic furnishings and art pieces from the establishment are now available for purchase. The auction suggests the restaurant may be closing or undergoing significant changes."
                 },
                 {
-                    "title": "“Super smakelijk, en helemaal níét duur”: koppel van Bar Krijt tovert ideaal feestgerecht op tafel voor 17 euro - GVA",
+                    "title": "Hawa ontvluchtte 25 jaar geleden de oorlog en runt nu een Afghaans restaurant in Antwerpen - GVA",
                     "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZTllSTNMZnFVV2tEVW1KMVZiSGFKZ2M5eElDc3VUN0p6aUE2bVRJMG8weldEVERjb3NFSTZzeHo2RFpBR1REWW9oczFLZW14eTFyRjR6SFpoU0dLVDBKRkNkNUFDMkgzVWE4TUlRMjNsNlVzTl9JVG9VVjNBai1mRjVkdUdwblNHNG85Q2JrY1BrR3Q3LTZ0MG81RThPMk9uMF9qMGVCWHFOZmp6d1EyeFpCWmxqQXdHWmJKMWRhWDFHaVZUSUJlWmQwUjlJckxEVjRuZDRZMS1xNzBsUXRXc3RmWWhKejBJYnM3c1JKeHc5QUhhNjIzT2dpdVEzN2VGNlVlUTJKc3FKZGFtOGZjeQ?oc=5",
-                    "publishedAt": "2026-12-19T05:00:00.000Z",
+                    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOTdYRkhTSzlNdUFqalVUOUVrUXNWTkJXRlV6SzZscEloMzlpYnpUYWYtVW1PRkR1cC02Zy1KUkZyNUV6QXZ0cFhIQW5LdmtoU2ZTR0xTWVE5eDRBQWkydTNScWl6Y1hBT1FtNTZtWkNYVGpCclJ1dEhFS3hlaDVra1JvYkcxTE5rNjBXSDBFTEJwVXZJalFORXRFLUg5LXBBTXFNVWxkZ1ltekIydXVUTUZKeDVITGE3T1ZXNGYzTkZ0Z2lLOXI0SDhSeVVTVTZ0WjN4Z201dGVfbzdNbzdKZjk1dXBOUXFjT3A0QkdhMEFaVWxxNzhSeGtRTE1kdlhWRG5ObjZ0VG5fRWx0Tl9pU3d1MA?oc=5",
+                    "publishedAt": "2026-12-24T14:38:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nBar Krijt, run by a couple in what appears to be a Belgian city, is offering an impressive festive dish for just €17 that's both delicious and affordable. This is excellent news for visitors looking for high-quality food without breaking the bank, as the restaurant delivers restaurant-quality cuisine at a price point that makes dining out accessible for celebrations or casual meals. For anyone visiting the area, Bar Krijt represents a smart choice for getting great value and tasty food in an unpretentious setting."
+                    "summary": "# Summary\n\nHawa fled war in Afghanistan 25 years ago and now runs an Afghan restaurant in Antwerp. The article highlights her inspiring personal story of resilience and integration through food entrepreneurship. Visitors to Antwerp interested in authentic Afghan cuisine and meaningful dining experiences would appreciate learning about this restaurant and its owner's remarkable journey."
+                },
+                {
+                    "title": "Beelden tonen vlammen aan nachtclub Monte Cristo in Antwerpen na explosie: “Hij is naar daar gelopen!” - HLN",
+                    "source": "HLN",
+                    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEdWVWtMdS1MWUk3VXRSelZIZmFVRi1KZmJWSVJXQnp1OGpMeXI4aUlPLWgzNnpZUlZYTkNOb1ZNZzFSSDVNWnlQWTk1Mmc4aWVfbVhScEJyV293QllnZTRfd0F3eFVhWUQ4eXJCa1duUGtMN0c2ejVOS2FVQ3V2dDNkSGRXSk0wS2RVcHJHWkluS3NUaVYwZnVZMHBQTXZVaE1IMFNscXNYc0tKQUthSkJYclNJdTNOazE1OXZQOHJkRzlCVzZxWlFpMFc1WTNkeEdR?oc=5",
+                    "publishedAt": "2026-12-20T09:58:00.000Z",
+                    "language": "nl",
+                    "summary": "I appreciate you sharing this, but this article isn't about a restaurant or food spot—it's actually reporting on an explosion and fire at a nightclub called Monte Cristo in Antwerp, Belgium. Since it covers a serious incident rather than food/dining news, it falls outside the restaurant journalism scope you're asking me to summarize. If you have a food or restaurant article you'd like summarized, I'd be happy to help with that instead."
                 }
             ]
         },
@@ -117,28 +109,20 @@
             "places": [],
             "news": [
                 {
-                    "title": "Luísa Schmidt: “Portugal não pode ser o país do bar aberto” - Público",
-                    "source": "Público",
-                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHl6NUFYdVpEZ2t1NWg1N1ZmNUIxZXJibGNVWVlDdDRBT1dDUl92eGdoRFUwa1B1Q3VfbUllSkcxOWlkSVpXS2JCQUNmQ0Z0QzdPVFpmQTg0RjgyNWxid09weDlBelpxNW1SdnhpZEFLYkY0T1dCQVlXUVVRVGprZ2gtMHprVGZoVHdSQlZBNUxfQXhoUmRGZWtFWGdCZVk1QlE?oc=5",
-                    "publishedAt": "2026-12-24T09:10:00.000Z",
-                    "language": "pt",
-                    "summary": "I'd be happy to help, but the snippet provided is quite limited and mainly contains the headline. Based on what's available, this appears to be an opinion piece by Luísa Schmidt about Portugal's bar culture and regulations, but the snippet doesn't mention a specific restaurant or food establishment, nor does it provide enough detail about the actual news content or why visitors should care.\n\nTo give you an accurate 2-3 sentence summary with specific details about restaurants, locations, and practical visitor information, I would need access to the full article text. Could you provide more of the article content?"
-                },
-                {
                     "title": "Onde jantar na véspera e almoçar no dia de Natal em Lisboa: 8 menus dos 55€ aos 130€ - Lisboa Secreta",
                     "source": "Lisboa Secreta",
                     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14WnNyM1RuZGRuX3VjSVkxbkRla05LeVpFcW5PdHIxSF9XN3p3SHc0THh2MWNUSzdHb3VWS2dOeFh6cXhfSlhuRzBpN3UxRDJNX0xWc2FGZ3hQaUJ5YVhNczJGeWhnOUE1U0JIM2FUdUwxbWNfajdDWEZtYm00UQ?oc=5",
                     "publishedAt": "2026-12-22T12:07:58.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nThis article from Lisboa Secreta provides a guide to Christmas dining options in Lisbon, featuring 8 restaurants offering special menus for Christmas Eve dinner and Christmas Day lunch, with prices ranging from €55 to €130 per person. Visitors to Lisbon during the holidays would find this helpful for booking festive meals in advance, with options at various price points to suit different budgets."
+                    "summary": "# Summary\n\nThis article from Lisboa Secreta guides visitors on where to eat Christmas Eve dinner and Christmas Day lunch in Lisbon, featuring 8 restaurant options with menus ranging from €55 to €130 per person. The article is useful for tourists and locals planning their holiday meals, offering a curated selection of dining venues across different price points so they can find the best festive experience that fits their budget."
                 },
                 {
-                    "title": "A tasca preferida das caras conhecidas? Esta que abriu portas em Lisboa em 1974 e conquistou Ricardo Quaresma - versa - lifestyle",
-                    "source": "versa - lifestyle",
-                    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZDIyZE4zRHBMaWlnR3hvTmJaWVJXUU5nb1hUTlFRMnJsRG4zM3poOXlOR3dXdHVqUUxEd1VKRjlmUXZTV2Z4OWE5TW5aS3Y0Q2JBMmhBX21IZlZ3dDhSWjdHZnpuZWpEaUFaQUlILTRxZ3VYOVUwUmdSY1hsaWVDMUxFQmpoVVV4UlUwX0Y5dXhhVzNmSWJxWm1HUE9wQ0dPZjg5Q29nZU11ZnlPV2RRMzR0VDZkOWRZaDV4NlB6cVo5TmNyaXZHUDl6NDBkSVBsdG05b2czQVZoaWJhM1dXZ2g2a0dDX3Bwbk1WT2pncjhJNW1PUXhHZjRJcEt3OWtiT1lxR3l3TTdqdUZuQkpvNWpOYTc?oc=5",
-                    "publishedAt": "2026-12-23T13:36:40.000Z",
+                    "title": "Luísa Schmidt: “Portugal não pode ser o país do bar aberto” - Público",
+                    "source": "Público",
+                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHl6NUFYdVpEZ2t1NWg1N1ZmNUIxZXJibGNVWVlDdDRBT1dDUl92eGdoRFUwa1B1Q3VfbUllSkcxOWlkSVpXS2JCQUNmQ0Z0QzdPVFpmQTg0RjgyNWxid09weDlBelpxNW1SdnhpZEFLYkY0T1dCQVlXUVVRVGprZ2gtMHprVGZoVHdSQlZBNUxfQXhoUmRGZWtFWGdCZVk1QlE?oc=5",
+                    "publishedAt": "2026-12-24T09:10:00.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nA historic tasca (traditional Portuguese tavern) that opened in Lisbon in 1974 has become a favorite haunt of celebrities, including footballer Ricardo Quaresma. Visitors to Lisbon would care because this establishment offers an authentic, decades-old dining experience that appeals to both locals and notable figures, making it a worthwhile stop for those seeking traditional Portuguese food in a culturally significant setting."
+                    "summary": "# Summary\n\nI appreciate the question, but I'm unable to provide a meaningful summary because only the article title and source information were provided, without the actual article content or snippet text. \n\nTo give you a helpful 2-3 sentence summary focusing on the restaurant/food spot, the news, and why visitors would care, I would need access to the full article text or a more detailed snippet explaining what Luísa Schmidt's commentary is about.\n\nIf you can share the article body or more details, I'd be happy to summarize it for you."
                 },
                 {
                     "title": "As avós estão no menu: conheça o restaurante de Lisboa que transforma memórias em pratos - SAPO",
@@ -146,7 +130,7 @@
                     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQmVOVzZxb0RFQ1NWM2pjV3hnNDRncFVuVDR4ZzBBNUNzakVzNGxaQ0N5R2JXODh4VzMzdU44Q21oWldjVnowNUV5ZFBEV1BWRDhWdXZIV1BrVklDcFQwLU5WUXo2V3hlQmE1TldrZEJaQ1FjWUFnZHRIX2x3MVlrcXBBNlpoRlAzd3RBSmR4MFlUeC1NRktnOTk3NGFlZGNFV3ZVSTdxS0x2WWxXTE9rcF9wNElTVEswMW9wN2NNeEJleTdzU2xPOXc1eHBFTjdR?oc=5",
                     "publishedAt": "2026-12-20T14:31:00.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nA new Lisbon restaurant is transforming grandmothers' cherished recipes and memories into dishes on its menu, offering diners an authentic taste of traditional Portuguese home cooking. While the specific restaurant name isn't provided in the snippet, this concept celebrates family heritage and nostalgic flavors, making it an appealing destination for visitors seeking genuine, emotionally-connected Portuguese cuisine rather than typical tourist fare."
+                    "summary": "# Summary\n\nA new Lisbon restaurant is transforming grandmothers' cherished family recipes into its menu, turning nostalgic memories into dishes. The specific restaurant name isn't provided in the snippet, but it focuses on traditional Portuguese home cooking passed down through generations. Visitors to Lisbon would care because it offers an authentic, emotionally-connected dining experience featuring genuine family recipes rather than typical restaurant fare."
                 }
             ]
         },
@@ -154,44 +138,44 @@
             "places": [],
             "news": [
                 {
-                    "title": "Latest. Newcastle United wrap up biggest-ever Helping Hands at Christmas campaign - Newcastle United",
-                    "source": "Newcastle United",
-                    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3BZZTBUbXIzeHRsNVlOLWU4eVlPYkotSVY2dnZJaGlvZlBhNmYxcW1sZ04tRU4xaVBwT2dYU210a0ZhUlNmUzZOVzdfS0NEYzZkbTVhRkZqUFRlR0h3Q0pQUTlWZG9fZTEwdlE2TlgzNWNHd1BseE5CQl9SUHJHazl0OV9GRkFZZE5yQlRuenhYQ2EzSHpwZWQ0ZVZtdm1vUmZwR0ZqVTNPdC0teHlOY2tpZw?oc=5",
-                    "publishedAt": "2026-12-24T01:09:23.000Z",
-                    "language": "en",
-                    "summary": "I appreciate you sharing this, but this article appears to be about Newcastle United's charitable campaign rather than restaurant or food news. It's not about a food establishment or dining venue that would be relevant for visitors looking for places to eat. \n\nIf you have a food or restaurant-related article you'd like summarized, I'd be happy to help with that instead!"
-                },
-                {
-                    "title": "Christmas 'takes over' Newcastle street with Santa's Grotto, reindeer and fake snow - Chronicle Live",
-                    "source": "Chronicle Live",
-                    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkpYaXBpeWFjSFhGV3M5cjZBZlVQdnk5Wl9NZ3NpQzlxc3NMUlFPQjFjbUxBTUFFRTk1VllCeGRMNmJaUTZSaFRFVU5SYU8tTmU2U21zblNWLVl0LTV4V3d4VUZiX3lIazVSMk5qTjVndEFpYXNFZnlQakFUV1dGRWl4Z28ydU5lNGhjYmI4b3dWbmxINi1HVVR0a3FvLW9NbG530gGoAUFVX3lxTE1TYi01YzhhbGg1cGhSUWFNZUpBVE1VWVZXQVIyblZPRlc5STd5WVR5aXJfc3dYdWtkUVhxWC1lS0lxRWZYTHdLX2NiWTFTSVVobnRlZjR1MHpOTkRxSWtVLUpPOFFXUWFrNkdHOVkxVFlBS3E1YURfNmRhdWh3R1dFZ3ZEN2doVk1OUmlWYWpQRXctMk5KRi1jWEZycTdudDRWYTJSdVRPQg?oc=5",
-                    "publishedAt": "2026-12-24T12:32:00.000Z",
-                    "language": "en",
-                    "summary": "# Summary\n\nNewcastle's Northumberland Street has transformed into a Christmas wonderland featuring Santa's Grotto, reindeer, and artificial snow, creating a festive shopping and entertainment destination. While this is primarily a street-wide seasonal event rather than a specific restaurant, visitors to Newcastle will appreciate the holiday atmosphere as a draw for winter shopping and family activities. The setup makes the area an attractive destination for Christmas celebrations and spending time in the city center during the festive season."
-                },
-                {
                     "title": "COSMO to launch spin-off concept Firebird with sites planned in UK and Ireland - restaurantonline.co.uk",
                     "source": "restaurantonline.co.uk",
                     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYVpUb0RzUkJjVG9PbTBURG8zMFBBYnRfYmxyR01qWXdFVXNNYktsZzc3MVhoS2ZOdXVLMkhPMzlTUEs1Sk8zWDhXVFVqSEVjb2VYN2hRdEpqdUtjVjA2bnpFZ3pINjVQMHBxd3o1c2NKWV9ZUDNSQm9BbkZwZHFJM2paMUR0TWJIMlY1REtTODhVS1VaVGp5c01EU2JfYzBaSVBnWlRJa1pEOXM2YmdrZjdpVGx4UGoyMnRBNUxtRGVLNUNYRXJUdEZENE1NQQ?oc=5",
                     "publishedAt": "2026-12-22T12:36:18.000Z",
                     "language": "en",
-                    "summary": "# Summary\n\nCOSMO, a restaurant group, is launching a new spin-off concept called Firebird with planned locations throughout the UK and Ireland. While specific details about the concept aren't provided in the snippet, this expansion represents a new dining option coming to these regions. Visitors to cities in the UK and Ireland should watch for Firebird openings as an alternative to existing COSMO restaurants."
-                },
-                {
-                    "title": "Local pub fined after serving 20 beers to drunk patron - The Nightly",
-                    "source": "The Nightly",
-                    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjFIS3ZGeVkwLUdiNkdMQ1FTaTE1d2R2X0ttVUZvUmw4U1k3aWkzMzA3Umphb2kyWi1PYTdWSnIxeGNVdm5ZT3pGQkMyNzJXR1NsV1FHbUJpY29ETXFNVS1MUkdNM3l5V2NpWlR1LTFYSXBuVXBKeC1ZXzR0WXppQ0FvVDVLRlgtcVM2NVJGcUdOV0xZQW1ORHdwUG16Y2tXdDU3ZE5Kdlh0dGVVQlEzRlBWWWwwaHhWSS1lemRtaGhNMVhYZGQ3b1BQaWpQUXVONWFUUG40S0E5eVFYLWJ5QkdYdw?oc=5",
-                    "publishedAt": "2026-12-24T07:03:12.000Z",
-                    "language": "en",
-                    "summary": "# Summary\n\nA local pub has been fined for over-serving alcohol to an intoxicated patron who consumed 20 beers during a single visit. While the article doesn't specify the pub's name in the snippet provided, this incident highlights the importance of responsible alcohol service policies in the city's hospitality venues. Visitors should be aware of this as a reminder that establishments have legal obligations to refuse service to visibly intoxicated customers for safety reasons."
+                    "summary": "# Summary\n\nCOSMO, a restaurant group, is launching a new spin-off concept called Firebird with plans to open locations across the UK and Ireland. While specific details about Firebird's cuisine and format aren't provided in the snippet, this expansion represents a new dining option for customers in these regions. Visitors to UK and Irish cities should watch for Firebird openings as a fresh restaurant concept from an established hospitality group."
                 },
                 {
                     "title": "Latest. Matchday guide for Newcastle United Women’s clash with Watford Women - Newcastle United",
                     "source": "Newcastle United",
                     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWJfQU5XX2VzbHlJV0RRR2QwRDByTVdQM1JsMzZsT0o1UnJjcVd0WjhhNy1Qd19yQ1N5RGlOR0dNemJLMG5hR2lNQkxpWVFJZHdIMGhLa05zQ20yQ1VxLXlMZHRIM2hOQ2hjSjZYUm9jQV9sb0twNzJ2RkRDb2xfUkJ0MXV0QUctc2M0?oc=5",
-                    "publishedAt": "2026-12-18T11:34:42.000Z",
+                    "publishedAt": "2026-12-18T16:11:15.000Z",
                     "language": "en",
-                    "summary": "I appreciate you asking, but this article isn't actually about a restaurant or food spot—it's a sports matchday guide for a Newcastle United Women's football (soccer) match against Watford Women. There's no food or dining information to summarize here. If you have a restaurant or food news article you'd like me to summarize, feel free to share that instead!"
+                    "summary": "I appreciate you sharing this, but this article appears to be about a Newcastle United Women's football/soccer match against Watford Women, not restaurant or food news. There's no mention of any restaurant, food spot, or dining establishment in the title or snippet provided. \n\nCould you share a different article that's actually about food or restaurants? I'd be happy to summarize that for you!"
+                },
+                {
+                    "title": "Where to find free and low cost food in Newcastle across the Christmas period - Chronicle Live",
+                    "source": "Chronicle Live",
+                    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0ZSNXQ3d2g0eS1WdmJnVlFXU0U0bTJaTUZibkp4bllOWnVxUXNDZDBETVBkZWdhcWdkTTdOMDNoUzNldEVNeU9jT0Y0cVZXbi1VbklMaVFFTHRnMTEwajl3Q3VYX29WdjBYb1E4dU9XRVBybzV6TWNVNm5Yd2QxTE1QRnhVSExvdTZvdnpR0gGTAUFVX3lxTE1lMDFhUjdQSmZadm9ZUDIyQnhwNWNDRjFuZGxZTmtOTDcyYkJVWXFXeWNFdHhuUXRaV0tVMDc3aG1pQ2xJZzlHRUZicURvQVluMnI2cXpyZHVtMVZtQkgtTXIwa0R6UGhHZFVPWUVPcjhqeURXTVhGWUJBbGlVTGhCSGMwQjFVaXJncWJuOGViR1ZwMA?oc=5",
+                    "publishedAt": "2026-12-23T00:14:00.000Z",
+                    "language": "en",
+                    "summary": "# Summary\n\nThis article from Chronicle Live guides Newcastle visitors and residents on finding affordable and free meal options during the Christmas period. The piece highlights various food spots and community services throughout the city offering discounted or complimentary dining, making it valuable for budget-conscious travelers or locals looking to save money during the expensive holiday season. Visitors to Newcastle can use this guide to enjoy meals without breaking the bank while celebrating Christmas in the city."
+                },
+                {
+                    "title": "There's a new face in charge at one of Newcastle's best known pubs and he's got big plans - Chronicle Live",
+                    "source": "Chronicle Live",
+                    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUxVYUxMYzRuTjNCbUlDNEhlNVlTbVhMdml6aERsZ0U5b3IwOFFKQXB6T2tPU2h0dlhGeGRiYXdCT01MU0djSHRnRHVFX0hJSjR2WkRNeDM4RnhXOW5oQmNqaXBDV0JaZmNmT1JXcjNEN0RIRGRRbGY1YWt0UzEwMzR4X0JoMHJyNWRhTnRSYzJPZmZZVm1j0gGcAUFVX3lxTFB6ZDI0LVVkUjNrMHduQ2c5ZHNacFFCbkRzTnF0anNXTzgzNEVFSXpfZDNtVEtyZkFnVTYtZ2phV3haSUxYbF9LbklSeDFZcVNCeVhnbTJVSlNka2dLQi02VlFtREV5WHRNcGlVaGxsczhIdWdzNTBUdEYwR2N4ZkhUYWd6dlh4aEExQTVEVDV4RC15VW05RmpuNE9NMw?oc=5",
+                    "publishedAt": "2026-12-22T14:36:00.000Z",
+                    "language": "en",
+                    "summary": "# Newcastle Pub Leadership Change\n\nI don't have access to the full article content to provide you with the specific details you requested. To give you an accurate summary including the pub's name, the new manager's plans, and why visitors should care, I would need the complete article text.\n\nCould you please share the full article, or would you like me to help you summarize it once you provide more details?"
+                },
+                {
+                    "title": "Newcastle People's Kitchen 'real community effort' as volunteers provide hundreds of Christmas Day meals - Chronicle Live",
+                    "source": "Chronicle Live",
+                    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzZaM2labndyd3kwWV9OdjBPamN5cmFBN1E0YWRHY1FvbFNrVGk3RUZVS3oxdkV3S0RNb0VlLUFhV1dFV1N5T1dKbl9DcmFoZHkxVnBRNDVpeGVjWFYyeURveU9RMXMxZThNSmF1b1JhS2ZJWFVzYzYzdTNRQzVnVE5ZOGhoOEVsTG56RVp1ZXM3VlBPcTRiNXR0RjVBbWRtTzg5UNIBqgFBVV95cUxNQ05MblpsQldjTDVQREFua1ZWcDdDZGFmOWZhc0xNbFNRbk9TNDVTeHhHakowU2VtZ3FMRF8yQkk1UmlTZTI3b1hyYXlST05jTWV0eFJoZ0UzUEIydjA1Qk1sWGh1OTNfczU5NENCOThfVWt4NWlDc0JGUmh5VjRzUjhLLVY4WDlZaUVreXhwSEtwNDJXNTYzdnFPNWRjZVJxaVpQbFp6OWdJQQ?oc=5",
+                    "publishedAt": "2026-12-25T00:19:00.000Z",
+                    "language": "en",
+                    "summary": "# Summary\n\nNewcastle People's Kitchen is providing hundreds of free Christmas Day meals through a volunteer-led community effort. Visitors and residents in Newcastle should care because it highlights the city's charitable dining options and community spirit during the holiday season, offering free meals to those who might otherwise spend Christmas alone or without adequate food."
                 }
             ]
         },
@@ -204,7 +188,7 @@
                     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2dlTDZMMjBUUXdlUVhhLWxqM3BpaUhTZFQ4SnhKcDVURlFRcHl6VVVTcWpGelVMV2ItM21lUXYwVGR5TXMyWHRVQjFrUzdJQTlOelNYQzZicl8wcVRINUJIYzFYRXdkOWJFeHprR0E5RHJHdm1yd0pDVTVNd3l3c3hrcWpfWjQ?oc=5",
                     "publishedAt": "2026-12-23T12:02:20.000Z",
                     "language": "en",
-                    "summary": "# Tallinn Christmas Market 2026 Summary\n\nTallinn's Christmas Market will operate through January 6, 2026, featuring a 15-meter tree, and this will be its last year in its current format before changes are made. Visitors to Tallinn during the holiday season should plan to visit now if they want to experience the market in its traditional form. The market is a major winter attraction that draws tourists and locals alike to the city center for festive shopping, food, and entertainment."
+                    "summary": "# Summary\n\nTallinn's Christmas Market in 2026 will be its last year operating in its current format, featuring a 15-meter Christmas tree and running through January 6. Visitors planning a holiday trip to Tallinn should prioritize experiencing this beloved market now, as significant changes are planned for future years. The market's extended dates through early January make it an ideal destination for those seeking festive holiday celebrations in the Baltic region."
                 }
             ]
         }
