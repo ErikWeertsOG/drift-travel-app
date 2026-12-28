@@ -1,21 +1,46 @@
 {
-    "lastUpdated": "2026-12-27T12:17:22.253Z",
+    "lastUpdated": "2026-12-28T15:00:16.771Z",
     "source": "github-actions",
     "cities": {
         "cologne": {
             "places": [],
-            "news": []
+            "news": [
+                {
+                    "title": "Tod ihrer Freundin: Kölner Wirtin verkauft Kult-Bar und teilt bewegende Worte - t-online – Köln",
+                    "source": "t-online – Köln",
+                    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcHgyNjVZQ2RpME41N1Ftc1FEZ1J1RWpkU3FHcjl0Z01pVXNtaVA1alpDNkIwX19HZGtRQmhVQ3oxUzhYUEo5cFRKekRaOG9BdUpRc0VVdjl3dFc0ZDRlRTBfWFZmRGY4QmlGdDJxQ1ZWUXRiTUNNWGluMnpMaFp1VG1pM2FUTTBDcUhRdm9HTzYyNkJ5b1hoVHdEaG1LR2cyU09MQlhKUEhUUmY4WGZ4OG56bEpUc3VEMzNRZTBCZGtsdw?oc=5",
+                    "publishedAt": "2026-12-23T10:47:31.000Z",
+                    "language": "de",
+                    "summary": "# Summary\n\nA Cologne bar owner is selling her iconic establishment following the death of her close friend, sharing emotional reflections on the decision. While the specific bar name isn't mentioned in this snippet, this news would matter to Cologne visitors who frequented this well-known local spot, as it signals the end of an era for a beloved neighborhood gathering place. The story highlights how personal loss can lead to major changes in Cologne's bar scene."
+                }
+            ]
         },
         "amsterdam": {
             "places": [],
             "news": [
                 {
-                    "title": "Nonna in Amsterdam sluit: restaurant dat Thijs Boermans opende - Misset Horeca",
-                    "source": "Misset Horeca",
-                    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHBZcVRfWlBIQjdfazcxcTlTTVlaUngwUzhHU0ROeTRPS21HM1NlOUhMYVg5VVRQajFoRGpaQWk3Wmt6TTV0Y295SHhpcGh4cWppMXpXd0lZcFcyN3ctaVY4c3RVMjBELXdyU3FuUjlxR2t3anhuUGx6ay1NdGUtZzJwUXNLLUVNN1JPdVdfR0dMUVhvc3NWbGRUd0k?oc=5",
-                    "publishedAt": "2026-12-25T11:24:02.000Z",
+                    "title": "Ratten in de keuken: steeds meer spoedsluitingen Amsterdamse horeca - AT5",
+                    "source": "AT5",
+                    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVJRR0VqNlg2MGNBMWg2dk53S0RrMlVvcjE5LWlrZEpjWEFvdW9uOHV6UVAxcFAwNEViSTJSaFRmbkZWWXNUUlNsUXF3UnV6UDRfWU1ZbG5DSDFvbVRyRU1sVDhrVVVVTU9ZVmNMMUhXaTg2VWhDczE2VEVReWNEc3lfWVBjZDJkU2RJVmZtR1ZPWF9kanBSVExVa016al9OVEh0WQ?oc=5",
+                    "publishedAt": "2026-12-27T03:26:00.000Z",
                     "language": "nl",
-                    "summary": "# Restaurant Nonna Closes in Amsterdam\n\nNonna, a restaurant in Amsterdam that was opened by chef Thijs Boermans, has closed. This closure would matter to visitors looking for dining recommendations in Amsterdam, as Nonna was a notable establishment in the city's food scene. The restaurant is no longer available as a dining option for those exploring Amsterdam's restaurants."
+                    "summary": "# Summary\n\nI don't have access to the full article content, only the title and snippet provided. However, based on the headline alone, here's what I can tell you:\n\n**The news is about**: Amsterdam's restaurants and food establishments facing increasingly frequent emergency closures due to rat infestations in their kitchens.\n\n**Why visitors should care**: If you're planning to eat out in Amsterdam, this highlights ongoing hygiene and pest control issues affecting the city's hospitality sector, making it worth researching specific restaurant reviews and health inspection records before dining out.\n\nTo provide a more detailed summary with specific restaurant names and details, I would need access to the full article text."
+                },
+                {
+                    "title": "Nieuwe restaurants Amsterdam: deze 52 zaken open(d)en - Misset Horeca",
+                    "source": "Misset Horeca",
+                    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xRjhXTFhWR1Juak5seTY0MkpKM0w1ZkR4c3UtRGIwcGhvOVhQVG55VHBxWkg3dHMxbzczZ2N0NDNaenZDZE10QXVyMU1MTkpfQUlpMUFhT09qaFhHMGJieXQ1WGQ4ZkxXYUlSYTB0UjA?oc=5",
+                    "publishedAt": "2026-12-24T13:46:41.000Z",
+                    "language": "nl",
+                    "summary": "I'd be happy to help summarize this article, but I need more content than just the title and snippet. The title indicates it's about 52 new restaurants opening in Amsterdam, but the snippet doesn't provide details about which specific restaurants are featured or why they're noteworthy.\n\nCould you share the full article text or more details so I can give you an accurate 2-3 sentence summary with the specific restaurant names and practical information for visitors?"
+                },
+                {
+                    "title": "Bar Brandstof sluit na 15 jaar: ‘We werden geleefd door de zaak, maar het was ook onze huiskamer’ - Het Parool",
+                    "source": "Het Parool",
+                    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQlFSYy1yUFFHd0VGQ1pScENaT0NhcFFMbWRJZUVLN3ZILUVoQW93Z2JwUnJ4UEt2bVVrREF3dm5NcHlxTkZvakNVcmp6YTh6Yk9GVjZQWllOYXRmUUNmVFhsTmZuYV91Y0pOSmFJSzNtMEprSDVCR1BORlNTSERBTzR1bEtVQUk3c25Ha2hkN1dhdkNfY0FEOWx6VmVZV1N1WjM1X0liQjhnTDEtN0VFMm9Ed0k4ZnhzMUc4dzMxblVGeXZXcGlrNjR4Q2FpUFc0VEswMzl3RENudw?oc=5",
+                    "publishedAt": "2026-12-28T12:38:00.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nBar Brandstof, a popular Amsterdam bar, is closing after 15 years of operation. The owners describe the bar as more than just a business—it was their home and community gathering space. Visitors to Amsterdam who enjoyed this neighborhood spot should note it will no longer be available."
                 },
                 {
                     "title": "Ratten en muizen in Amsterdamse horeca: steeds meer spoedsluitingen - Hart van Nederland",
@@ -23,31 +48,15 @@
                     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0dHN0xWaFlMdnItWVBWcnRaeV9RZ1lhVElyVmdFV1p3aThXdHBQbmVlaDFpTDlJckhNVGhKX3NfVzE0cThUOXNiMkZBY0VEWHBxU0dfOVJwUkNONmFIZXRsRDhSLXE4Z3RFY0Z1QTJHUTMxejdqa0pEV0FLNVh5VF9NWGIyZkM2a2RvN2EtNEp3cGQ0WUlweWhXbEVjeG1DbC1mMjFyN3gtUWZBNmFKb3QtMmNraGhOQ0llRWF3?oc=5",
                     "publishedAt": "2026-12-27T11:18:19.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nAmsterdam's food and hospitality sector is experiencing an increasing number of emergency closures due to rat and mouse infestations. While the article doesn't name specific restaurants, the trend highlights a growing pest control problem affecting the city's dining establishments. Visitors to Amsterdam should be aware of this issue as it may impact restaurant availability and food safety standards when choosing where to eat."
+                    "summary": "# Summary\n\nAmsterdam's food service industry is facing an increasing problem with rats and mice infestations, resulting in more emergency closures of restaurants and food establishments. While the article doesn't specify individual restaurants, it highlights a growing hygiene concern across Amsterdam's hospitality sector. Visitors should be aware of this trend as it may affect dining options and restaurant availability during their stay in the city."
                 },
                 {
-                    "title": "Jos schiet ratten af in Amsterdamse horeca: \"Ze zitten ook in Michelin-sterrenrestaurants\" - NH Nieuws",
-                    "source": "NH Nieuws",
-                    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWU9zTzIwX2lxWHNxTkgyaGs0ZFhRTzU1c1hwUURDU0liREVSLUs4TEd5VWFCQ2E2RDN1YlFvV2Zuc3NyU3VrdG5hWW1pMWlnbVV2akVQeEs1YWRSZnZZVkRQX3N0cUVYYlV3Z3NnLTZGZUtxS2NOUGptclN1VE1fUzFiMFBIRXhGOFdyTHl0c1NiSlltZXpiZ3FrUQ?oc=5",
-                    "publishedAt": "2026-12-27T11:03:02.000Z",
+                    "title": "De ratten rukken op: in Amsterdam aantal spoedsluitingen verdrievoudigd - NOS",
+                    "source": "NOS",
+                    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNG1BR2xjdXhlYzUwVXNyakNFS2F2VkhuMEtTaG1UbVFTUExYd2VqWUFCWDRNRVVCV1VaNHYyeGEwUjZKQnhENmZ3RjlLamhKUmx5VENFT1AxQkh3QXBscFEwc1BEUVRYRENyaTRLSk1ZUUJ0NXlEWml6TklvU2Q1RGhaVVV0VDZtSGNocWZwVjg4LXRxZW9OX1hBS3hwbDU4Rmw4?oc=5",
+                    "publishedAt": "2026-12-27T17:36:43.000Z",
                     "language": "nl",
-                    "summary": "I appreciate you sharing this, but I need to let you know: the article appears to be in Dutch, and you've only provided the title and snippet, not the full article text. \n\nFrom what's visible, the headline translates to: \"Jos shoots rats in Amsterdam restaurants: 'They're also in Michelin-starred restaurants'\" — suggesting it's about a pest control professional dealing with rat problems across Amsterdam's dining establishments, including high-end restaurants.\n\nTo give you an accurate 2-3 sentence summary with specific details about why visitors should care, I'd need access to the complete article content. Could you share the full text?"
-                },
-                {
-                    "title": "Quinten (30) is chef-kok bij eetcafé Schotsheuvel: ‘Ik wil een eigen zaak openen in 2027’ - Het Parool",
-                    "source": "Het Parool",
-                    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNczJZa3Rna18xQjNaQTdOQnY1NjkxUTVXRV9fY3VDSTUwb0o5WDFrTGZKNHdwbW1kZVZpN0FlZTVyUjlqM2NZU1NGZHl5WkZmcTFJMGRtLVNyajM2UHFmNHYxWkJqOHFHRHdxaER1V0xJUXQ2OGYwdGpQRVAzNkRaREp2NFhtMmxqem5TaW01MUJMeUlyUURlRGVVbXp2aExiOFc3VXVRRWZXWjJmS2lOZm41RFBWd3I4emROODFVOGJJXzBB?oc=5",
-                    "publishedAt": "2026-12-25T02:00:00.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nQuinten, a 30-year-old chef at Amsterdam's eetcafé Schotsheuvel, is making waves with his culinary vision and plans to open his own restaurant by 2027. Visitors to Amsterdam should care about Schotsheuvel because it's currently helmed by an ambitious young chef focused on quality food, making it worth checking out before Quinten potentially moves on to his own venture. This highlights the dynamic food scene in Amsterdam where talented chefs are actively shaping the city's restaurant landscape."
-                },
-                {
-                    "title": "Poolbar de Gracht in Amsterdam combineert spel, horeca én technologie - Misset Horeca",
-                    "source": "Misset Horeca",
-                    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDJGRF9WOFlPcjR2dHVBaXlzWmRBeUt2TC1QYVhkZlF6ZkthclRjU3o3OFBlNVRLZnlnWTVGay0zUGY5NUZheTJlcUlteGNXWDB6Z1duSGNmd3J5b0hEWXB1ZFI2OGFoR0ZudjB0bi1qM2lFOW5heVZCc1JDdkxacEJWRk5WZEdsY2cwelhhYU9lMVNwWk4tTllyWGlBZzA3SXlieHFR?oc=5",
-                    "publishedAt": "2026-12-24T14:40:45.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nPoolbar de Gracht in Amsterdam is a unique venue that combines gaming, food and beverage service, and technology into one experience. Visitors to Amsterdam would appreciate this spot as it offers an innovative alternative to traditional bars and restaurants, blending entertainment with dining in a tech-forward setting."
+                    "summary": "# Summary\n\nI appreciate you sharing this article, but I'm unable to provide a complete summary because only the title and snippet were provided in Dutch, without the full article text. \n\nFrom what I can see, the headline indicates that **rat infestations in Amsterdam have tripled the number of emergency restaurant closures** (\"ratten rukken op\" = rats advancing; \"spoedsluitingen verdrievoudigd\" = emergency closures tripled).\n\nFor visitors to Amsterdam, this would be relevant as it highlights a potential food safety concern when dining out, suggesting they should be cautious about restaurant conditions or check recent inspection/closure records before choosing where to eat.\n\nIf you can share the full article text, I'd be happy to provide a more detailed and accurate summary."
                 }
             ]
         },
@@ -60,15 +69,7 @@
                     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU2N5TjYxSnZnUEZJRjZWanpHSGItVzdzNFp1S3JLWWtEN1RkZ1NkQURjSDNBa2o1OHBrWkJPbkZhQlVBVW1lNFRFenZtdl9HZ05raEFlZkZfb2tMV2lhODZfbE53SXk2ZzczT1E1eUVmNXNPU2tYUFVsVjN2ZHc0TWVlVnVFSnFGenNCd21rZjAzMkFFZ0lZME9MUnFXQVNldjJHdnlkMXktd2tXMDdRU19rbjZaaTRDNERsbjk5Tk1IcmE0eXhTRjRQZmhTRVA1U01qOW9Cc0wyQkk?oc=5",
                     "publishedAt": "2026-12-24T14:21:14.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nHawa, an Afghan refugee, has opened a restaurant in Antwerp after fleeing her home country with her family and starting over from scratch. The article highlights her inspiring journey of rebuilding her life through entrepreneurship in the food industry. Visitors to Antwerp would be interested in supporting this new establishment and experiencing authentic Afghan cuisine prepared by someone with a compelling personal story."
-                },
-                {
-                    "title": "Na Boker Tov komt Es Balagan: een nieuw culinair hoofdstuk in Antwerpen - Culinaire Ambiance",
-                    "source": "Culinaire Ambiance",
-                    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaFNyWE1PWUZGbl9YMFhIZ3NyWmtYak5xWEZlQi1rX3N5MHlFaXBraDMxVHhCNGdUZWxwWGo3azV4aTd3SG5WcVZ4Y1dTRG1vc3V2SjVpYVVxNkFwV0dTd1FGWjJGVDlpRVRhQlhoRGNtUFUyRGlNeXk3UW9UOE1WU1ZBLXNMcm5NY3pSS2x0alpvVWlvblNqRGRidVlxTVBTenBHc1ZJejBSdUloOWhXUW13?oc=5",
-                    "publishedAt": "2026-12-27T06:00:00.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nEs Balagan, a new restaurant, is opening in Antwerp following the success of Boker Tov, marking an exciting new chapter for the city's food scene. The restaurant appears to be from the same team behind the popular Boker Tov establishment. Visitors to Antwerp should care because this represents a new dining destination from an established culinary group known for quality food."
+                    "summary": "# Summary\n\nHawa, an Afghan refugee, has opened a restaurant in Antwerp after fleeing Afghanistan with her family and rebuilding her life from scratch. The restaurant represents her entrepreneurial journey and cultural contribution to the city. Visitors to Antwerp would want to know about this spot to experience authentic Afghan cuisine while supporting a compelling local success story."
                 },
                 {
                     "title": "Hawa vluchtte met haar gezin uit Afghanistan en startte restaurant in Antwerpen: “Ik moest van nul beginnen” - pzc.nl",
@@ -76,112 +77,45 @@
                     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYXA1RDlDWlRWa2JTYnJBbi1oYzJtSFdVOWx0ZTZvNkx1dC16ZFhqaVVsbDJMTlJ5em1xNDExOUtFRmYwQzRRZXBnZ0VjbkdBNmhzWllMWHRwSjV0X3EwOERndUo4TzlnZUIxQkRYa1VGYzR5Y2d1LXRXODdfYjlJaHJlYmxKanR5cDNtN1JxNmxLYW5kQVlQTGlWeDhsYWwyU3pKTHZKeTJvZ3ZjY0ktc3Jiak1fbjBpc3IzWjBtakhYdllDcS0ySzl2YjFMbGt0WklmeG42b1kxOThZ?oc=5",
                     "publishedAt": "2026-12-24T14:21:14.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nHawa, an Afghan refugee, fled her country with her family and opened a restaurant in Antwerp, Belgium, starting her life completely from scratch. The article tells her inspiring story of building a new life through her food business in her adopted city. Visitors to Antwerp interested in authentic Afghan cuisine and supporting immigrant-owned businesses would find her restaurant a meaningful dining destination."
+                    "summary": "# Summary\n\nHawa, an Afghan refugee, fled her country with her family and opened a restaurant in Antwerp, Belgium, starting her life completely from scratch. The article tells her inspiring story of rebuilding her life through her restaurant venture. Visitors to Antwerp would be interested in supporting this restaurant as a unique dining experience that combines authentic Afghan cuisine with an inspiring personal narrative of resilience and entrepreneurship."
                 },
                 {
-                    "title": "Stormloop op Zandhovens vleesrestaurant na video van Freddy Eats World: “Ze komen zelfs uit Amsterdam” - GVA",
-                    "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUnFIb0NWekZwbjE3OEtQejlfdC1TcXh5eGpRM3FzYlpjLXI1eFdnOTA3QUpxZGhrV1dFeHNzRllodjZzWkNXSUh3YTVOdVlTemg3bUlIMWpSN1RFbGx0VzU0bjFCWVljNzktUjFYSldBX0lya3RYU3lBMlpKTHBrTUhyZ0tral9ZM2ZzVHFnWFpyZVhoZU9pMDQ4cUhfT2RObGh4MFBYZVdNSUFXS3JWdEVadkx3Yl9LbThWbDFJVHlGNFU1M05SdDRYYjI3bER0ZTFzZ0FKNExvWkZLY0pVaWRZX0ZRTXI3aFlaVFh1dmptNjk3akFUZEN3R2RHSUxGSk5QU2d3?oc=5",
-                    "publishedAt": "2026-12-23T14:15:00.000Z",
+                    "title": "Na Boker Tov komt Es Balagan: een nieuw culinair hoofdstuk in Antwerpen - Culinaire Ambiance",
+                    "source": "Culinaire Ambiance",
+                    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaFNyWE1PWUZGbl9YMFhIZ3NyWmtYak5xWEZlQi1rX3N5MHlFaXBraDMxVHhCNGdUZWxwWGo3azV4aTd3SG5WcVZ4Y1dTRG1vc3V2SjVpYVVxNkFwV0dTd1FGWjJGVDlpRVRhQlhoRGNtUFUyRGlNeXk3UW9UOE1WU1ZBLXNMcm5NY3pSS2x0alpvVWlvblNqRGRidVlxTVBTenBHc1ZJejBSdUloOWhXUW13?oc=5",
+                    "publishedAt": "2026-12-27T06:00:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nA meat restaurant in Zandhoven has experienced a surge in visitors after being featured in a video by popular food content creator Freddy Eats World, with customers traveling from as far as Amsterdam to visit. The restaurant has become a must-visit destination for food enthusiasts in the region following the viral exposure. If you're visiting the area and enjoy quality meat dishes, this spot is now a highly sought-after dining experience worth considering."
+                    "summary": "# Summary\n\nEs Balagan, a new restaurant, is opening in Antwerp following the success of Boker Tov, marking an exciting new chapter in the city's food scene. The restaurant appears to be from the same team or ownership behind the popular Boker Tov establishment. Visitors to Antwerp should care because this represents a new dining option from a proven culinary concept, likely offering quality food and dining experience in the city."
                 },
                 {
-                    "title": "Voor elke maand een tip: dit zijn de restaurants waar onze recensenten opnieuw willen tafelen in 2027 - GVA",
-                    "source": "GVA",
-                    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZmNUTU9PazVjdHNkOEdHekw4UXNZUGZxLTZjRHBQX2ExVno1TUJoSXZ4UjVRVUxncTNOZmJETng4TWpWQ1FQMk5QTFdTQWRqdFZSRGZ4SUF0STZjaXdmM1hSM2JxSllnWEh1aHByd09CQk8yR3ZNWTZ6Ujd5ZkRCZGxnZmpPdV9lbkpHOGxCWWlhY05RWDBmWHRiRVhrcjYxeTAzbU1qMzBVVmZSV0QwUnFOYXJuNjV0TFNHTmc3QmRoQ1V3dnZROW0wOGVQamJmb2FtZ3N5WldfRy04aWVrNVNKcERCY3BqNUVQdi1LZE1zTlVfWU5yQ0g4ZUZEWnJyeE12TWF6cw?oc=5",
+                    "title": "Voor elke maand een tip: dit zijn de restaurants waar onze recensenten opnieuw willen tafelen in 2027 - Nieuwsblad",
+                    "source": "Nieuwsblad",
+                    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQU2N4cW5wanI5Sk5Ec3psSjIwcDZQV0ZhbEJJVk5tT1RIUjljSUk0NDQ0NFpIN3BMMTBRN3N5MGpRckJubFhBbGdvWnh2WFJVTTZWOFU0VXhTeFJKQ1AycWVFWGhERmpPYXlXemk2R0hEVGxOZ3JpQkczMGZRNmp6YV83YkFhRTd3TjB6dWVkajNuaVllMU16T0p2bDQ0cVBfNEdDZnZZMDJmc0hFYTNXT2JOUHZpS2JYNnlkRVRUeWd3MFlRQkdhMWl0cUpJMWYzckp1Zy1pSHRINkpGUTBiQ296Z0FvU2loWUI3QXdtUUR4eWNoNVBQbmVoYUFvVnM1b3ZhWHdmQjZwSUUyMkFwYQ?oc=5",
                     "publishedAt": "2026-12-24T05:00:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nGVA's food critics have selected their favorite restaurants to revisit in 2027, offering one recommendation for each month of the year. The article provides a curated guide of dining destinations that critics particularly enjoyed and want to return to. Visitors to the city will find this useful as a practical monthly dining guide highlighting the best restaurants worth booking reservations at throughout the year."
+                    "summary": "# Summary\n\nI'd be happy to summarize this article, but the snippet provided doesn't contain the actual content—only the headline and publication info. The headline indicates it's about **restaurant recommendations for 2027** where critics want to dine again, with one tip per month, but I can't identify specific restaurants or give you practical details without the full article text.\n\nCould you provide the article content so I can give you a proper 2-3 sentence summary with specific restaurant names and visitor-relevant information?"
+                },
+                {
+                    "title": "De 7 restaurants die onze culinair recensent in 2026 het meest konden bekoren - De Tijd",
+                    "source": "De Tijd",
+                    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWNQeDk5ZHpBUVU2LVhkOVhFemxSR2huQU1VbjczVEg1Z21ORnRETkNOLWFscTlXYTdadkppeUJ5TnZ0bTNodTBfNDEzdFNNQU92MTQ3dnc4YkN3VTFfNk1tSWdERHBXRWxNMzJKd3JqSkdTZXBIU2tXVlRWTFROU1NqS3hpLTNHbGxKWFk5aUVIUXVSQ3pfTmRudUM4eENkQnBIWmZSc2p0M1NINUFvTWd2dG1LeHYwVkRnemFCT29YcTB1UXhNb3ZB?oc=5",
+                    "publishedAt": "2026-12-26T05:00:00.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nA Belgian newspaper's food critic has identified the 7 most impressive restaurants they discovered in 2026. While the specific restaurant names aren't provided in the snippet, this roundup would be valuable for visitors looking to find the city's best new or standout dining experiences based on professional recommendations. The article serves as a curated guide to help travelers prioritize which restaurants to visit during their stay."
                 }
             ]
         },
         "lisbon": {
             "places": [],
-            "news": [
-                {
-                    "title": "O jornal do Brasil em Portugal - DN Brasil",
-                    "source": "DN Brasil",
-                    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdlZPajg3QlJFdGwzZ1VzNS00MWxQX29ENHV3cWh3LU5relVBVWNnemsySW4zZkpZN2dmSUt1Rm1LQW5ZbVF2OTkzSnlSTVBhNXVtd2RkVUM1SHpJVnFKM1M4RFpoMGQ2LXhLaGlxRVlGeGtHVjNGMVdVZXdpMXptN1NnR241MUVXMjR1NTZtN0t4ZnNjQXF4QVVLaUpxTDNZdVFKWUwwLUc2aUpleVY3Wm9ZYUxRMWNEMk9hbjBHaVNrTEFKWjVIUmtkRGUtbTNCaVRJVw?oc=5",
-                    "publishedAt": "2026-12-26T08:58:00.000Z",
-                    "language": "pt",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a helpful summary because the article content itself wasn't included—only the title and source information were provided. \n\nTo give you a useful 2-3 sentence summary focusing on the restaurant/food spot, what's happening, and why visitors should care, I would need the actual article text or more details about its content.\n\nCould you share the full article or additional details about what it covers?"
-                },
-                {
-                    "title": "Luísa Schmidt: “Portugal não pode ser o país do bar aberto” - Público",
-                    "source": "Público",
-                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHl6NUFYdVpEZ2t1NWg1N1ZmNUIxZXJibGNVWVlDdDRBT1dDUl92eGdoRFUwa1B1Q3VfbUllSkcxOWlkSVpXS2JCQUNmQ0Z0QzdPVFpmQTg0RjgyNWxid09weDlBelpxNW1SdnhpZEFLYkY0T1dCQVlXUVVRVGprZ2gtMHprVGZoVHdSQlZBNUxfQXhoUmRGZWtFWGdCZVk1QlE?oc=5",
-                    "publishedAt": "2026-12-24T09:10:00.000Z",
-                    "language": "pt",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary based on the information provided. The title and snippet appear to be a Portuguese opinion piece by Luísa Schmidt about Portugal's bar culture (\"Portugal cannot be the country of the open bar\"), but no actual article content is included—only the headline and source information.\n\nTo give you the practical summary you're looking for (what, which restaurant, why visitors should care), I would need the full article text. Could you share the complete article content or provide a link?"
-                },
-                {
-                    "title": "As avós estão no menu: conheça o restaurante de Lisboa que transforma memórias em pratos - SAPO Lifestyle",
-                    "source": "SAPO Lifestyle",
-                    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQmVOVzZxb0RFQ1NWM2pjV3hnNDRncFVuVDR4ZzBBNUNzakVzNGxaQ0N5R2JXODh4VzMzdU44Q21oWldjVnowNUV5ZFBEV1BWRDhWdXZIV1BrVklDcFQwLU5WUXo2V3hlQmE1TldrZEJaQ1FjWUFnZHRIX2x3MVlrcXBBNlpoRlAzd3RBSmR4MFlUeC1NRktnOTk3NGFlZGNFV3ZVSTdxS0x2WWxXTE9rcF9wNElTVEswMW9wN2NNeEJleTdzU2xPOXc1eHBFTjdR?oc=5",
-                    "publishedAt": "2026-12-20T14:31:00.000Z",
-                    "language": "pt",
-                    "summary": "# Summary\n\nA new Lisbon restaurant is transforming family memories into dishes by featuring recipes from customers' grandmothers on its menu. The concept celebrates traditional Portuguese home cooking by turning nostalgic family recipes into restaurant offerings. Visitors to Lisbon would find this restaurant appealing for experiencing authentic, emotionally-connected Portuguese cuisine with personal stories behind each dish."
-                }
-            ]
+            "news": []
         },
         "newcastle": {
             "places": [],
-            "news": [
-                {
-                    "title": "New Sambuca restaurant confirmed for Newcastle as 'coming soon' notice appears on Christmas Day - Chronicle Live",
-                    "source": "Chronicle Live",
-                    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamhZb2o0RHNGajlxb21uQU53a3VxQ1NzSm5SWmZqcC0yRjB6eVlSUGR4cnp0SjU1SXN0c18wYTMxWV9KUjVhMFJ1SkZqay1EYlUtdmJTSmxXQXFtVENNbkp5X1dWLU5NM21qa0RRRUd3dDNNMUM1ckl0V0Zkb0tUUGhFSW9qMkFwbkZjYTVyNUxHZnp2aGtLT3F1YlhkSmhOSGRmdFcwYlVKSlBX0gGyAUFVX3lxTE1mMXdJR1Q0Vi1hUkJ4UGJXbXdZb28yTzl2OWlhcTNDOTE3N2I4Nk1JbmxWV25iampJUms5NElINlpKUE5LaUwzZXFvOU9JdFVnVzREMHBnRWljOWlFX0c3NVRCUnhWUFctR3NacnpvQjFJclNaVjdnVGl2YU9BQ3k2QzRDWWZ1azZqcGZrbXJvWVl4dm9mMWVZcFp1Y2FPV20wbzRQYkdsMm80U0tnSUFlUXc?oc=5",
-                    "publishedAt": "2026-12-26T11:11:44.000Z",
-                    "language": "en",
-                    "summary": "# Summary\n\nSambuca, a popular restaurant group, is opening a new location in Newcastle with a \"coming soon\" notice appearing on Christmas Day. The article confirms this expansion into the city, though specific opening details aren't provided in the snippet. Visitors to Newcastle should care because Sambuca likely offers dining options that appeal to the local food scene, expanding restaurant choices in the area."
-                },
-                {
-                    "title": "North Shields community charity receives vital funding to keep affordable food services running - Newcastle Magazine",
-                    "source": "Newcastle Magazine",
-                    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXhZTjZnTnVtSzJJODZRTmRQNmtROFFaUTE5Q01RNnIzczR1WXNhMkxNd1dzaWVHZUZFZFVLN3d3cVpobDVDZkJXNng5Z1F3R2ZtNTdyQm5qSTQzU0hyVHZGTTBteVdyS2NBNURjbnZCdG1UcWRXd0FrOHY2TFFETGV4WnVtT3hnaG02SGFfWkxzcEw0UkdXeVdGaXNuMFZfeGxJSkJtN2RtMHppcDlNNExYanJoZmJzZDFCVWJqZlV5STQ?oc=5",
-                    "publishedAt": "2026-12-27T07:28:50.000Z",
-                    "language": "en",
-                    "summary": "# Summary\n\nA North Shields community charity has secured crucial funding to maintain its affordable food services. While the specific charity name isn't detailed in the snippet provided, this news highlights an important local resource for residents seeking budget-friendly meal options. Visitors to the Newcastle area should know about this service if they're looking for affordable dining alternatives or interested in supporting community-focused food initiatives."
-                },
-                {
-                    "title": "Horror Newcastle bar attack leaves Gateshead man needing metal plate fitted in his face - Chronicle Live",
-                    "source": "Chronicle Live",
-                    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmI5V0k5UXV2SUZ1X3M2X3JudkVrS0VWSHR1QWJKNGt3dGt4S01BekVQMmpUZjBHZlByVk1WUUg3MEhaVi1TanVfRFZ3eERCdEZJeEMxRTB5MktXNzRmNXhndm9iQ2dIUjI4SGM4RnYycDdHUlFNWFpWcUVVV0ZpMnhwLUxJYmVZekZhRkVkUjJOZzdJRnY2UVFiSzE?oc=5",
-                    "publishedAt": "2026-12-26T00:01:59.000Z",
-                    "language": "en",
-                    "summary": "I appreciate you sharing this, but I should clarify that this article is about a violent crime incident rather than restaurant/food news. It describes an assault at a Newcastle bar that resulted in serious injuries to a victim, not a food or dining establishment review or announcement. \n\nIf you're looking for actual restaurant or food news to summarize, I'd be happy to help with a different article!"
-                },
-                {
-                    "title": "Action for Children brings Christmas joy to Newcastle families - Newcastle Magazine",
-                    "source": "Newcastle Magazine",
-                    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOemhvalpFbVItSDZxYnllY0pVTGZtUWZ3ekFLRWVmeXRKMHJJajctVVRybWVVekwzQXd1eWFRZk14UWQ2UHdVaHhBRDh1R3hUNUphWlNDZjlLVGE5UklRTWtnand3SnVUS21PMEppLVVnTnJQZHJBN1ZmVHNwV0o5blJHX3hwdk4yai1WczlLY1RmT1U4Vkhn?oc=5",
-                    "publishedAt": "2026-12-24T14:26:50.000Z",
-                    "language": "en",
-                    "summary": "I don't see the full article content in your message—only the title and snippet provided. The title mentions \"Action for Children brings Christmas joy to Newcastle families\" from Newcastle Magazine, but this appears to be about a charity initiative rather than a specific restaurant or food establishment.\n\nTo provide an accurate 2-3 sentence summary focusing on a specific restaurant/food spot, I would need:\n- The complete article text\n- Details about which restaurant or food business is featured\n\nCould you please share the full article content so I can give you the summary you're looking for?"
-                },
-                {
-                    "title": "North East Wetherspoons pubs to slash prices for huge two week January sale including 99p pints - Chronicle Live",
-                    "source": "Chronicle Live",
-                    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdE1ua0VRODBaU0VXYi1IWGhlZ3E0RUt3ZjZuMkhTYzhNSDVYazFaSHBSRW9DWGNnUlF3OExPMVd0RHNrMENGM0tmOXk1a1hRM2V1R1Rra2pocnVIbUVvd1ZzMVVQZmxPQmpJUUFKcnV5T0RCMGJMSG5HcEJ4WEk1ZXJNUUcwOU9SU2ZCZkpZNW96d0Y4bjE5VXk4SkFHV1JP0gGmAUFVX3lxTE9aT2g4ajk1bUI4dzByVDN4bnI2M0VnYzNWd2hsYlRGQjJ3ZVltM211TDRFekFKei0zMVJwNzctSHdTT09YY1B0YWVpQm9ueENWeXVPS0NpVVVLb1duUEQzVEV4eS14SUtuMExCT3VaaXh3Sk5yYWhmQTJyWlhUQmZpUkJiX2VnU1ZXZG45OTM4MGptR0hLeGNoS1VBeWxESTRoUDJpLXc?oc=5",
-                    "publishedAt": "2026-12-26T16:33:00.000Z",
-                    "language": "en",
-                    "summary": "# Summary\n\nWetherspoon pubs across the North East are running a two-week January sale with dramatically reduced prices, including 99p pints. Visitors to the region looking for budget-friendly drinks and food deals should take advantage of this limited-time promotion at participating Wetherspoon locations during January."
-                }
-            ]
+            "news": []
         },
         "tallinn": {
             "places": [],
-            "news": [
-                {
-                    "title": "Tallinn Christmas Market 2026: Last Year in Its Current Form, 15-Metre Tree, Dates and Hours to January 6 - stupidDOPE",
-                    "source": "stupidDOPE",
-                    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2dlTDZMMjBUUXdlUVhhLWxqM3BpaUhTZFQ4SnhKcDVURlFRcHl6VVVTcWpGelVMV2ItM21lUXYwVGR5TXMyWHRVQjFrUzdJQTlOelNYQzZicl8wcVRINUJIYzFYRXdkOWJFeHprR0E5RHJHdm1yd0pDVTVNd3l3c3hrcWpfWjQ?oc=5",
-                    "publishedAt": "2026-12-23T12:02:20.000Z",
-                    "language": "en",
-                    "summary": "# Summary\n\nTallinn's Christmas Market in 2026 will be its last year operating in its current format, featuring a 15-meter Christmas tree and running through January 6. Visitors planning a holiday trip to Tallinn should mark their calendars, as this may be the final opportunity to experience the market in its traditional setup before potential changes are made. The market offers festive shopping, food, and holiday atmosphere in Estonia's capital during the winter season."
-                }
-            ]
+            "news": []
         }
     }
 }
