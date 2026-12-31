@@ -1,25 +1,17 @@
 {
-    "lastUpdated": "2026-12-30T13:19:45.560Z",
+    "lastUpdated": "2026-12-31T13:37:40.534Z",
     "source": "github-actions",
     "cities": {
         "cologne": {
             "places": [],
             "news": [
                 {
-                    "title": "„Entscheidung nicht leichtgefallen“: Kölner Brauerei-Kneipe kündigt Wechsel an - Express",
-                    "source": "Express",
-                    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1JkLXo2bExrd1g1MnVYeVU0VmlKRDBFellOTjl2RlNwZDdfWUZPZDAteTFyOWl1UjFmaDl5TDE1bHY3NDhSR2g1cnVmcmd5al9OSVpYcFJMMTJRYzVkc0lUUXd1N01pcmFMcnhrWEU5S2p3ZTZzQ09BeVJENnFCeEt3UXRkVDJoNE1OUlFVNV9sSkt5RUhDQTc0a0hWRGs?oc=5",
-                    "publishedAt": "2026-12-30T13:15:32.000Z",
-                    "language": "de",
-                    "summary": "# Summary\n\nA Cologne brewery pub has announced it's making a significant change, though the decision was difficult. The article doesn't provide specific details in the snippet, but it appears to involve a shift in operations or management at this traditional establishment. For visitors to Cologne, this news matters because brewery pubs are central to the city's food and drink culture, so changes at these iconic spots affect where locals and tourists experience authentic Kölsch beer and traditional cuisine."
-                },
-                {
                     "title": "11 Neuentdeckungen, die wir im Dezember 2026 gemacht haben - Mit Vergnügen Köln",
                     "source": "Mit Vergnügen Köln",
                     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pdTVtS1NteUw0a1dPcFJKQ1VKWXhtYy1pX0U1dENac2kxVFhBWTBrSzNRRVd4LVRwckxEWVVWN0FoTjg1dENTVGNOWVFER3JYUzlxMUxtU1FpQ0JtckliMTZLNF80ZU5Da0Y3Q1pNaXRoOEdN?oc=5",
                     "publishedAt": "2026-12-26T22:48:55.000Z",
                     "language": "de",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a summary because the article content itself wasn't included—only the title and source information were provided. The title indicates it's about 11 new restaurant/food discoveries in Cologne from December 2026, but without the actual article text, I can't tell you which specific restaurants are featured or why visitors should care about them. If you can share the full article content, I'd be happy to summarize it for you."
+                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary because the snippet provided is just the title and header information without the actual article content. The title indicates it's about 11 new restaurant/food discoveries in Cologne from December 2026, but the snippet doesn't include details about which specific restaurants are featured or why visitors should care about them. To give you the concise, practical summary you're looking for, I'd need access to the full article text."
                 }
             ]
         },
@@ -27,44 +19,44 @@
             "places": [],
             "news": [
                 {
-                    "title": "Nieuwe restaurants Amsterdam: deze 52 zaken open(d)en - Misset Horeca",
-                    "source": "Misset Horeca",
-                    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xRjhXTFhWR1Juak5seTY0MkpKM0w1ZkR4c3UtRGIwcGhvOVhQVG55VHBxWkg3dHMxbzczZ2N0NDNaenZDZE10QXVyMU1MTkpfQUlpMUFhT09qaFhHMGJieXQ1WGQ4ZkxXYUlSYTB0UjA?oc=5",
-                    "publishedAt": "2026-12-24T13:46:41.000Z",
+                    "title": "Slapen hoeft niet: 7 x de mooiste hotelbars van Amsterdam - AD.nl",
+                    "source": "AD.nl",
+                    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSkFmamZ0QUU1Rnp1Y2hlZXpyNUNDRTk4c2lNd2VjQUZFQ3VMbHI4S2JSU3YzbENiOXhMdG05TlNrOWxidEtmajRxUTVmVDNMaWdKZ1JtZFRyWVlobUFIQUZlSWtQSm1TYUdLVVl0WmpuUDg4TWthNG50LXNYWTROMmQxZnFseDg5MXo3TjdRWUwtVlZCZVA4Ympn?oc=5",
+                    "publishedAt": "2026-12-31T10:12:06.000Z",
                     "language": "nl",
-                    "summary": "I appreciate you wanting me to summarize this article, but I'm unable to provide a full summary because only the title and source information were provided—the actual article content/snippet wasn't included. \n\nBased on what's available, I can tell you this is a **Dutch article about 52 new restaurants opening in Amsterdam**, published by Misset Horeca (a hospitality industry publication). To give you a proper 2-3 sentence summary with specific restaurant names and details relevant to visitors, I'd need access to the full article text.\n\nWould you be able to share the complete article content?"
+                    "summary": "# Summary\n\nThis article highlights seven of Amsterdam's most beautiful hotel bars that are worth visiting even if you're not staying at the hotel. Visitors to Amsterdam would care because these venues offer stylish atmospheres and quality drinks in upscale settings, making them ideal spots for evening outings, special occasions, or experiencing the city's hospitality scene without needing a hotel room reservation."
                 },
                 {
-                    "title": "Betaalbaar uit eten in Amsterdam? 6x aanschuiven bij restaurants gerund door studenten - Het Parool",
-                    "source": "Het Parool",
-                    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTjZIa1NzRDM5WWxnclo0RkNKNkpDUXRqSE5lZzZkWE1RME55dmlaQjlhZkR1TnExQ1dhYWUyN1BkRUZnT2tZeUF6X0tLM2JUVFZlVzVoUjlOd0xuTEpwM0NvRHpJd0FsakJlTW56YnpoRmlWOWo4M1NUQ1hoQ2J5Tm9NTTFSdG1QNGsxblhiNjYxSmFWdEE4NU9SbEhTRklpbnBjSHlzb1c1NVBaWGlrLTczOHVuVXFRZ1Y1NEtFbWZWZFZYU0ozUGZJSVBoaHc?oc=5",
-                    "publishedAt": "2026-12-30T02:00:00.000Z",
+                    "title": "Deze horecazaken openden in december 2026 - Misset Horeca",
+                    "source": "Misset Horeca",
+                    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeFRSOFRpOVRMU1BhRnc5UU9lNkhnR3I4WFpRcFhLRXNtUUNWUFJEV1k5RVJXUGFyUmxNbFd0bDZLT0lJQTR2NGlhTG50MktMOHVNcnNuNHdXbHQxb1BzWnhzbTk2bUd6b3FxZmhRUmM5NVlmRllnVVBBa2VpWGF4T0Jn?oc=5",
+                    "publishedAt": "2026-12-31T07:01:07.000Z",
                     "language": "nl",
-                    "summary": "I don't have access to the full article content, only the title and snippet provided. However, based on the title, here's what I can tell you:\n\n**Summary:** The article highlights six student-run restaurants in Amsterdam offering affordable dining options. Visitors to Amsterdam would care because these establishments provide budget-friendly meal alternatives in a city known for high restaurant prices, making them ideal for cost-conscious travelers or locals looking to eat well without breaking the bank.\n\nTo provide a more detailed and accurate summary with specific restaurant names and details, I would need access to the full article text."
+                    "summary": "I appreciate you sharing this, but I'm unable to provide a summary because the article content itself wasn't included—only the title and source information. The title suggests it's about restaurants/hospitality venues that opened in December 2026, but without the actual article text, I can't tell you which specific restaurants are mentioned or why visitors should care.\n\nIf you could paste the full article text, I'd be happy to summarize it in 2-3 sentences focusing on the specific venues and their relevance to city visitors."
                 },
                 {
                     "title": "Ratten en muizen in Amsterdamse horeca: steeds meer spoedsluitingen - Hart van Nederland",
                     "source": "Hart van Nederland",
                     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0dHN0xWaFlMdnItWVBWcnRaeV9RZ1lhVElyVmdFV1p3aThXdHBQbmVlaDFpTDlJckhNVGhKX3NfVzE0cThUOXNiMkZBY0VEWHBxU0dfOVJwUkNONmFIZXRsRDhSLXE4Z3RFY0Z1QTJHUTMxejdqa0pEV0FLNVh5VF9NWGIyZkM2a2RvN2EtNEp3cGQ0WUlweWhXbEVjeG1DbC1mMjFyN3gtUWZBNmFKb3QtMmNraGhOQ0llRWF3?oc=5",
-                    "publishedAt": "2026-12-27T11:18:19.000Z",
+                    "publishedAt": "2026-12-27T11:16:27.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nAmsterdam is experiencing an increasing problem with rats and mice in its restaurants and food establishments, leading to more emergency closures by health authorities. This is a significant concern for visitors to the city, as it highlights potential hygiene issues at dining venues and suggests they should be cautious when choosing where to eat or verify that establishments maintain proper sanitation standards."
+                    "summary": "# Summary\n\nAmsterdam's hospitality sector is facing an increasing problem with rat and mouse infestations, leading to more emergency closures of restaurants and food establishments. Health authorities are shutting down food venues at a faster rate due to pest contamination issues. Visitors to Amsterdam should be aware that some restaurants may unexpectedly close due to these hygiene violations, so it's worth checking current reviews and status before dining out."
+                },
+                {
+                    "title": "Bar Brandstof sluit na 15 jaar: ‘We werden geleefd door de zaak, maar het was ook onze huiskamer’ - Het Parool",
+                    "source": "Het Parool",
+                    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQlFSYy1yUFFHd0VGQ1pScENaT0NhcFFMbWRJZUVLN3ZILUVoQW93Z2JwUnJ4UEt2bVVrREF3dm5NcHlxTkZvakNVcmp6YTh6Yk9GVjZQWllOYXRmUUNmVFhsTmZuYV91Y0pOSmFJSzNtMEprSDVCR1BORlNTSERBTzR1bEtVQUk3c25Ha2hkN1dhdkNfY0FEOWx6VmVZV1N1WjM1X0liQjhnTDEtN0VFMm9Ed0k4ZnhzMUc4dzMxblVGeXZXcGlrNjR4Q2FpUFc0VEswMzl3RENudw?oc=5",
+                    "publishedAt": "2026-12-28T12:38:00.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nBar Brandstof, a beloved Amsterdam bar that operated for 15 years, is closing its doors. The owners describe the establishment as both their livelihood and their home, reflecting on the deep personal connection they built with the space and its community over a decade and a half. For visitors to Amsterdam, this closure means losing access to a long-standing local favorite that had become a neighborhood gathering spot."
                 },
                 {
                     "title": "Ratten in Amsterdamse horeca volgens deze rattenjager onvermijdelijk: \"Geen keuken zonder\" - NH Nieuws",
                     "source": "NH Nieuws",
                     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWU9zTzIwX2lxWHNxTkgyaGs0ZFhRTzU1c1hwUURDU0liREVSLUs4TEd5VWFCQ2E2RDN1YlFvV2Zuc3NyU3VrdG5hWW1pMWlnbVV2akVQeEs1YWRSZnZZVkRQX3N0cUVYYlV3Z3NnLTZGZUtxS2NOUGptclN1VE1fUzFiMFBIRXhGOFdyTHl0c1NiSlltZXpiZ3FrUQ?oc=5",
-                    "publishedAt": "2026-12-27T05:01:00.000Z",
+                    "publishedAt": "2026-12-27T14:01:00.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nAmsterdam's restaurants and kitchens face an inevitable rat problem, according to a local pest control expert who claims \"no kitchen is without them.\" This report highlights the widespread nature of rodent infestations in Amsterdam's food service industry, which is relevant for visitors concerned about food safety and hygiene standards at dining establishments in the city."
-                },
-                {
-                    "title": "Ratten in de keuken: steeds meer spoedsluitingen Amsterdamse horeca - AT5",
-                    "source": "AT5",
-                    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVJRR0VqNlg2MGNBMWg2dk53S0RrMlVvcjE5LWlrZEpjWEFvdW9uOHV6UVAxcFAwNEViSTJSaFRmbkZWWXNUUlNsUXF3UnV6UDRfWU1ZbG5DSDFvbVRyRU1sVDhrVVVVTU9ZVmNMMUhXaTg2VWhDczE2VEVReWNEc3lfWVBjZDJkU2RJVmZtR1ZPWF9kanBSVExVa016al9OVEh0WQ?oc=5",
-                    "publishedAt": "2026-12-27T03:26:00.000Z",
-                    "language": "nl",
-                    "summary": "I don't have access to the full article content, only the title and snippet provided. However, based on the title, here's what I can tell you:\n\n**Summary:** Amsterdam's hospitality sector is experiencing increasing emergency closures due to rat infestations in restaurant kitchens. While the title doesn't mention a specific restaurant, this is significant for visitors because it highlights growing hygiene and pest control issues affecting Amsterdam's dining scene, suggesting diners should research establishments' cleanliness records before choosing where to eat.\n\nTo provide a more detailed and accurate summary with specific restaurant names and additional context, I would need access to the full article text."
+                    "summary": "# Summary\n\nThis article discusses a rat problem in Amsterdam's restaurant and hospitality sector, with a pest control expert claiming that rodents are virtually unavoidable in commercial kitchens. The piece highlights concerns about food safety and hygiene standards across Amsterdam's dining establishments. Visitors to Amsterdam should be aware of this common issue in the local food industry, though it doesn't necessarily reflect individual restaurant standards."
                 }
             ]
         },
@@ -77,7 +69,7 @@
                     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1k1d3VCQnQ5c3VsVjc2V1ZhRGdjdWRXTmVURWxvVlVzZEo4dTJxNVVGZFFNZUdsN2NBVXJpM1k3RjFzQVZRaWg1QUZJanRpWFlpVWlNWWNPdUVCUVl1N1h6eWxQSmR3MGRDNEJYZXFvN281b3BsZENkRkowMkJiZl9BRnZlZzFNZEpaZHhESDRzNkRXNGFSUzVkQ1hPelNQUGQ3YzlJUVlDeVpS?oc=5",
                     "publishedAt": "2026-12-29T08:57:18.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nCella Antwerpen is a contemporary restaurant in Antwerp that's being highlighted as an ideal dining destination for celebrating New Year's Eve. Visitors to Antwerp would want to know about this spot because it offers a modern take on classic cuisine, making it a stylish choice for special occasions and festive celebrations in the city."
+                    "summary": "# Summary\n\nRestaurant Cella Antwerpen is highlighted as a contemporary classic destination in Antwerp for celebrating New Year's Eve with style. Visitors to Antwerp should care because it offers a vibrant, modern dining experience perfect for ringing in the new year with a sophisticated atmosphere."
                 },
                 {
                     "title": "Oplichters viseren restaurantreservaties voor oudjaar: \"300 euro betalen om uw boeking te bevestigen\" - VRT",
@@ -85,7 +77,15 @@
                     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONTdMSEhEZGtoeUhYbTg5Ty1rcFdhNEZ6RnRWVkJXQmlCdldCX25xZ2xmWkxnaWRGZ01Xa1VEMWJWbDNwUEZVaFdWbklFZUplY3VvZWFBMEFValF0cDkxNFp1cm9zLWpaWUE4QTliSTVFdDJWaW5jYnprVDB3OGw0ZTItS1c?oc=5",
                     "publishedAt": "2026-12-29T16:07:28.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nScammers are targeting New Year's Eve restaurant reservations in Belgium, demanding payment of €300 to \"confirm\" bookings that don't actually exist. This fraud scheme poses a risk to anyone trying to book restaurants for New Year's celebrations, as victims may lose money to fake confirmation requests. Visitors planning festive dinners should verify reservations directly with restaurants through official channels rather than responding to unsolicited payment requests."
+                    "summary": "# Summary\n\nScammers are targeting New Year's Eve restaurant reservations, asking customers to pay €300 to \"confirm\" their bookings through fake confirmation emails and messages. This is a fraud scheme targeting diners planning to celebrate at restaurants on December 31st. Visitors should be cautious about unexpected payment requests for reservations and verify directly with restaurants through official channels before sending money."
+                },
+                {
+                    "title": "Fraudeurs proberen klanten van restaurants op te lichten: “Betaal een voorschot of je reservatie wordt geannuleerd” - GVA",
+                    "source": "GVA",
+                    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdEdVdi1mVTQ2TjVnVHZVZU50OWZrUmpPQ0k0Rk5aV0FRRG96NG1pQ2I0U2N1MmVjekpFQVE4QV9aSTBCSzRpSXhWS21pV1JfVERBaUVhSHA0QUN0OHMwRFAxd2VWb2huaUR4cndueTVLVlVRRzRIVlFHU1F2bHFmcWpfdzI0cGNUUXpnZVBsYzUyalVFXzJLUUVMRV9HYkNGaVFGaUN6cFlZTkl0UlpZOU9aSWJmZDNTZEVOU0JFNWs4SXJQN2tURFJNYzJNY3U5QUZhS1JQTzVaVUNKUzg2SEc0bkpKTkxYNEUwMUR6NFBnWHQzNTNtWmdpaGduN19CemNPS3hfbHctUDczdVREd0l3?oc=5",
+                    "publishedAt": "2026-12-29T16:30:00.000Z",
+                    "language": "nl",
+                    "summary": "# Summary\n\nScammers are targeting restaurant customers in what appears to be a reservation cancellation fraud scheme, demanding advance payments under the threat of canceling bookings. While the article doesn't specify which restaurants are affected, this is a warning for diners to be cautious about unsolicited payment requests related to reservations. Visitors should verify any payment demands directly with restaurants through official phone numbers or websites rather than clicking links in suspicious messages."
                 },
                 {
                     "title": "Hawa vluchtte met haar gezin uit Afghanistan en startte restaurant in Antwerpen: “Ik moest van nul beginnen” - HLN",
@@ -93,23 +93,7 @@
                     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU2N5TjYxSnZnUEZJRjZWanpHSGItVzdzNFp1S3JLWWtEN1RkZ1NkQURjSDNBa2o1OHBrWkJPbkZhQlVBVW1lNFRFenZtdl9HZ05raEFlZkZfb2tMV2lhODZfbE53SXk2ZzczT1E1eUVmNXNPU2tYUFVsVjN2ZHc0TWVlVnVFSnFGenNCd21rZjAzMkFFZ0lZME9MUnFXQVNldjJHdnlkMXktd2tXMDdRU19rbjZaaTRDNERsbjk5Tk1IcmE0eXhTRjRQZmhTRVA1U01qOW9Cc0wyQkk?oc=5",
                     "publishedAt": "2026-12-24T14:21:14.000Z",
                     "language": "nl",
-                    "summary": "# Summary\n\nHawa, an Afghan refugee, has opened a restaurant in Antwerp after fleeing Afghanistan with her family and starting over from scratch. The article highlights her inspiring story of rebuilding her life through food entrepreneurship in a new country. Visitors to Antwerp interested in authentic Afghan cuisine or supporting refugee-led businesses would find this restaurant worth checking out."
-                },
-                {
-                    "title": "Onrust bij klanten en restaurants door valse verzoeken om voorschotten te betalen: “Dit kan grote gevolgen hebben” - Nieuwsblad",
-                    "source": "Nieuwsblad",
-                    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQTUNlOGU1RllFVl9oUWU4V2dlYnVzNzJLVjVmdXBBYkRuMmlqbjF4b3hrazRocEdqa2tVa2IwSnJDTkpBTTJBbXRyTnM1SUx1X0d1UkxTbDZkYUFaOWk2STVCU094WHdMN3V2Qnluamc3eGxIbTJxb3Z6dFpBcTVScUh4WFVaT2t3VzFiazNiUWtGUkN6WE9GeDA0ZVhYdWlxS2xhR29yZ09iR3BPQWxtRUNNdTFCVTZWVHhpNHF4RFRHblA1eVBlWnhFaXl1VXVrb19qZS0tYWhsQXlLanNGTVdBMDdoTnh1eGhLSlNIME40MTh6NGIxVWdGVkYtT016X0RCUU5SdHpodFE0ejBHM2NuYkZWa1I5ZWc?oc=5",
-                    "publishedAt": "2026-12-29T17:05:14.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nRestaurants and customers in the region are experiencing disruption due to fraudulent requests for advance payments, which could have serious consequences for both businesses and diners. The article, published in Nieuwsblad, warns about scam attempts targeting the food service industry. Visitors should be cautious when making reservations or payments and verify directly with restaurants through official channels to avoid falling victim to these fraudulent schemes."
-                },
-                {
-                    "title": "Hawa vluchtte met haar gezin uit Afghanistan en startte restaurant in Antwerpen: “Ik moest van nul beginnen” - pzc.nl",
-                    "source": "pzc.nl",
-                    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYXA1RDlDWlRWa2JTYnJBbi1oYzJtSFdVOWx0ZTZvNkx1dC16ZFhqaVVsbDJMTlJ5em1xNDExOUtFRmYwQzRRZXBnZ0VjbkdBNmhzWllMWHRwSjV0X3EwOERndUo4TzlnZUIxQkRYa1VGYzR5Y2d1LXRXODdfYjlJaHJlYmxKanR5cDNtN1JxNmxLYW5kQVlQTGlWeDhsYWwyU3pKTHZKeTJvZ3ZjY0ktc3Jiak1fbjBpc3IzWjBtakhYdllDcS0ySzl2YjFMbGt0WklmeG42b1kxOThZ?oc=5",
-                    "publishedAt": "2026-12-24T14:21:14.000Z",
-                    "language": "nl",
-                    "summary": "# Summary\n\nHawa, an Afghan refugee, fled to Antwerpen where she rebuilt her life by opening a restaurant from scratch. Visitors to Antwerpen can experience authentic Afghan cuisine while supporting an inspiring entrepreneurial story of resilience and cultural integration. This restaurant offers a unique dining opportunity that combines genuine Afghan flavors with a meaningful community narrative."
+                    "summary": "# Summary\n\nHawa, an Afghan refugee, has opened a restaurant in Antwerp after fleeing Afghanistan with her family and starting over from scratch. The article tells her inspiring story of rebuilding her life through entrepreneurship in the food industry. Visitors to Antwerp would appreciate dining at an authentic Afghan restaurant run by someone with a compelling personal story and genuine connection to the cuisine."
                 }
             ]
         },
@@ -117,12 +101,28 @@
             "places": [],
             "news": [
                 {
+                    "title": "Novidade em Lisboa, estes restaurantes merecem reserva em 2027 - Expresso",
+                    "source": "Expresso",
+                    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbFRIaVd4NGkzVk8zenZ2alRpaEd5SzlxMVFoSkxzbEl1eXRZeS1xcWREUE4wSnptNE9FOUJpU2dfcWFnbWR1UGloNTExRGFnLTVzVTV1QXNuSUxJanFaQVR2ZDhJTUdtMmZWend4RG8zVkF6QThUVUpOdWFybThYbFA5RTMzWDZsM1hvdlRTQmRwNFc2ZHgxRGdBY20tSnVQaDNnRGtERV9jdzE0RGxKMnoyZGJpUHpRUC12blpacWVyaTdSbElWNHpjbXRNRHhkTkkwMjdtLXFrc2tYM2l0ZUNCNVpJZUNpcmF2Z3BfMnJYcG5qVEo4?oc=5",
+                    "publishedAt": "2026-12-30T16:02:14.000Z",
+                    "language": "pt",
+                    "summary": "I appreciate your request, but I'm unable to summarize this article because only the title and source information are provided—the actual article content isn't included in your message. \n\nTo give you an accurate 2-3 sentence summary focusing on the specific restaurants mentioned and why visitors should care, I would need the full article text. Could you please share the complete article content?"
+                },
+                {
+                    "title": "Cápsulas do tempo: os melhores bares históricos em Lisboa - Time Out Lisboa",
+                    "source": "Time Out Lisboa",
+                    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtb1lobm9nS0JHSkgtQ21mVmR2Vm56WWtCYlNWbGRWNUpZN1g3eEpQUzQxODViUlpVWktfZjB0RGJBUXFBZkU4bzVIenZLd21tOUo4b0JRdFMxMV82ODdoRlFDUEw1d0NkVmY1NnpnbHdFUTNmbWQwY0xzTQ?oc=5",
+                    "publishedAt": "2026-12-28T08:00:00.000Z",
+                    "language": "pt",
+                    "summary": "I don't have access to the full article content, only the title and source information you've provided. Based on the title alone, this appears to be a Time Out Lisboa article about historic bars in Lisbon (\"Cápsulas do tempo: os melhores bares históricos em Lisboa\").\n\nTo provide an accurate 2-3 sentence summary with specific restaurant names and practical visitor information, I would need you to share the article's full text or main body content. Could you provide more details from the article?"
+                },
+                {
                     "title": "O jornal do Brasil em Portugal - DN Brasil",
                     "source": "DN Brasil",
                     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYnJrS2ExLUtncTlUT0RRR0MtQWIzUk5tdVF3SmpfWUZQdVpJS085NUFJT2x6Ynl4c2JMZWJ4bmhET1RFdGxaOHQ4ci1pRWkxLTdHNlpSTEdiaDBZUmZTbGFkMV9oU3J6VUgwUTFOR3RSSnJrZ1FXcUlWQ0NwQVFRUTdLcE52WGVKMzlrX2p2dlB3WkxFaHBFdGxRZnNoQk91RTVqSnpBVjkyV1F2UjE1elRtVXctd0dqS1ROWE1VamcyNlpyNVhB?oc=5",
                     "publishedAt": "2026-12-29T18:51:00.000Z",
                     "language": "pt",
-                    "summary": "I appreciate your interest, but I'm unable to provide a summary because the article content itself wasn't included—only the title and source metadata were provided. The snippet appears to be a header (\"O jornal do Brasil em Portugal - DN Brasil\") rather than the actual article text.\n\nTo give you a helpful 2-3 sentence summary with the specific details you're looking for (restaurant name, news angle, and why visitors should care), could you please share the full article text or body content?"
+                    "summary": "I'd be happy to help summarize the article, but the information provided appears to be incomplete. The title and snippet you've shared only show \"O jornal do Brasil em Portugal - DN Brasil\" (The Brazil newspaper in Portugal - DN Brasil), which is a publication name rather than a specific restaurant or food news article.\n\nCould you please provide:\n- The actual article text or more complete content\n- The article's headline/title\n- A longer snippet or summary of what the article discusses\n\nOnce you share the full article content, I'll be able to give you a concise 2-3 sentence summary with details about the specific restaurant/food spot and why visitors would care."
                 },
                 {
                     "title": "Comboios da CP não chegam a Madrid. E nem bar vão ter - CNN Portugal",
@@ -130,31 +130,15 @@
                     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYXRWYzBZcTdVOEktREw5RjhkaV9xeTljUDFwQmVvVG4zQTNqcmV3MXNZaVBLNGQ0NngxMzhac2ZBbXVXYkNnLVk1RWM5ZWxsVFJYZS1oUDJBLVp6dUpNMkVhZnNKbEVHMHIxUzctTW42cXg1bVJwb2dhOGt6LUxGVVFBV09Qc0xnd3VwSXY2YUhRQndmWFhGTXA1UnRpdEZjYUVoYkp0X3Z0SnZ0aGVDbllHZ3NLSFA5YWlmdnU5N1RBRlFuMGVfNEZNMC14aDMwcDdWS3Z3?oc=5",
                     "publishedAt": "2026-12-29T13:58:41.000Z",
                     "language": "pt",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a helpful summary because the article snippet provided is incomplete. The title and snippet only indicate that Portuguese CP trains won't reach Madrid and mention something about no bar, but don't include the actual article content needed to identify the specific restaurant/food establishment, understand the full context, or explain why visitors would care.\n\nCould you please share the full article text so I can provide an accurate 2-3 sentence summary with the details you're looking for?"
+                    "summary": "I appreciate you sharing this, but I'm unable to provide an accurate summary because the article snippet provided is incomplete. The title translates to \"CP trains don't reach Madrid. And they won't have a bar either,\" but without the full article text, I cannot determine:\n\n- What specific restaurant or food establishment is being discussed\n- The actual news story and context\n- Why visitors would care about this\n\nTo give you a helpful summary, could you please share the complete article text or a more detailed snippet? That way I can accurately summarize the key points about the food/restaurant news."
                 },
                 {
-                    "title": "Luísa Schmidt: “Portugal não pode ser o país do bar aberto” - Público",
-                    "source": "Público",
-                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHl6NUFYdVpEZ2t1NWg1N1ZmNUIxZXJibGNVWVlDdDRBT1dDUl92eGdoRFUwa1B1Q3VfbUllSkcxOWlkSVpXS2JCQUNmQ0Z0QzdPVFpmQTg0RjgyNWxid09weDlBelpxNW1SdnhpZEFLYkY0T1dCQVlXUVVRVGprZ2gtMHprVGZoVHdSQlZBNUxfQXhoUmRGZWtFWGdCZVk1QlE?oc=5",
-                    "publishedAt": "2026-12-24T09:10:00.000Z",
-                    "language": "pt",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide an accurate summary because only the title and source information are visible—the actual article content (beyond the headline) isn't included in what you've provided. \n\nTo give you a useful 2-3 sentence summary focusing on the restaurant/food spot, the news angle, and why visitors should care, I would need access to the full article text. Could you share the article body or content?"
-                },
-                {
-                    "title": "O jornal do Brasil em Portugal - DN Brasil",
-                    "source": "DN Brasil",
-                    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdlZPajg3QlJFdGwzZ1VzNS00MWxQX29ENHV3cWh3LU5relVBVWNnemsySW4zZkpZN2dmSUt1Rm1LQW5ZbVF2OTkzSnlSTVBhNXVtd2RkVUM1SHpJVnFKM1M4RFpoMGQ2LXhLaGlxRVlGeGtHVjNGMVdVZXdpMXptN1NnR241MUVXMjR1NTZtN0t4ZnNjQXF4QVVLaUpxTDNZdVFKWUwwLUc2aUpleVY3Wm9ZYUxRMWNEMk9hbjBHaVNrTEFKWjVIUmtkRGUtbTNCaVRJVw?oc=5",
-                    "publishedAt": "2026-12-26T08:58:00.000Z",
-                    "language": "pt",
-                    "summary": "I appreciate you sharing this, but I'm unable to provide a meaningful summary. The information provided only includes a title and source header (\"O jornal do Brasil em Portugal - DN Brasil\") without the actual article content or snippet that would contain the news details, restaurant name, or relevant information.\n\nTo help you, I would need:\n- The full article text or a longer excerpt\n- Details about which restaurant or food spot is featured\n- Information about what news or development is being reported\n\nCould you share the complete article or more of its content?"
-                },
-                {
-                    "title": "Deixou Lisboa e transformou a casa do avô num restaurante numa aldeia transmontana - TVI Player",
-                    "source": "TVI Player",
-                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSXh5Ti1FVjNiR19HYXFybWVqRW1QcmNEWjh1OHpPMEVMazVxVmJLODM0R2Qyc2ZiUkJEUGF5NUloZWF0azNDVk56TUxTSXpXYnNxd3RRanZkd1pKWUtsU1cwVTNzZ0VPTkwzMkl0dG9Ba29YQzliMERqeXNVOXNSQWZodkphMVhaU0ZIdnA5YWMtaXZUN1dLOFZMRE9zVjV1OUE?oc=5",
+                    "title": "Deixou Lisboa e transformou a casa do avô num restaurante numa aldeia transmontana - TVI",
+                    "source": "TVI",
+                    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYzlsSmZ5T3hVMnpiV2pXOFZTTkFycUxRUWE5dEhWMGw4emU4M19tQUgyUnhnOVRtV2VqSWhsSHhDcnlSX2x3cmZEenp3aWk3SWFqRzZhRTVwa1hJOHB3d1lYVmtHdUxrNS02OWNyYVlyYXVZOGc4ZWlwWWstVFVMWTdZUVV3YlNHYWZKTG54eG1ZTzFCZ2Q4OV84MU5BRkgxcHVJTG16c1VRZEFjYnZuaVBEQUgtWFBhTWpPUzhKT1Fyck1UMFBYMHozcHRWSGNHcElkT3l0M20?oc=5",
                     "publishedAt": "2026-12-27T14:17:00.000Z",
                     "language": "pt",
-                    "summary": "# Summary\n\nI appreciate you sharing this, but I'm unable to provide a complete summary because only the title and snippet are available—the full article content wasn't included. \n\nFrom what I can see, the story is about someone who left Lisbon and converted their grandfather's house into a restaurant in a small village in Trás-os-Montes (a region in northeastern Portugal). To give you practical details about why a visitor would care—such as the restaurant's cuisine type, location, or specialty dishes—I would need access to the complete article text.\n\nIf you can share the full article, I'd be happy to provide a concise 2-3 sentence summary with those specifics!"
+                    "summary": "# Summary\n\nI'm unable to provide a detailed summary because the article snippet provided only contains the headline and source information, not the full article content. \n\nBased on the title alone, here's what I can tell you: Someone left Lisbon and converted their grandfather's house into a restaurant in a small village in Trás-os-Montes (a northeastern Portuguese region). Visitors to this area would care because it represents an opportunity to experience authentic, locally-rooted dining in a rural setting with personal/family heritage.\n\nTo provide a more accurate and complete summary, I would need access to the full article text."
                 }
             ]
         },
@@ -167,7 +151,15 @@
                     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFliaDJ1elhOZmpIZWJ1YjExNkk5QnQzQXBOUlM0b2hFVVVLVUZNREdzNlZlM3ZCZDdYMGQ1UGlWakd6dHd0LWhKRFMxdTNveldoZFl5SFFQeGFCWk8xQW4zdEJfVWZ0bHJNZmFVRWlIVy1yLU5EaFhJcm9iMXVxWUk1NUFwOEFfdnpNQnh3ZDNMTklyTTlEVXAxNTNOalVBZGN6eWtSN0I5QmVt0gGyAUFVX3lxTE5qQjJDS0J5RFVVemZQbUx6dnVGZl9WM0lxQlFTLTNnX3hwQkxfaHB5SExpM3VYT3ZOaXZnTFdEdlhlTHRpaENHaGlfaW0xbjVEamcxRHhwS3dlTGxQakh0Rlp6UkVjS1NVVmpwakVvSE80akNyWkdHVVd2eWtkdXpNZ0FoX2hJYUt1cEo2OV9yZF9rZ1RCM3loYXNNOWVjdDY0MUhJMjVaWl83a1p3TFlTSmc?oc=5",
                     "publishedAt": "2026-12-28T19:41:32.000Z",
                     "language": "en",
-                    "summary": "# Summary\n\nNewcastle's popular Italian restaurant chain Sambuca is opening a new location in the city, taking over a well-known existing restaurant space. The specific location has now been officially confirmed by local media. Visitors to Newcastle interested in Italian dining will want to know where this established restaurant brand is expanding within the city."
+                    "summary": "# Summary\n\nSambuca, a popular restaurant, is opening a new location in Newcastle in a space previously occupied by another well-known restaurant. The specific location has now been officially confirmed by the publication. Visitors to Newcastle would care about this news because it brings a familiar dining option to a new area and signals activity in the city's restaurant scene."
+                },
+                {
+                    "title": "The 'exceptional' North East pub where Clint Eastwood once had to duck at the bar - Hexham Courant",
+                    "source": "Hexham Courant",
+                    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWU4Y0Y3TjUxTFhqUzRVdDg2djdhV016Y0dXUW1wYXRyM3V2MExlMEd4bXRtUW9kRDI2RHRtd2dRdlZ3czV4dkNLMkw3STZjRW0ydjFwNE8wTDJXem5wa1Znalo3NkZWaGxtalRKYlFPS0o1dGNaZFZxRjZWTENvaGNDbVRGTUZSOVlRUkJhMVlqb19lRlFoaDVlamlMR0xhYm5VbUdONG5GRXAxVGc?oc=5",
+                    "publishedAt": "2026-12-30T05:00:00.000Z",
+                    "language": "en",
+                    "summary": "# Summary\n\nThis article highlights an exceptional pub in England's North East that has historical celebrity appeal—Clint Eastwood reportedly had to duck at the bar due to its low ceilings. Visitors to the region would find this pub noteworthy both for its unique architectural character and its connection to Hollywood history, making it a memorable stop for those interested in quirky local establishments with cultural significance."
                 },
                 {
                     "title": "North Shields community charity receives vital funding to keep affordable food services running - Newcastle Magazine",
@@ -175,7 +167,7 @@
                     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXhZTjZnTnVtSzJJODZRTmRQNmtROFFaUTE5Q01RNnIzczR1WXNhMkxNd1dzaWVHZUZFZFVLN3d3cVpobDVDZkJXNng5Z1F3R2ZtNTdyQm5qSTQzU0hyVHZGTTBteVdyS2NBNURjbnZCdG1UcWRXd0FrOHY2TFFETGV4WnVtT3hnaG02SGFfWkxzcEw0UkdXeVdGaXNuMFZfeGxJSkJtN2RtMHppcDlNNExYanJoZmJzZDFCVWJqZlV5STQ?oc=5",
                     "publishedAt": "2026-12-27T07:28:50.000Z",
                     "language": "en",
-                    "summary": "# Summary\n\nA North Shields community charity has secured crucial funding to continue operating its affordable food services. While the article doesn't specify the exact charity name or food service details in the provided snippet, this funding is important for maintaining accessible meal options in the North Shields area. Visitors to Newcastle would care because it highlights where affordable, community-focused dining options are available, particularly if they're looking for budget-friendly food experiences or want to support local charitable initiatives."
+                    "summary": "I don't have access to the full article content to provide an accurate summary of the specific details, charity name, or food services mentioned. To give you a helpful 2-3 sentence summary with the specific restaurant/charity name and practical information for visitors, could you please share the full article text or more details from the piece?"
                 },
                 {
                     "title": "Horror Newcastle bar attack leaves Gateshead man needing metal plate fitted in his face - Trending Now Infrastructure",
@@ -183,23 +175,15 @@
                     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONkQweHpKWGNITGpHRmFqdHlLdDV4YW8yX1pLN04ySTQxbk90X01HYzgxcXJEVWZGNlE5dTM0WHNpX0lNRzdwV19wMDdQYy01ZHMxVmZ0V3RFczZ0Qkh5V2QyQ19EQ2ZBQXR1cTI2c2phNDliVTFOcTl0NVBYZ2JjVkRlNktJenZsY1BITWgtRm14a0RWNW1yakI0MUtRRTE2dy03ckNUWll5aHhCVXVURk1FVERPczRJRFd4bHg4VFZ1QzhJaHBscXJkcmpybDlGS0x5YV9n?oc=5",
                     "publishedAt": "2026-12-26T13:00:43.000Z",
                     "language": "en",
-                    "summary": "# Summary\n\nThis article reports on a violent assault at a Newcastle bar that left a Gateshead man severely injured, requiring surgery to have a metal plate inserted in his face. While the specific bar isn't clearly identified in the provided snippet, this incident highlights safety concerns for nightlife visitors in the Newcastle area. Visitors to Newcastle's bar scene should be aware of this incident as a reminder to exercise caution when out at night and choose venues carefully."
+                    "summary": "I appreciate you sharing this, but I should note that this article doesn't appear to be restaurant/food news—it's actually a crime story about a violent assault at a bar in Newcastle. It describes a serious incident where a Gateshead man was attacked and required facial surgery, rather than covering dining, cuisine, or food service. If you're looking for actual restaurant or food news from Newcastle, I'd be happy to help summarize that instead!"
                 },
                 {
-                    "title": "Dec Donnelly has post-Christmas drinks at 'busiest' bar in Northumberland loved by United stars - Chronicle Live",
-                    "source": "Chronicle Live",
-                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWkdXXzJRQkxFZ1M2RWotc0JTLUtpR1FTRGRNbnNZVVhZM0hMdXR4WHMzLW9NZV9SbmZ2VHFrcEljMGRRYzR5bm13OVVHV3FkNWtMcXoxaElDalhoc0RmeVBDc1VmbWZnU3NEdDZZY3lUMnpxV2lnVFdBZ1g1cVA2c29jc2VadkxrTFRBYWVDaElXZlVvaXN0MncxYkFVR2hVYkE?oc=5",
-                    "publishedAt": "2026-12-28T20:21:33.000Z",
+                    "title": "Action for Children brings Christmas joy to Newcastle families - Newcastle Magazine",
+                    "source": "Newcastle Magazine",
+                    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOemhvalpFbVItSDZxYnllY0pVTGZtUWZ3ekFLRWVmeXRKMHJJajctVVRybWVVekwzQXd1eWFRZk14UWQ2UHdVaHhBRDh1R3hUNUphWlNDZjlLVGE5UklRTWtnand3SnVUS21PMEppLVVnTnJQZHJBN1ZmVHNwV0o5blJHX3hwdk4yai1WczlLY1RmT1U4Vkhn?oc=5",
+                    "publishedAt": "2026-12-24T14:26:50.000Z",
                     "language": "en",
-                    "summary": "# Summary\n\nDec Donnelly, the British TV presenter, was spotted having post-Christmas drinks at a popular bar in Northumberland that's known to attract Newcastle United players. The bar has gained a reputation as one of the busiest spots in the region and is a favorite hangout for the football club's stars. Visitors to Northumberland would find this establishment worth checking out if they want to potentially spot local celebrities or enjoy the same venue frequented by professional athletes."
-                },
-                {
-                    "title": "Newcastle People's Kitchen 'real community effort' as volunteers provide hundreds of Christmas Day meals - Trending Now Infrastructure",
-                    "source": "Trending Now Infrastructure",
-                    "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQaVNwbktpS3JrTHhPRWswLW5kaS00NDlVUFBkeFpiWmRyWWRvV1ZPdlBabUp4dU1JTWkzdmx6b1Ewb0NkUS1obmVpUTNWT0d2WWpORXE0YUFKWWY2WVJRaWpfQTllN3FaZlg0VUhKVWItaGFpWmhyQTZLM3Z3cG9yNkh1eHhaM0Z0Z0VEMmFQQkhZZXd3UTNpZ01ZUkU2ZkIyVTVkOVdpZVNoV0haYlBENkx6MmNqUUVVb0d5VnF3a1E0VlNSQzljX3NYQ283OGJYemNlLU01bk9KWTlSSE12NVdDYmlFQTkyeXpoN05DYklmV0NWbDhVWTd0N1RHNjFtVEltckxnV2JEYzBSTlNyMzNUeko1dXdhSnNpdHZjdVlmZmVhRzYtdTllMXVvTWNWdDBaUUY3RjJSSGo4blphNGFXUnRnSTVicnpNZGNxZXlsUFdpQkhEaUJSSElKMU9GTnN3aUJONA?oc=5",
-                    "publishedAt": "2026-12-25T08:36:23.000Z",
-                    "language": "en",
-                    "summary": "# Summary\n\nNewcastle People's Kitchen, a volunteer-run community initiative, provided hundreds of free Christmas Day meals to those in need, demonstrating significant community support and effort. Visitors to Newcastle would appreciate this news as it highlights the city's compassionate community resources and shows where vulnerable residents can access meals during the holidays. This type of grassroots effort reflects the city's social fabric and values, making it notable for both locals and those considering what Newcastle has to offer."
+                    "summary": "I appreciate you sharing this, but the article snippet provided doesn't contain information about a restaurant or food spot. The headline indicates this is about Action for Children, a charity organization, providing Christmas support to Newcastle families—not a food/dining story. \n\nTo give you an accurate summary focused on restaurants or food news, I'd need an article snippet that actually covers dining, food establishments, or culinary topics. Could you share a different article?"
                 }
             ]
         },
